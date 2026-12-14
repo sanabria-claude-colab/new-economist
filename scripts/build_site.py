@@ -32,6 +32,7 @@ Edition file format:
 }
 """
 import datetime as dt
+import hashlib
 import html
 import json
 import pathlib
@@ -98,6 +99,11 @@ def check(ed, name):
 
 # ---------- page parts ----------
 
+def css_version():
+    """Short fingerprint of the stylesheet, so browsers fetch it again whenever it changes."""
+    return hashlib.sha256((ROOT / "assets" / "style.css").read_bytes()).hexdigest()[:10]
+
+
 def page(title, body, rel=""):
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -106,7 +112,7 @@ def page(title, body, rel=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>{e(title)}</title>
-<link rel="stylesheet" href="{rel}assets/style.css">
+<link rel="stylesheet" href="{rel}assets/style.css?v={css_version()}">
 </head>
 <body>
 <header class="masthead"><a href="{rel}index.html"><span class="the">The</span> New Economist</a>
