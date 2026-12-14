@@ -1,0 +1,546 @@
+{
+  "code": "261214",
+  "date": "2026-12-14",
+  "title": "Winter of the Hawks",
+  "window": "Covering Saturday 12 Dec, 06:00 to Monday 14 Dec, 06:00 (Copenhagen time)",
+  "note": "No Denmark stories this edition: no Danish economic or business news published within the weekend window was found, and DR's business page could not be read automatically. Some sources (Politico Europe, AP, CNBC, France 24) blocked automated reading, so facts were taken from the other linked sources.",
+  "stories": [
+    {
+      "region": "European Union",
+      "title": "ECB heads into its last meeting of 2026 with a third hike all but priced in",
+      "why": "The deposit rate drives euro borrowing costs, mortgage rates and bond prices across Europe, and Thursday's guidance will shape whether 2027 brings more tightening or a pause.",
+      "body": "The European Central Bank meets on Thursday 17 December and economists widely expect a quarter-point rise, the third of the year, which would lift its key rate to 2.75%. Chief economist Philip Lane has signalled the move clearly in recent interviews, so attention has shifted to whether this is the final step of the cycle.\n\nEuro-area headline inflation stands at 3.7%, slightly above the 3.6% peak the ECB's own September projections had pencilled in for the fourth quarter, largely because of energy prices linked to the Iran war. Growth is modest: polls of economists see the bloc expanding about 1.1% in 2026 and 1.2% in 2027. The meeting is also one of the last under Christine Lagarde, who leaves in February; Pablo Hernández de Cos is set to succeed her, and most analysts expect continuity in how the bank reacts to data. A proposed increase in banks' minimum reserve requirement is not expected this week.\n\n## Different interpretations\n\nEnd-of-cycle view: some economists, such as Oddo BHF's Bruno Cavalier, think December closes the tightening phase now that oil has dropped to its lowest since August.\n\nMore-to-come view: others, including Pictet's Frederik Ducrozet, see a real risk of another hike as early as March if oil rebounds or core inflation proves sticky, and money markets still price a good chance of a further move in 2027.",
+      "links": [
+        {
+          "title": "Reuters via Yahoo Finance: Only one more to go? Five questions for the ECB",
+          "url": "https://finance.yahoo.com/economy/policy/articles/only-one-more-five-questions-070912875.html"
+        },
+        {
+          "title": "France 24 (AFP): ECB set to close tumultuous year with third rate hike",
+          "url": "https://www.france24.com/en/live-news/20261213-ecb-set-to-close-tumultuous-year-with-third-rate-hike"
+        }
+      ],
+      "table": {
+        "caption": "Euro area at a glance",
+        "headers": [
+          "Indicator",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Expected ECB key rate after Thursday",
+            "2.75% (+0.25 pt)"
+          ],
+          [
+            "Headline inflation (latest)",
+            "3.7%"
+          ],
+          [
+            "ECB September projection for Q4 peak",
+            "3.6%"
+          ],
+          [
+            "Expected GDP growth 2026 / 2027",
+            "1.1% / 1.2%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "European Union",
+      "title": "Four in ten young Europeans plan to become their own boss",
+      "why": "Entrepreneurship trends tell a business student where talent, competition and demand for start-up finance are heading, and how AI is lowering the cost of launching a firm.",
+      "body": "A Euronews feature built on LinkedIn survey data finds that a large share of young adults in Europe's three biggest economies want to start a company or side business within the next three years. Among 18 to 29 year-olds the figure is 42% in Germany, 41% in France and 36% in the United Kingdom. Broader interest in founding a business someday is higher still, reaching about seven in ten in France.\n\nThe motives vary. Flexibility and control over working time are the most common reasons given, but labour-market conditions also play a role: in France, almost one in five young founders said the decision followed a job loss or an imposed change in their career, against the backdrop of youth unemployment above 21% in October according to Eurostat. Germany, by contrast, has youth unemployment below 8%, yet ambitions there are just as high.\n\nArtificial intelligence is emerging as an enabler. Around 14% of German founders and 13% of French ones said they would not have launched without AI tools, which cut the cost of tasks such as marketing, coding and administration. The figure was lower in the UK. For policymakers, the findings raise questions about access to early-stage finance, the regulatory burden on small firms and how to turn side projects into businesses that hire and scale.",
+      "links": [
+        {
+          "title": "Euronews: Why young Europeans want to start their own businesses",
+          "url": "https://www.euronews.com/2026/12/12/why-young-europeans-want-to-start-their-own-businesses"
+        }
+      ],
+      "table": {
+        "caption": "Share of 18 to 29 year-olds planning a business within three years",
+        "headers": [
+          "Country",
+          "Share",
+          "Youth unemployment (Oct)"
+        ],
+        "rows": [
+          [
+            "Germany",
+            "42%",
+            "7.6%"
+          ],
+          [
+            "France",
+            "41%",
+            "21.5%"
+          ],
+          [
+            "United Kingdom",
+            "36%",
+            "n/a"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "United States",
+      "title": "Warsh defends the Fed's rate rise as Trump says the central bank is trying to 'kill' the economy",
+      "why": "The clash tests central bank independence, the single most important institutional anchor for US interest rates, the dollar and global asset prices.",
+      "body": "Federal Reserve Chair Kevin Warsh used a weekend television interview to justify last Wednesday's quarter-point increase, which took the federal funds target to 4.00%-4.25%, the second hike of 2026. He argued that inflation erodes the buying power of ordinary households and that stable money is what Main Street needs. The Fed's preferred PCE price index rose 3.8% in the year to October, and officials' projections point to at least two more increases in 2027 before any cuts in 2028. Futures markets put roughly 80% odds on another move in late January.\n\nPresident Donald Trump, who chose Warsh, reacted angrily, saying the Fed wants to 'kill' the economy and that he is disappointed in its chair. Reports that a White House aide emailed Fed governors urging cuts before the meeting have intensified the debate. Stocks fell over the week, with the Dow down more than 3% over five days.\n\n## Different interpretations\n\nFed view: Warsh and governors such as Waller and Cook say inflation, driven by the oil shock and surging prices for AI-related electronics, must be brought back to 2% even at some cost to growth.\n\nWhite House view: Trump argues that lower rates would boost output and even bring prices down, and that the hikes are hurting markets and jobs, after payrolls fell by 6,000 in November.\n\nAustrian view: at the Mises Institute, Ryan McMaken argues the Fed is not overtightening at all, since the broad money supply was still growing 6.7% a year in October; in his reading, money creation is the root cause of persistent inflation.",
+      "links": [
+        {
+          "title": "Fox Business via Yahoo Finance: Fed Chair Kevin Warsh says rate hike aims to protect Americans' buying power",
+          "url": "https://finance.yahoo.com/economy/policy/articles/fed-chair-kevin-warsh-says-140053325.html"
+        },
+        {
+          "title": "Moneywise via Yahoo Finance: Trump says the Fed is trying to 'kill' the economy",
+          "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-fed-trying-kill-143000207.html"
+        },
+        {
+          "title": "Mises Wire: The Money Supply Rose Again in October",
+          "url": "https://mises.org/mises-wire/money-supply-rose-again-october-topping-27-months-growth"
+        },
+        {
+          "title": "Ámbito: La Fed desafía a Trump y amenaza poner fin a la euforia de la IA",
+          "url": "https://www.ambito.com/economia/la-fed-desafia-trump-y-amenaza-poner-fin-la-euforia-la-inteligencia-artificial-n6355434"
+        }
+      ],
+      "table": {
+        "caption": "US monetary snapshot",
+        "headers": [
+          "Indicator",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Fed funds target range",
+            "4.00%-4.25%"
+          ],
+          [
+            "PCE inflation, year to October",
+            "3.8%"
+          ],
+          [
+            "Projected hikes in 2027",
+            "at least 2"
+          ],
+          [
+            "Broad money supply growth, October (Mises measure)",
+            "6.7% y/y"
+          ],
+          [
+            "November payrolls",
+            "-6,000"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "United States",
+      "title": "Wall Street's bruising week: rate shock hits tech while Broadcom shines",
+      "why": "The week shows how higher rates reprice growth stocks and how company-specific events, from legal probes to failed mergers, move valuations in the largest firms.",
+      "body": "US stocks ended a turbulent week lower after the Fed's rate increase on Wednesday triggered the Dow's worst day since early November, a drop of about 1,500 points. Investors had hoped that a weak November jobs report, showing a small fall in payrolls, would make the Fed pause, but policymakers put inflation first and signalled more tightening in 2027. Friday brought partial relief as tumbling oil prices eased inflation fears: the Nasdaq 100 rose about 1.3% and the S&P 500 edged up, while the Dow slipped. The ten-year Treasury yield sat near 4.9% and the VIX volatility index above 23.\n\nCompany news was heavy. Broadcom beat expectations for its fiscal fourth quarter, with revenue nearly doubling and AI-chip sales more than tripling, a reminder that demand for AI hardware remains strong. Nvidia, by contrast, faces a delayed quarterly filing that will disclose investigations by US authorities and congressional scrutiny over conditions China attached to its 2020 Mellanox acquisition; chief executive Jensen Huang has apologised to lawmakers and promised to overhaul chip sales practices. Tesla shares fell sharply after talks on a combination with SpaceX collapsed over valuation.\n\nThe open question for investors is whether booming AI revenues can justify high valuations when the cost of capital keeps rising and legal risks cloud the sector's leader. Next week brings US retail sales, producer prices and earnings from Oracle and Micron.",
+      "links": [
+        {
+          "title": "TipRanks: The Week That Was, The Week Ahead: Macro and Markets, December 13",
+          "url": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-december-13"
+        }
+      ],
+      "table": {
+        "caption": "Friday 11 December closes",
+        "headers": [
+          "Index / rate",
+          "Level",
+          "Day change"
+        ],
+        "rows": [
+          [
+            "S&P 500",
+            "7,066",
+            "+0.28%"
+          ],
+          [
+            "Nasdaq 100",
+            "26,313",
+            "+1.28%"
+          ],
+          [
+            "Dow Jones",
+            "48,994",
+            "-0.31%"
+          ],
+          [
+            "US 10-year yield",
+            "4.90%",
+            "-"
+          ],
+          [
+            "VIX",
+            "23.3",
+            "-"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Oil slides to a four-month low, then bounces on Houthi attacks",
+      "why": "Oil is the main driver of this year's inflation surge, so its price feeds directly into central bank decisions, company costs and the outlook for importers like Europe and Japan.",
+      "body": "Crude prices had their steepest weekly fall in months. Brent settled on Friday at $84.77 a barrel, down 6% on the day and about 7.5% on the week, its lowest close since early August; US crude (WTI) ended at $77.20. The sell-off reflected a shrinking geopolitical risk premium: the US House narrowly backed a resolution to stop US involvement in the Iran war without congressional authorisation, and a new Israeli government under Gadi Eisenkot replaced Benjamin Netanyahu's. Softer Chinese imports, a larger-than-expected rise in US inventories and talk of a 2027 surplus added pressure. Brent is now roughly 28% below its late-October peak of about $118.\n\nThe calm did not last long. In early Asian trading on Monday, prices recovered about 0.8% after Yemen's Houthis claimed several attacks on Saudi targets, including Jeddah's port and a pipeline pumping station. The International Energy Agency also cut its estimate of next year's surplus by more than a third, which limits the downside.\n\n## Different interpretations\n\nBearish view: traders focused on oversupply and slowing demand see room for further declines if diplomacy advances.\n\nCautious view: other analysts stress that the White House opposes the House measure, no peace deal exists, and threats to tankers in the Gulf persist, so the risk premium could return quickly.",
+      "links": [
+        {
+          "title": "FinanceFeeds: Oil price today, Brent $84.77 after a 7.5% weekly drop",
+          "url": "https://financefeeds.com/oil-price-today-brent-84-77-saturday-week-ahead-after-6-percent-drop-lowest-since-august-bull-90-bear-79/"
+        },
+        {
+          "title": "Gulf News: Oil crashes up to 6% as peace hopes, shifting politics shake energy markets",
+          "url": "https://gulfnews.com/business/energy/oil-crashes-up-to-6-as-peace-hopes-shifting-politics-shake-energy-markets-1.500782535"
+        },
+        {
+          "title": "Reuters via Yahoo Finance: Oil rebounds from four-month lows on fear of more Houthi attacks",
+          "url": "https://finance.yahoo.com/energy/articles/oil-rebounds-four-month-lows-015306861.html"
+        }
+      ],
+      "table": {
+        "caption": "Oil benchmarks",
+        "headers": [
+          "Benchmark",
+          "Friday close",
+          "Weekly change",
+          "Monday early trade"
+        ],
+        "rows": [
+          [
+            "Brent",
+            "$84.77",
+            "about -7.5%",
+            "$85.42"
+          ],
+          [
+            "WTI",
+            "$77.20",
+            "about -7%",
+            "$77.71"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Japanese business confidence hits a 35-year high as the Bank of Japan readies another hike",
+      "why": "Japan is the last major economy normalising rates from near zero; a stronger yen or higher Japanese yields can move global bond markets and carry trades.",
+      "body": "The Bank of Japan's quarterly Tankan survey, released early on Monday Tokyo time, showed sentiment among large manufacturers improving for a seventh consecutive quarter. The headline index rose to +27 from +24, beating forecasts and reaching its highest level in about 35 years. Large non-manufacturers also improved slightly, to +36. Firms are less upbeat about the coming months, however, expecting the manufacturers' index to fall back to +23 as high fuel and utility costs and rising borrowing rates squeeze profits.\n\nThe survey strengthens the case for a rate rise at the central bank's meeting ending on Friday 18 December. A Reuters poll of economists expects a quarter-point increase to 1.5%, which would be the third hike of 2026 and the highest policy rate in three decades. Governor Kazuo Ueda had already hinted strongly at the move, saying underlying inflation is near the 2% target and a weak yen adds upside price risk. The yen trades around 160-161 per dollar, a level that has previously prompted official intervention, and the economy unexpectedly contracted in the July-September quarter.\n\nThe Bank of England, also meeting on Thursday, is likewise expected to raise rates to contain energy-driven inflation, making this one of the busiest central bank weeks of the year.",
+      "links": [
+        {
+          "title": "AP via ABC News: Bank of Japan finds in tankan report that businesses are optimistic",
+          "url": "https://abcnews.com/International/wireStory/bank-japan-finds-tankan-report-businesses-optimistic-economy-138895198"
+        },
+        {
+          "title": "Wisevoter: Bank of Japan expected to hike rates to 1.5% on Dec. 18",
+          "url": "https://wisevoter.com/world/2026/12/13/bank-of-japan-rate-hike-1-5-percent-december"
+        }
+      ],
+      "table": {
+        "caption": "Japan Tankan and policy",
+        "headers": [
+          "Indicator",
+          "Previous",
+          "Latest"
+        ],
+        "rows": [
+          [
+            "Large manufacturers index",
+            "+24",
+            "+27"
+          ],
+          [
+            "Large non-manufacturers index",
+            "+35",
+            "+36"
+          ],
+          [
+            "Manufacturers' outlook (3 months)",
+            "-",
+            "+23"
+          ],
+          [
+            "BoJ policy rate",
+            "1.25%",
+            "1.50% expected"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Eight risks that could derail the world economy in 2027",
+      "why": "Scenario analysis like this is how strategists and finance teams stress-test portfolios and budgets; it maps the main tail risks for the year ahead.",
+      "body": "Bloomberg Economics published its list of the biggest threats to the global outlook for 2027. Its base case is a mild slowdown, with world growth easing to 3.1% from 3.3% and inflation falling from about 4.2% at the end of 2026 to 3.0% a year later. The risks it models are large, however.\n\nThe first is an AI investment bust resembling the dot-com crash, which would shave about 1.3 percentage points off global growth; if credit markets froze as in 2008, the damage would nearly triple and push the world close to recession. A second is policy error: if the Fed tightened by an extra half point while stocks fell 20%, US growth could drop to about 0.5% and unemployment approach 5%. A third concerns sovereign debt: France's ten-year spread over German bonds has reached about 175 basis points, the widest since 2011, and a one-point jump in long US yields would bring US growth near zero.\n\nThe list also covers oil, which could slide towards $50 if the Gulf conflict ends and supply floods back, or spike again if it escalates; climate-related losses, estimated at around $870 billion so far this year; and a disruption of Taiwan's chip supply, which the analysis prices at roughly $5 trillion, about 5% of global output. The exercise is not a forecast but a reminder of how many shocks are now plausible at once.",
+      "links": [
+        {
+          "title": "Bloomberg via Yahoo Finance: AI, Oil, Debt and War: Eight Risks for the Global Economy in 2027",
+          "url": "https://finance.yahoo.com/economy/articles/ai-oil-debt-war-eight-220017367.html"
+        }
+      ],
+      "table": {
+        "caption": "Selected scenarios (Bloomberg Economics)",
+        "headers": [
+          "Scenario",
+          "Estimated impact"
+        ],
+        "rows": [
+          [
+            "Base case world growth 2026 / 2027",
+            "3.3% / 3.1%"
+          ],
+          [
+            "AI investment bust",
+            "about -1.3 pt global growth"
+          ],
+          [
+            "Extra Fed tightening plus 20% stock slump",
+            "US growth about 0.5%"
+          ],
+          [
+            "Taiwan chip supply cut",
+            "about $5 trillion"
+          ],
+          [
+            "France-Germany 10-year spread",
+            "about 175 bp"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Gold's wild 2026: from a record high to a steep correction",
+      "why": "Gold is a classic hedge against inflation and crisis; understanding why it fell while inflation rose teaches how real interest rates and the dollar drive asset prices.",
+      "body": "Gold has had one of its most volatile years in decades. After hitting a record above $5,500 an ounce in January, it slumped to below $3,500 at one point in late November. According to the World Gold Council, the metal lost about 16% of its dollar value between January and the end of November, and silver fared even worse, falling more than 60% from its peak.\n\nThe main reason is the shift in monetary policy. As the oil shock from the Middle East conflict pushed inflation up, central banks moved from cutting to raising rates. Higher yields on US Treasury bonds and a dollar near a 21-month high make a non-interest-bearing asset like gold less attractive. The Fed's December hike, and its projection of two more in 2027, reinforced that pressure.\n\nDemand has not disappeared. Central banks bought a net 675 tonnes in the first three quarters of 2026, continuing their diversification away from dollar reserves.\n\n## Different interpretations\n\nBaseline view: the World Gold Council expects prices to stay within about 5% of late-November levels in 2027, with a further 10-15% fall possible if rates stay high for longer.\n\nRecovery view: if growth weakens and central banks turn to cuts, the Council sees a 10-20% rebound, and J.P. Morgan projects about $4,500 by the end of 2027.",
+      "links": [
+        {
+          "title": "Euronews: Gold prices fell sharply in 2026. Will they recover in 2027?",
+          "url": "https://www.euronews.com/2026/12/13/gold-price-in-2027-analysts-expect-a-narrow-range-or-a-rise-after-the-2026-correction"
+        }
+      ],
+      "table": {
+        "caption": "Gold in 2026",
+        "headers": [
+          "Measure",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Record high (January)",
+            "above $5,500/oz"
+          ],
+          [
+            "Late-November low",
+            "below $3,500/oz"
+          ],
+          [
+            "Change, Jan to end-Nov",
+            "about -16%"
+          ],
+          [
+            "Central bank net buying, Q1-Q3",
+            "675 tonnes"
+          ],
+          [
+            "J.P. Morgan end-2027 target",
+            "about $4,500/oz"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Bitcoin hovers near $48,000 as a record losing streak looms",
+      "why": "Bitcoin has become a gauge of risk appetite and liquidity; its slide under rising rates shows how sensitive speculative assets are to monetary tightening.",
+      "body": "Bitcoin edged up about 0.7% on Sunday to roughly $47,900, but the world's largest cryptocurrency is fighting to avoid an unprecedented run of weekly losses. Traders said it needed to close the week above about $46,500 to break the streak. The weekend bounce was driven mainly by short sellers being forced to buy back positions, and funding rates in derivatives markets turned positive, a sign that leveraged bets on further gains are building again.\n\nFund flows give a mixed picture. US spot bitcoin exchange-traded funds recorded about $197 million of net outflows on Friday but around $571 million of net inflows over the whole week, suggesting institutional investors are buying selectively on weakness rather than abandoning the asset.\n\nThe macro backdrop is the main headwind. The Fed's December rate rise, together with projections of further tightening in 2027, has raised the return on safe assets and drained liquidity from speculative markets. The coming week's US producer price and retail sales data could shift those expectations again. Analysts warn that rising leverage can amplify moves in both directions: if the rebound fails, forced selling could deepen the fall. A longer-term debate also continues over whether advances in AI and quantum computing could one day threaten the cryptography that secures the network, although no such break has occurred.",
+      "links": [
+        {
+          "title": "The Motley Fool: Crypto Market Today, Dec. 13: Bitcoin hovers near $48,000",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/13/crypto-market-today-dec-13-bitcoin-hovers-near-usd48-000-as-historic-10-week-losing-streak-looms/"
+        }
+      ],
+      "table": {
+        "caption": "Bitcoin snapshot, 13 December",
+        "headers": [
+          "Item",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Price",
+            "about $47,900"
+          ],
+          [
+            "Day change",
+            "+0.7%"
+          ],
+          [
+            "Weekly close needed to end streak",
+            "above about $46,500"
+          ],
+          [
+            "US spot ETF flows, Friday",
+            "-$197 million"
+          ],
+          [
+            "US spot ETF flows, week",
+            "+$571 million"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "Argentina",
+      "title": "Milei's government ends the year upbeat as November inflation is expected to fall below 2%",
+      "why": "Argentina's disinflation is one of the region's biggest macro experiments; Tuesday's figure will move peso rates, bond prices and the credibility of the stabilisation plan.",
+      "body": "The Argentine government is closing 2026 in a better mood. The central bank's reformed charter has been signed into law, the Senate has approved eliminating primary elections, and President Javier Milei is polling near 40%. On the economic side, Buenos Aires City reported November inflation of 1.6%, and the national statistics office (INDEC) publishes the national figure on Tuesday 15 December. Private consultancies expect between 1.6% and 1.8%, down from 2.2% in October, and December estimates also stay below 2%. Fourth-quarter activity is seen rebounding by 1% to 1.5%, which would end a technical recession.\n\nThe picture is not uniformly bright. The central bank's survey of analysts puts 2026 inflation at about 31%, above the budget target, and Milei has admitted he underestimated the impact of the Middle East war after predicting inflation near zero. Food prices rose again in the second week of December, and access to international debt markets has dried up, with no bond issues so far this month. The stock market has fallen more than 30% this year even though listed companies roughly doubled their dollar profits, leaving the Merval on very low earnings multiples.\n\n## Different interpretations\n\nGovernment and market optimists: lower inflation and the activity rebound show the plan is working, and country risk should fall.\n\nOpposition view: Peronist deputy Guillermo Michel calls the disinflation a 'peace of the cemeteries' caused by weak consumption, and Página/12 reports that public works spending has collapsed by 88.7% in real terms since 2023, hitting construction jobs.",
+      "links": [
+        {
+          "title": "Infobae: El Gobierno cierra el año con mejor ánimo",
+          "url": "https://www.infobae.com/economia/2026/12/13/el-gobierno-cierra-el-ano-con-mejor-animo-inflacion-en-baja-rebote-de-actividad-avances-legislativos-y-mejora-de-la-imagen/"
+        },
+        {
+          "title": "El Cronista: Inflación, el dato del INDEC está cada vez más cerca",
+          "url": "https://www.cronista.com/economia-politica/inflacion-el-dato-del-indec-esta-cada-vez-mas-cerca-y-los-alimentos-muestran-dos-senales-contrapuestas/"
+        },
+        {
+          "title": "Página/12: Tres años sin obra pública",
+          "url": "https://www.pagina12.com.ar/2026/12/13/tres-anos-sin-obra-publica/"
+        }
+      ],
+      "table": {
+        "caption": "Argentine inflation path (monthly CPI)",
+        "headers": [
+          "Measure",
+          "Value"
+        ],
+        "rows": [
+          [
+            "October national CPI",
+            "2.2%"
+          ],
+          [
+            "November, Buenos Aires City",
+            "1.6%"
+          ],
+          [
+            "November national, private forecasts",
+            "1.6%-1.8%"
+          ],
+          [
+            "2026 annual, analyst survey median",
+            "about 31%"
+          ],
+          [
+            "Real public works spending vs 2023",
+            "-88.7%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "Argentina",
+      "title": "Economists warn of a dollar gap ahead of Argentina's 2027 election year",
+      "why": "Debt repayments and reserves determine whether Argentina can keep its exchange-rate band and avoid another crisis; they are central to any investment decision in the country.",
+      "body": "A series of weekend analyses questioned how Argentina will cover its foreign-currency needs in 2027. Consultancy LCG warns that political polarisation ahead of next year's elections could feed a vicious circle of currency pressure and costly financing. It notes country risk above 900 basis points, net reserves of only about $4.7 billion, and roughly $4.5 billion needed in the first quarter to meet the IMF programme's path. The official wholesale dollar hit a nominal record of about 1,629 pesos last week, although it has risen far less than inflation this year.\n\nFormer central bank governor Martín Redrado estimates the 2027 financing plan is about $11 billion short of what was expected in July, as privatisation proceeds and central bank transfers come in below target, while some $23 billion of net debt falls due. Economist Guillermo Mondino, a former economic policy secretary, said the country currently lacks the dollars for the large bond buyback Milei has floated; any operation would likely be small, perhaps $2 billion out of roughly $80 billion. He also expects the primary surplus to reach only about 1.3% of GDP this year against a 2.5% goal.\n\n## Different interpretations\n\nMarket-orthodox view: Mondino still backs fiscal austerity as the government's main anchor, and Redrado calls for tax cuts on labour rather than money printing to revive growth.\n\nLeft-leaning view: in Página/12, Carlos Heller argues that the guarantees demanded by creditors run against the needs of producers and households, as the Treasury faces a $4.37 billion payment in January.",
+      "links": [
+        {
+          "title": "El Cronista: Dólar y riesgo político, el círculo vicioso que amenaza la economía en 2027",
+          "url": "https://www.cronista.com/economia-politica/dolar-y-riesgo-politico-el-circulo-vicioso-que-amenaza-la-economia-de-milei-en-el-2027-electoral/"
+        },
+        {
+          "title": "El Cronista: Martín Redrado advirtió sobre los dos riesgos que enfrenta la economía",
+          "url": "https://www.cronista.com/economia-politica/martin-redrado-advirtio-sobre-los-dos-riesgos-que-enfrenta-la-economia-de-milei-no-hay-que-volver/"
+        },
+        {
+          "title": "Ámbito: Guillermo Mondino, la Argentina hoy no tiene dinero para hacer una recompra de deuda",
+          "url": "https://www.ambito.com/economia/guillermo-mondino-la-argentina-hoy-no-tiene-dinero-hacer-una-recompra-deuda-n6355286"
+        },
+        {
+          "title": "Página/12: El problema de la deuda",
+          "url": "https://www.pagina12.com.ar/2026/12/13/el-problema-de-la-deuda/"
+        }
+      ],
+      "table": {
+        "caption": "Argentina's external position",
+        "headers": [
+          "Indicator",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Country risk",
+            "above 900 bp"
+          ],
+          [
+            "Net reserves (LCG estimate)",
+            "about $4.7 bn"
+          ],
+          [
+            "Gross reserves (11 Dec)",
+            "$49.7 bn"
+          ],
+          [
+            "Q1 2027 reserve need (IMF path)",
+            "about $4.5 bn"
+          ],
+          [
+            "Estimated 2027 financing gap (Redrado)",
+            "about $11 bn"
+          ],
+          [
+            "Treasury payment due January",
+            "$4.37 bn"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "Argentina",
+      "title": "Caputo scraps anti-dumping duties on Chinese goods despite warnings from his own agency",
+      "why": "Trade protection versus cheaper imports is a core business-policy trade-off: consumers and inflation gain, while exposed domestic industries lose jobs and capacity.",
+      "body": "Argentina's Economy Ministry, led by Luis Caputo, is letting anti-dumping duties on Chinese imports lapse even where its own technical body recommended keeping them, Ámbito reports. The latest case concerns small kitchen appliances such as blenders, mixers and food processors, and industry sources say the protection on footwear expires on Monday 14 December without renewal.\n\nIn the appliance case, the National Foreign Trade Commission (CNCE) found a weighted dumping margin of about 259% and warned that removing the duty would likely bring back damage to local producers. Its report described a domestic market that had shrunk by 53%, idle capacity of 86%, negative profitability and job losses at local manufacturers. Similar decisions have already been taken this year for aluminium tubes and sheets and for water pumps.\n\nThe footwear chamber says the sector has lost around 10,000 jobs and 250 factories over three years, with output down about 40% and plants running at roughly 40% of capacity.\n\n## Different interpretations\n\nGovernment rationale: the administration's priority is disinflation, and cheaper imports put a ceiling on domestic prices and push local firms to become more competitive.\n\nIndustry view: manufacturers and a consultant quoted by Ámbito call the decision political rather than technical, arguing that unfair pricing by Chinese exporters, not efficiency, is destroying local production and employment.",
+      "links": [
+        {
+          "title": "Ámbito: Importaciones, Luis Caputo elimina medidas antidumping pese a las advertencias de sus propios organismos",
+          "url": "https://www.ambito.com/economia/importaciones-luis-caputo-elimina-medidas-antidumping-pese-las-advertencias-sus-propios-organismos-n6355210"
+        }
+      ],
+      "table": {
+        "caption": "Small appliances and footwear: CNCE and industry figures",
+        "headers": [
+          "Indicator",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Weighted dumping margin (appliances)",
+            "about 259%"
+          ],
+          [
+            "Domestic market contraction",
+            "-53%"
+          ],
+          [
+            "Idle capacity (appliances)",
+            "86%"
+          ],
+          [
+            "Footwear jobs lost, 3 years",
+            "about 10,000"
+          ],
+          [
+            "Footwear factories closed",
+            "about 250"
+          ]
+        ]
+      }
+    }
+  ]
+}
