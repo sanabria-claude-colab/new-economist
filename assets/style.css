@@ -1,13 +1,13 @@
 /* Always light: near-black text on a soft off-white page. */
 :root {
   color-scheme: light;
-  --paper: #f6f5f1;
+  --paper: #f7efdf;  /* parchment */
   --ink: #1f1f1f;
   --muted: #5e5e5b;
   --navy: #161616;   /* headings: near-black */
   --gold: #3a3a38;   /* labels and rules: dark charcoal */
-  --rule: #dddbd4;
-  --card: #fbfaf7;
+  --rule: #e2d6bf;
+  --card: #fbf6eb;
   --link: #1f1f1f;
 }
 * { box-sizing: border-box; }
@@ -39,7 +39,7 @@ a { text-decoration-thickness: 1px; text-underline-offset: 2px; }
 h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .6rem; color: var(--navy); }
 h1 a { color: inherit; text-decoration: none; }
 .window { color: var(--muted); font-style: italic; margin-top: 0; }
-.note { background: #ecebe6; color: var(--ink); border-left: 4px solid var(--ink); padding: .6rem .8rem; border-radius: 4px; }
+.note { background: #efe4cf; color: var(--ink); border-left: 4px solid var(--ink); padding: .6rem .8rem; border-radius: 4px; }
 
 .toc { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: .4rem 1.1rem 1rem; margin: 1.5rem 0 2rem; }
 .toc h2 { font: bold 14px/1.4 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: .8rem 0 .2rem; }
