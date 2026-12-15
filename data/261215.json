@@ -1,0 +1,617 @@
+{
+ "code": "261215",
+ "date": "2026-12-15",
+ "title": "The Fine Print Season",
+ "window": "Covering Monday 14 Dec, 06:00 to Tuesday 15 Dec, 06:00 (Copenhagen time)",
+ "note": "Some sources (the ECB's press release pages, CNBC, TV 2, US News) could not be opened automatically, so those facts come from the other linked sources. For the Página/12 article only the headline and introduction were readable.",
+ "stories": [
+  {
+   "region": "European Union",
+   "title": "Ifo trims its German forecast: growth now leans on the state and the AI boom",
+   "why": "Germany is the EU's largest economy and a key customer for Danish firms. A recovery that rests on public borrowing rather than private demand is more fragile, and it complicates the ECB's task.",
+   "body": "Munich's Ifo Institute lowered its outlook for Germany on Monday. It now sees output rising 1.2% this year, 1.1% in 2027 and 0.7% in 2028, slightly less in every year than it expected in the autumn. The third quarter was almost flat, at 0.1%, as another jump in energy costs, low river levels and model changeovers at car plants held back activity.\n\nWhat growth there is comes mainly from expansionary fiscal policy and foreign demand tied to AI investment. Households and companies are barely adding to it, because high energy prices are eating into purchasing power. Ifo expects inflation to accelerate in 2027, partly because a fuel discount expires, while the budget deficit widens to nearly 5% of GDP. A slowdown in the AI sector, longer energy shortages or higher US tariffs would make things worse; a deal to end the Iran war could improve them quickly.\n\n## Different interpretations\n\nIfo's reading: government spending is carrying the recovery for now, but an ageing workforce limits potential growth and the financing of social security is nearing its limits, so pressure to consolidate will build.\n\nAustrian view: in a general essay published the same day, not about Germany specifically, Frank Shostak of the Mises Institute rejects the idea that deficits can support an economy. He argues that the burden is the level of public spending itself, since it draws resources away from the private producers who create wealth.",
+   "links": [
+    {
+     "title": "Ifo Institute: press release on the winter forecast",
+     "url": "https://www.ifo.de/en/press-release/2026-12-14/ifo-institute-lowers-forecast-high-energy-prices-hold-back-recovery"
+    },
+    {
+     "title": "Ifo Institute: Economic Forecast Winter 2026",
+     "url": "https://www.ifo.de/en/facts/2026-12-14/ifo-economic-forecast-winter-2026-recovery-of-german-economy-resting-on-slim-foundation"
+    },
+    {
+     "title": "Mises Institute: Government Budget Deficits Hamper Economic Growth",
+     "url": "https://mises.org/mises-wire/government-budget-deficits-hamper-economic-growth"
+    }
+   ],
+   "table": {
+    "caption": "Ifo winter forecast for Germany",
+    "headers": [
+     "",
+     "2026",
+     "2027",
+     "2028"
+    ],
+    "rows": [
+     [
+      "GDP growth",
+      "1.2%",
+      "1.1%",
+      "0.7%"
+     ],
+     [
+      "GDP growth, autumn forecast",
+      "1.4%",
+      "1.2%",
+      "0.8%"
+     ],
+     [
+      "Inflation",
+      "2.7%",
+      "3.3%",
+      "2.6%"
+     ],
+     [
+      "Unemployment rate",
+      "6.4%",
+      "6.4%",
+      "6.0%"
+     ],
+     [
+      "Budget balance, % of GDP",
+      "-4.1%",
+      "-4.9%",
+      "-4.6%"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "European Union",
+   "title": "Brussels asks Xi for results on trade while building a tougher toolbox",
+   "why": "New EU powers over imports, investment and technology would change sourcing decisions and compliance costs for any European company with Chinese suppliers.",
+   "body": "Ursula von der Leyen and António Costa met Xi Jinping in Florida on Sunday, before the G20 summit, in what the South China Morning Post calls their first face-to-face talks since July 2025. In a joint statement the EU side asked for \"tangible and lasting results\" on market access, fair competition and dependable supply chains. The gap in goods trade has reached about a billion euros a day in China's favour.\n\nThe talks came days after the Commission presented its DiversifyEU package on 9 December, which law firm Covington analysed on Monday. One proposal targets risky dependencies, defined for goods as cases where a single source supplies at least half of EU import value, and would allow duties, minimum prices or quantity limits. Others would speed up anti-dumping measures, widen retaliation to cover foreign investment, and set security rules for connected cars. For the key tools, a qualified majority of member states would be needed to block the Commission, not to support it. Parliament and Council still have to agree, which typically takes 12 to 18 months.\n\n## Different interpretations\n\nEU view: the relationship must become more balanced and reciprocal, and Europe needs credible instruments if dialogue does not deliver.\n\nChinese view: Xi describes the imbalance as a by-product of development, to be solved by expanding trade and Chinese consumption. He warned that diversification should not become a way of cutting China out.",
+   "links": [
+    {
+     "title": "AFP via The Sun Malaysia: EU chiefs urge 'tangible' results on trade",
+     "url": "https://thesun.my/news/eu-chiefs-urge-tangible-results-on-trade-in-xi-talks-ahead-of-g20/"
+    },
+    {
+     "title": "SCMP: China commits to 'dynamic balance' in trade",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3377946/china-commits-dynamic-balance-trade-xi-jinping-tells-eu-leaders-g20-sidelines"
+    },
+    {
+     "title": "Chinese Foreign Ministry: readout of the meeting",
+     "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261214_12079114.html"
+    },
+    {
+     "title": "Covington: analysis of the Commission's package",
+     "url": "https://www.cov.com/en/news-and-insights/insights/2026/12/european-commission-proposes-broad-and-forceful-trade-and-industrial-policy"
+    }
+   ]
+  },
+  {
+   "region": "European Union",
+   "title": "The ECB after Lagarde takes shape, and so do its new banknotes",
+   "why": "Who sits on the ECB's six-member Executive Board shapes euro interest rates for years. Because the krone is pegged to the euro, those choices matter in Denmark too.",
+   "body": "The ECB's Governing Council said on Monday that it has no objection to the three people chosen by EU leaders to fill posts on the Executive Board. Pablo Hernández de Cos, who runs the Bank for International Settlements, would become president on 8 February 2027, the day after Christine Lagarde steps down. Laurence Boone, currently at Santander's corporate and investment bank in France, would start on 4 January, and Princeton economist Markus Brunnermeier on 1 June.\n\nTogether they would take over the seats of Lagarde, chief economist Philip Lane and Isabel Schnabel, renewing half of the board within five months. Each term lasts eight years and cannot be renewed. The European Parliament must still give its opinion before EU leaders make the formal appointments. The handover comes during a tightening cycle, with another rate rise widely expected this Thursday.\n\nThe same day the ECB picked the look of the next euro notes. The winning theme, rivers and birds, follows a river from the mountains to the sea and replaces the imaginary bridges and windows in use today. It scored best in an online survey with nearly 10 million responses and in a separate representative poll of 21,000 people. The first notes should circulate in the early 2030s, and existing ones will keep their value.",
+   "links": [
+    {
+     "title": "Eunews: Governing Council raises no objections on the post-Lagarde era",
+     "url": "https://www.eunews.it/en/2026/12/14/ecb-governing-council-raises-no-objections-regarding-the-post-lagarde-era/"
+    },
+    {
+     "title": "MLQ: ECB clears Hernández de Cos to succeed Lagarde",
+     "url": "https://mlq.ai/news/ecb-governing-council-clears-pablo-hernandez-de-cos-to-succeed-lagarde-as-president-in-february-2027/"
+    },
+    {
+     "title": "Central Bank of Ireland: ECB press release on the new banknotes",
+     "url": "https://www.centralbank.ie/news/article/press-release-ecb-selects-design-for-new-euro-banknotes-14-december-2026"
+    }
+   ],
+   "table": {
+    "caption": "Nominees to the ECB Executive Board",
+    "headers": [
+     "Nominee",
+     "Current role",
+     "Planned start"
+    ],
+    "rows": [
+     [
+      "Pablo Hernández de Cos (president)",
+      "General Manager, BIS",
+      "8 Feb 2027"
+     ],
+     [
+      "Laurence Boone",
+      "Santander CIB France",
+      "4 Jan 2027"
+     ],
+     [
+      "Markus Brunnermeier",
+      "Professor, Princeton",
+      "1 Jun 2027"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "European Union",
+   "title": "European shares drift lower before a crowded central bank week; Puma plunges",
+   "why": "The session shows how one weak counterparty can wreck a company's guidance, and how investors cut risk ahead of rate decisions that are nearly, but not fully, priced in.",
+   "body": "European stock markets lost their early gains on Monday. The Stoxx 600 ended 0.2% lower, with London down 0.3% and Paris down 0.2%, while Frankfurt's DAX managed a small rise. Copenhagen did worse: the C25 index fell 1.1%, pulled down by Genmab, Maersk and Novo Nordisk, although it remains about 7.6% higher this year.\n\nPuma was the day's big loser, falling more than 14%. The sportswear maker said its 2026 operating result will be worse than its previous guidance, which already pointed to a loss of 80 to 130 million euros. It blamed an impairment of about 30 million euros after a licensing partner in the US and Canada failed to pay. Stellantis lost more than 5% and large mining groups between 3% and 5%, while Bayer gained almost 5% and Vodafone nearly 4%.\n\nCaution is understandable. The ECB, the Bank of England and the Bank of Japan all decide on rates this week and each is expected to raise by a quarter point. The first and last are seen as close to certain, whereas London is a finely balanced call. Sweden and Norway are expected to hold. Inflation figures and business surveys for the euro area are also due.",
+   "links": [
+    {
+     "title": "dpa via Yahoo Finance: European stocks close weak after cautious session",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-weak-cautious-183329867.html"
+    },
+    {
+     "title": "Investing.com via Yahoo Finance: European shares edge off two-week lows",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-edge-off-two-084045554.html"
+    },
+    {
+     "title": "NPinvestor: how the C25 did on Monday (in Danish)",
+     "url": "https://npinvestor.dk/nyheder/saadan-gik-c25-mandag-ned-114-pct-med-genmab-nederst/"
+    }
+   ],
+   "table": {
+    "caption": "Index moves, Monday 14 December",
+    "headers": [
+     "Index",
+     "Change"
+    ],
+    "rows": [
+     [
+      "Stoxx 600",
+      "-0.23%"
+     ],
+     [
+      "DAX (Frankfurt)",
+      "+0.17%"
+     ],
+     [
+      "CAC 40 (Paris)",
+      "-0.17%"
+     ],
+     [
+      "FTSE 100 (London)",
+      "-0.31%"
+     ],
+     [
+      "C25 (Copenhagen)",
+      "-1.14%"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "United States",
+   "title": "Trump unveils trade pacts with India and Vietnam, but the fine print is missing",
+   "why": "Headline numbers in trade deals often mix targets, intentions and binding commitments. Telling them apart is essential when judging the effect on companies and supply chains.",
+   "body": "President Donald Trump used the opening day of the G20 summit in Florida to announce deals with two fast-growing Asian exporters. He put the value of the Indian agreement at no less than $500 billion. According to Delhi, India intends to buy that amount of American goods over five years, including energy, aircraft, chips and coking coal, but only subject to availability and commercial terms. India gains easier access for textiles, leather and jewellery, and keeps protection for dairy, meat and other sensitive farm products.\n\nThe tariff India will face is not settled. A rate of 17% has been proposed, but Reuters reports that it depends on a US investigation and is unlikely to be final before early 2027. The sources also differ on the legal status: Reuters and Al Jazeera describe a signed deal, while Business Standard says talks are substantially concluded and formal signature comes later.\n\nWith Vietnam, the leaders signed a declaration that negotiations are complete. Trump says Hanoi will scrap tariffs on nearly all US exports and ease other barriers. Vietnamese firms agreed to buy more than $2.6 billion of farm goods. Details are still to be finalised.\n\n## Different interpretations\n\nSupportive view: the pacts lower the risk of new tariff shocks and open large markets to US exporters.\n\nSceptical view: analysts cited by Al Jazeera doubt the $500 billion figure and note that much of the substance is absent.",
+   "links": [
+    {
+     "title": "Reuters via Yahoo Finance: Trump signs trade deal with India",
+     "url": "https://finance.yahoo.com/news/india-us-likely-sign-trade-160610772.html"
+    },
+    {
+     "title": "Al Jazeera: US and India announce trade deal at G20 summit",
+     "url": "https://aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+    },
+    {
+     "title": "Business Standard: timeline of US tariffs on India",
+     "url": "https://business-standard.com/economy/news/from-penalties-to-proposed-17-rate-a-timeline-of-us-tariffs-on-india-126121500208_1.html"
+    },
+    {
+     "title": "Kazinform: US and Vietnam conclude trade negotiations",
+     "url": "https://qazinform.com/news/us-and-vietnam-conclude-trade-negotiations-at-g20-summit-in-miami-c42660"
+    }
+   ],
+   "table": {
+    "caption": "US tariff rate on Indian goods",
+    "headers": [
+     "Period",
+     "Rate"
+    ],
+    "rows": [
+     [
+      "2025 peak, including Russian oil penalty",
+      "50%"
+     ],
+     [
+      "February 2026 framework",
+      "18%"
+     ],
+     [
+      "Now proposed, not final",
+      "17%"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "United States",
+   "title": "Wall Street's bounce fades and the S&P 500 sinks below 7,000",
+   "why": "The S&P 500 is now more than 10% below its October peak, the usual definition of a correction. Shares fell even though bond yields eased, a hint that growth worries are joining rate worries.",
+   "body": "US shares opened the week higher and then turned around. The S&P 500 lost 1.15% to close at 6,984.58, the Nasdaq Composite fell by a similar amount and the Dow Jones dropped almost 500 points. The S&P 500 stands about 10.7% below its record close of 6 October and is only 2% up for the year; the Nasdaq has almost wiped out its gain for 2026.\n\nBanks were among the heaviest drags. Investors fear that higher borrowing costs will slow the economy after the Federal Reserve raised rates on 9 December and pencilled in further increases, with its median projection for the policy rate at 4.6% by the end of 2027. AI-related stocks gave back most of an early rally, and the semiconductor index fell 3%. Boeing and Intel each lost more than 5%, while Tesla rose almost 4%.\n\nGovernment bonds attracted some buyers: the ten-year Treasury yield slipped two hundredths of a point to 4.86%. The VIX, which measures expected volatility, climbed to 24.6. Falling shares together with falling yields usually mean that investors are worrying more about growth than about inflation, although a single session proves little. Retail sales and producer prices due this week will test that reading.",
+   "links": [
+    {
+     "title": "AP via Yahoo Finance: How major US stock indexes fared Monday",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+    },
+    {
+     "title": "CEO Economy: S&P 500 sinks 1.15%",
+     "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-14"
+    },
+    {
+     "title": "StockTitan: pre-market coverage and Fed projections",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
+    }
+   ],
+   "table": {
+    "caption": "US markets, Monday 14 December",
+    "headers": [
+     "",
+     "Close",
+     "Day",
+     "Year to date"
+    ],
+    "rows": [
+     [
+      "S&P 500",
+      "6,984.58",
+      "-1.15%",
+      "+2.03%"
+     ],
+     [
+      "Dow Jones",
+      "48,499.55",
+      "-1.01%",
+      "+0.91%"
+     ],
+     [
+      "Nasdaq Composite",
+      "23,308.75",
+      "-1.18%",
+      "+0.29%"
+     ],
+     [
+      "Russell 2000",
+      "2,620.58",
+      "-0.97%",
+      "+5.59%"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "United States",
+   "title": "Oracle's AI cloud more than doubles, and burns $24 billion in a quarter",
+   "why": "A textbook case of profit versus cash flow: sales and margins look excellent while the company funds a huge investment programme with debt, new shares and customers' money.",
+   "body": "Oracle reported results on Monday after the close that beat expectations. Revenue for the quarter to November rose 38% to $22.1 billion, and the part of its cloud business that rents out computing power, much of it for AI, grew 146% to $10 billion. Adjusted earnings per share came to $2.04, ahead of the roughly $1.89 analysts had expected, though earnings under standard accounting rules fell to $1.58 from $2.10 a year earlier.\n\nThe bill is enormous. Oracle invested $30.8 billion in three months, and free cash flow was minus $24.4 billion, well below forecasts. It raised about $20 billion during the quarter, half from shares and half from bonds, and carries around $135 billion of borrowings. The order backlog, $638 billion, is far above last year's but $26 billion smaller than in August.\n\nThe shares, which have roughly halved this year, rose about 5% in late trading.\n\n## Different interpretations\n\nOptimistic view: demand is real, with $42 billion of new cloud contracts from Google, Meta and others. Management says it is fully funded to fiscal 2030, apart from refinancing, and expects positive free cash flow in the second half of fiscal 2028.\n\nCautious view: S&P has cut the credit rating to BBB-, the lowest investment grade, and estimates that OpenAI accounts for about half the backlog, a concentration Oracle has not confirmed.",
+   "links": [
+    {
+     "title": "Oracle: second-quarter results (SEC filing)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm"
+    },
+    {
+     "title": "Global 1 News: Oracle beats guidance, backlog shrinks",
+     "url": "https://global1.news/oracle-beats-guidance-cash-burn-backlog-shrinks"
+    },
+    {
+     "title": "The Bay Area Brief: Oracle shares jump after hours",
+     "url": "https://thebayareabrief.com/articles/oracle-earnings-q2-fiscal-2027-cloud-infrastructure-146-percent-rpo-638-billion-stock-after-hours-dec-14-2026"
+    }
+   ],
+   "table": {
+    "caption": "Oracle, quarter ended 30 November 2026",
+    "headers": [
+     "",
+     "Amount",
+     "Change on year"
+    ],
+    "rows": [
+     [
+      "Revenue",
+      "$22.1bn",
+      "+38%"
+     ],
+     [
+      "Cloud infrastructure revenue",
+      "$10.0bn",
+      "+146%"
+     ],
+     [
+      "GAAP earnings per share",
+      "$1.58",
+      "-25%"
+     ],
+     [
+      "Order backlog",
+      "$638bn",
+      "+$115bn"
+     ],
+     [
+      "Capital expenditure",
+      "$30.8bn",
+      "n/a"
+     ],
+     [
+      "Free cash flow",
+      "-$24.4bn",
+      "n/a"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "World",
+   "title": "China's factories slow and investment shrinks faster as demand stays weak",
+   "why": "China's weak domestic demand pushes its producers to sell abroad, which feeds trade tensions with Europe and the US and puts pressure on prices for competing firms.",
+   "body": "China's economy lost more momentum in November, according to figures published on Tuesday morning. Industrial production grew 4.6% from a year earlier, less than in October and below forecasts. Retail sales rose just 0.5%, marginally better than the month before but again short of expectations, and online sales around the Singles' Day shopping festival grew far more slowly than last year.\n\nInvestment is the weakest point. Spending on fixed assets such as factories, infrastructure and housing fell 8.9% in the first eleven months, a steeper decline than in the period to October. Property development was down 22%, and infrastructure and manufacturing investment also shrank. Foreign demand remains the support: exports rose more than 23% in yuan terms, and high-tech manufacturing output grew 18%. The official growth target for 2026 is 4.5% to 5%.\n\nThe data appeared just before a planned meeting between Trump and Xi in Florida. The two countries' trade truce expires on 10 January.\n\n## Different interpretations\n\nWait-and-see view: leaders gave no sign of large stimulus at last week's policy meeting, and analysts see little appetite for it unless exports falter. Pinpoint's Zhiwei Zhang thinks weaker foreign demand could change that.\n\nPessimistic view: ING's Lynn Song reads the investment slump as evidence of poor confidence in most sectors, and Capital Economics expects a cooling AI boom to weigh on industry next year.",
+   "links": [
+    {
+     "title": "Reuters via Investing.com: China's factory output slows in November",
+     "url": "https://www.investing.com/news/economy-news/chinas-factory-output-slows-in-november-retail-sales-pick-up-slightly-5086103"
+    },
+    {
+     "title": "ActionForex: China industrial output slows to 4.6%",
+     "url": "https://www.actionforex.com/live-comments/664170-china-industrial-output-slows-to-4-6-retail-sales-and-investment-miss-expectations/"
+    }
+   ],
+   "table": {
+    "caption": "China, change on a year earlier",
+    "headers": [
+     "",
+     "November",
+     "October",
+     "Reuters forecast"
+    ],
+    "rows": [
+     [
+      "Industrial output",
+      "4.6%",
+      "4.8%",
+      "5.0%"
+     ],
+     [
+      "Retail sales",
+      "0.5%",
+      "0.4%",
+      "0.7%"
+     ],
+     [
+      "Fixed investment, year to date",
+      "-8.9%",
+      "-8.1%",
+      "-8.3%"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "World",
+   "title": "Oil steadies near $85 as OPEC trims its demand forecast again",
+   "why": "Energy costs are the main force behind this year's inflation and rate rises. The wide gap between OPEC and IEA forecasts shows how uncertain that driver remains.",
+   "body": "Oil prices found a floor on Monday after Friday's 6% slump. Brent crude settled almost unchanged at $84.78 a barrel and US crude rose 0.4% to $77.52. Trading was thin ahead of the holidays, and another attack on a tanker reminded the market that the war between the US and Iran, now in its tenth month, can still disrupt supply.\n\nIn its monthly report OPEC cut its estimate of growth in world demand this year to just 0.12 million barrels a day, its seventh reduction of 2026; in January it had expected 1.38 million. It left its forecast for a strong rebound of 2.55 million in 2027 untouched. Saudi Arabia told the group that its output fell about 12% in November to 9.3 million barrels a day, although the amount it supplied to the market actually rose. The kingdom and Abu Dhabi's state producer both lowered the premiums they will charge in January.\n\n## Different interpretations\n\nSurplus view: the International Energy Agency believes demand is shrinking this year, by 2.7 million barrels a day, and still expects the second-largest surplus on record in 2027, with Gulf exports nearly back to pre-war levels.\n\nTightness view: consultancy Energy Aspects calls the market precariously balanced and sees it tightening in January, while a Commonwealth Bank of Australia analyst thinks even a limited escalation could take prices to $100-115.",
+   "links": [
+    {
+     "title": "Bloomberg via Rigzone: Oil rises as supply risks cloud surplus outlook",
+     "url": "https://www.rigzone.com/news/wire/oil_rises_as_supply_risks_cloud_surplus_outlook-14-dec-2026-185311-article/"
+    },
+    {
+     "title": "Invezz: OPEC cuts 2026 demand growth view",
+     "url": "https://invezz.com/news/2026/12/14/oil-price-today-opec-cuts-2026-demand-growth-saudi-output-falls/"
+    }
+   ],
+   "table": {
+    "caption": "Two views of world oil demand, change in million barrels a day",
+    "headers": [
+     "Forecaster",
+     "2026",
+     "2027"
+    ],
+    "rows": [
+     [
+      "OPEC",
+      "+0.12",
+      "+2.55"
+     ],
+     [
+      "IEA",
+      "-2.7",
+      "+2.2"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "World",
+   "title": "Bank of England faces a knife-edge vote on raising rates to 4.25%",
+   "why": "A split committee is a useful lesson in how policymakers weigh stubborn inflation against a weakening economy, and the result will move the pound, UK mortgages and European bond markets.",
+   "body": "The Bank of England decides on Thursday whether to lift its main rate from 4% to 4.25%. Deutsche Bank and Goldman Sachs both expect an increase, but only just: each forecasts a vote of five to four. Deutsche puts the probability of a move this week at 51%, with a delay until February almost as likely. Financial markets are more confident and price in roughly a three-in-four chance, and Governor Andrew Bailey has done nothing to discourage them.\n\nThe expected dissenters, who would prefer to wait, are deputy governors Sarah Breeden and Dave Ramsden and external members Swati Dhingra and Alan Taylor. Deutsche also sees some risk that Catherine Mann votes for a half-point rise, which would split the committee three ways. Both banks expect cautious wording about the future, with further tightening described as possible rather than likely.\n\nThe housing market is already feeling the strain. Asking prices fell 2.9% in December, according to the property site Rightmove, the largest drop for that month since 2012.\n\n## Different interpretations\n\nOne and done: Goldman sees growth slowing over the winter and the labour market softening, and expects the rate to stay at 4.25% throughout 2027.\n\nOne more to come: Deutsche forecasts another increase in the second quarter of 2027, once the April inflation figures are known, followed by a pause until spring 2028.",
+   "links": [
+    {
+     "title": "Investing.com via Yahoo Finance: BoE preview, economists split on 2027 path",
+     "url": "https://finance.yahoo.com/economy/policy/articles/boe-preview-economists-expect-december-082524481.html"
+    },
+    {
+     "title": "dpa via Yahoo Finance: European close, including Rightmove house prices",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-weak-cautious-183329867.html"
+    }
+   ]
+  },
+  {
+   "region": "World",
+   "title": "Bitcoin slips back below $47,000 as investors flee risk",
+   "why": "Bitcoin is trading like a risky technology asset rather than a safe haven, which matters when deciding what role, if any, it plays in a diversified portfolio.",
+   "body": "Bitcoin gave up its weekend gains on Monday, falling about 2.4% to around $46,400 by the evening in New York. The decline followed the stock market, where technology shares turned lower, and came with forced sales: more than $320 million of leveraged crypto positions were closed within 24 hours. The price is now more than 60% below the record of about $126,000 set in October 2025, and some 31% lower than a month ago.\n\nFund flows had pointed the other way. US exchange-traded funds that hold bitcoin attracted about $571 million last week, their first weekly inflow after six weeks of withdrawals, although the mood was already fading by Friday. Fidelity's fund alone took in about $606 million, more than the net total, so the recovery in demand is narrower than the total suggests.\n\nThe main obstacle is still monetary policy. With the Federal Reserve raising rates and signalling more to come, safe assets pay an attractive return, while bitcoin pays none. Concern that advances in quantum computing and AI could one day weaken the network's security is also said to be keeping some buyers away. Sentiment is described as extremely fearful. Some investors treat that as a contrarian buying signal, but it offers no guarantee that prices have reached the bottom.",
+   "links": [
+    {
+     "title": "The Motley Fool: Crypto slides as risk-off mood prevails",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/crypto-market-today-dec-14-crypto-slides-as-risk-off-mood-prevails/"
+    },
+    {
+     "title": "Fortune: Current price of bitcoin for December 14, 2026",
+     "url": "https://fortune.com/article/price-of-bitcoin-12-14-2026/"
+    }
+   ]
+  },
+  {
+   "region": "Denmark",
+   "title": "Danish government set to lift its 2026 growth forecast to 4.2%",
+   "why": "Growth among the fastest in Europe looks impressive, but the figure without pharma shows how much one industry distorts the Danish picture, which matters for judging jobs, wages and public finances.",
+   "body": "The Danish economy is heading for growth of 4.2% this year, up from the 3.7% the government forecast in August. The number comes from the new economic report (Økonomisk Redegørelse), which TV 2 and Børsen obtained on Monday; acting tax and growth minister Lars Aagaard is due to present it today, so the figures should be treated as press reports until then.\n\nThe pharmaceutical industry, led by Novo Nordisk, explains much of the strength. Without it, growth would be 2.4%, according to Børsen, still a solid result. The sector's extra push is expected to fade in 2027, when growth is put at 2.1%, a little better than the 1.8% foreseen earlier. The minister said the economy is doing well and compares impressively with the rest of Europe.\n\nPrices are rising somewhat faster than thought. The report reportedly puts average inflation at 1.9% this year, compared with 1.6% in the August forecast, and 1.8% next year. That is far calmer than in the euro area, where inflation was 3.7% in November. In the most recent monthly figure, Danish consumer prices were up 2.3%, with electricity much more expensive than in October, while core inflation eased to 1.4%, according to the Danish Chamber of Commerce.",
+   "links": [
+    {
+     "title": "Ritzau via Bornholms Tidende: Danish economy to grow 4.2% (in Danish)",
+     "url": "https://tidende.dk/ind-og-udland/erhverv-politik/medier-danmarks-oekonomi-vokser-med-42-procent-af-bnp/411160"
+    },
+    {
+     "title": "Ritzau via Avisen Danmark: same report (in Danish)",
+     "url": "https://avisendanmark.dk/politik/medier-danmarks-oekonomi-vokser-med-4-2-procent-af-bnp"
+    },
+    {
+     "title": "Dansk Erhverv: weekly key figures (in Danish)",
+     "url": "https://www.danskerhverv.dk/politik-og-analyser/nogletal/"
+    }
+   ],
+   "table": {
+    "caption": "Reported government forecast for Denmark",
+    "headers": [
+     "",
+     "2026",
+     "2027"
+    ],
+    "rows": [
+     [
+      "GDP growth, new",
+      "4.2%",
+      "2.1%"
+     ],
+     [
+      "GDP growth, previous",
+      "3.7%",
+      "1.8%"
+     ],
+     [
+      "GDP growth without pharma",
+      "2.4%",
+      "n/a"
+     ],
+     [
+      "Inflation, new",
+      "1.9%",
+      "1.8%"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "Denmark",
+   "title": "Vestas wins its biggest Danish order since 2013 for a wind, solar and battery park",
+   "why": "Combining wind, solar and storage behind one grid connection is a business-model answer to bottlenecks and volatile power prices, and a possible way to revive onshore wind in Denmark.",
+   "body": "Vestas has received a 68 MW order from the Danish energy group NRGi for the Tuekær project, described as the country's largest hybrid renewable plant. The manufacturer will deliver and install 15 turbines of 4.5 MW each, starting in mid-2028, and will maintain them under a 15-year service agreement. Vestas says it has not had a larger order in its home market since 2013.\n\nWhat makes the project interesting is the combination. Next to the turbines, NRGi plans 75 MWp of solar panels and a 60 MW battery, all sharing a single connection to the grid. Wind and sun tend to produce at different times, and the battery can store power when prices are low and sell it when they are high. That spreads the cost of scarce grid capacity over more production and makes income less dependent on the weather.\n\nThe turbine towers will be made with low-emission steel, which Vestas says reduces each turbine's carbon footprint by more than 20% compared with conventional steel.\n\nThe order is small for a global manufacturer, and it also shows how quiet the home market has been: NRGi's chief executive, Jacob Vittrup, says the expansion of onshore wind in Denmark has almost come to a standstill. Long-term service contracts such as this one are valuable to Vestas because they bring steady revenue long after the turbines are installed.",
+   "links": [
+    {
+     "title": "Energy Global: Vestas wins 68 MW order for hybrid energy project in Denmark",
+     "url": "https://energyglobal.com/wind/14122026/vestas-wins-68-mw-order-for-landmark-hybrid-energy-project-in-denmark"
+    }
+   ],
+   "table": {
+    "caption": "The Tuekær hybrid project",
+    "headers": [
+     "Component",
+     "Size"
+    ],
+    "rows": [
+     [
+      "Wind turbines",
+      "15 x 4.5 MW (about 68 MW)"
+     ],
+     [
+      "Solar panels",
+      "75 MWp"
+     ],
+     [
+      "Battery storage",
+      "60 MW"
+     ],
+     [
+      "Service agreement",
+      "15 years"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "Argentina",
+   "title": "Argentina's country risk nears 1,000 points as the January debt bill approaches",
+   "why": "Country risk sets the price at which Argentina's government and companies can borrow. Near 1,000 points, market funding is practically closed, so each dollar for January has to be found elsewhere.",
+   "body": "Argentina's country risk, the extra yield investors demand over US bonds, climbed to 971 basis points on Monday. Dollar bonds fell about 1% and the central bank bought no foreign currency for a third session in a row. The wholesale dollar stayed at 1,629 pesos, while the informal rate reached 1,700. Shares went the other way, with the Merval index up 1.8%.\n\nAttention is on 9 January, when about $4.4 billion is due to bondholders. Economy minister Luis Caputo says $2.6 billion will come from several sources, including an IMF disbursement of some $900 million that the Fund's board is expected to consider this month, the sale of the water company AySA, and loans backed by regional development banks. The remaining $1.8 billion would be bought from the central bank with pesos from the budget surplus. Caputo is also due to meet US Treasury Secretary Scott Bessent around the G20.\n\nNovember inflation is published this evening, Copenhagen time. Analysts in the central bank's survey expect 1.8%, after 2.2% in October.\n\n## Different interpretations\n\nGovernment view: the fiscal surplus pays for the dollars, so the January payment is covered.\n\nMarket view: brokers Adcap and Balanz stay neutral on dollar bonds, Adcap until the January funding is clear and Balanz citing few short-term triggers and the 2027 elections.\n\nLeft-leaning view: Página/12 stresses that savers buying dollars and companies sending profits abroad absorb much of the trade surplus, and that currency tension could grow in the election year.",
+   "links": [
+    {
+     "title": "Infobae: country risk nears 1,000 points (in Spanish)",
+     "url": "https://www.infobae.com/economia/2026/12/14/el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-el-banco-central-no-compro-dolares-por-tercer-dia-consecutivo/"
+    },
+    {
+     "title": "Infobae: the dollars arriving for January's maturities (in Spanish)",
+     "url": "https://www.infobae.com/economia/2026/12/14/ansiedad-financiera-los-dolares-que-llegan-esta-semana-para-afrontar-los-vencimientos-de-enero/"
+    },
+    {
+     "title": "MDZ: awaiting the Caputo-Bessent meeting (in Spanish)",
+     "url": "https://www.mdzol.com/economia/2026/12/14/a-la-espera-de-la-cumbre-de-caputo-con-bessent-el-riesgo-pais-ascendio-a-971-puntos-2002207.html"
+    },
+    {
+     "title": "Página/12: many dollars come in, but they also leave (in Spanish)",
+     "url": "https://www.pagina12.com.ar/2026/12/14/ingresan-muchos-dolares-pero-tambien-salen/"
+    }
+   ],
+   "table": {
+    "caption": "Argentina on Monday 14 December",
+    "headers": [
+     "Indicator",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Country risk",
+      "971 points"
+     ],
+     [
+      "Wholesale dollar",
+      "1,629 pesos"
+     ],
+     [
+      "Informal (blue) dollar",
+      "1,700 pesos"
+     ],
+     [
+      "Gross reserves",
+      "$49.7bn"
+     ],
+     [
+      "Due to bondholders on 9 January",
+      "about $4.4bn"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "Argentina",
+   "title": "YPF secures a $1.7 billion loan from twelve global banks",
+   "why": "While the state struggles to borrow, a company with export income in dollars can. The structure shows how collateral-like cash flows can partly overcome high country risk.",
+   "body": "YPF, Argentina's state-controlled oil company, has agreed a syndicated loan of up to $1.7 billion, presented as the largest corporate financing ever obtained by an Argentine company. Santander led a group of twelve international banks that also includes J.P. Morgan, Citi, Goldman Sachs, BBVA, Deutsche Bank, Bank of China and ICBC.\n\nThe money will be paid out during 2027 and 2028. No repayment of principal is needed for the first 30 months, and the loan runs for up to 66 months, with final maturity in 2032. Support comes from two long-term contracts to export oil to foreign buyers, which give lenders a claim linked to dollar income rather than to the Argentine economy. The report does not mention the interest rate or fees, so it is not possible to say how expensive the deal is.\n\nYPF will use the funds for its plan to expand unconventional production. It also frees up resources for the Argentina LNG export project, which recently received its final investment decision.\n\nThe contrast with the government is striking. On the same day country risk rose to 971 points, and the Treasury is assembling the January debt payment from multilateral loans, a privatisation and purchases from the central bank. For lenders, long grace periods and export-backed repayment shift the focus from sovereign risk to oil prices and YPF's ability to deliver the barrels. The deal rests on a company press release, so independent analysis of the terms is still to come.",
+   "links": [
+    {
+     "title": "MDZ: YPF obtains international syndicated loan of US$1.7 billion (in Spanish)",
+     "url": "https://www.mdzol.com/economia/2026/12/14/ypf-obtiene-un-prestamo-sindicado-internacional-corporativo-por-us-1700-millones-1999863.html"
+    },
+    {
+     "title": "MDZ: country risk rises to 971 points (in Spanish)",
+     "url": "https://www.mdzol.com/economia/2026/12/14/a-la-espera-de-la-cumbre-de-caputo-con-bessent-el-riesgo-pais-ascendio-a-971-puntos-2002207.html"
+    }
+   ]
+  }
+ ]
+}
