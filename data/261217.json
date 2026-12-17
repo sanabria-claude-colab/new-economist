@@ -1,0 +1,588 @@
+{
+  "code": "261217",
+  "date": "2026-12-17",
+  "title": "The Night Before the Hike",
+  "window": "Covering Wednesday 16 Dec, 06:00 to Thursday 17 Dec, 06:00 (Copenhagen time)",
+  "note": "The ECB and Bank of England decisions come later today, after this edition. Some original pages could not be read automatically (Statistics Denmark's and Eurostat's release lists, CNBC, Bloomberg, and the full text of the Commission's India announcement), so those facts come from the other linked sources, or may be missing. The articles from Página/12, Ámbito, Agence Europe, Avisen Danmark and The Local were only partly readable. The two Danish stories were announced on Tuesday afternoon or earlier and reported again on Wednesday.",
+  "stories": [
+    {
+      "region": "European Union",
+      "title": "Euro area growth fades on the eve of an expected ECB hike, and shares slide",
+      "why": "A central bank that raises rates while activity slows faces the classic trade-off between inflation and growth. Denmark normally follows the ECB, so the decision also reaches Danish variable-rate loans.",
+      "body": "Business activity in the euro area grew at its slowest pace in six months in December. The flash purchasing managers' index (PMI), a monthly company survey in which 50 separates growth from decline, fell from 51.9 to 51.3, while economists had expected a small rise. Germany lost a lot of speed but still grew; France shrank faster than in November.\n\nThere was better news on prices: companies' costs rose at the slowest rate in four months and their selling prices at the slowest since March.\n\nThe survey arrived one day before the European Central Bank announces its decision, today at 14:15 Copenhagen time. A rise in the deposit rate from 2.50% to 2.75% is widely expected, so attention will be on the signals for 2027.\n\nStock markets took it badly. The Stoxx 600 lost 0.9% to 629.03, its fifth decline in a row and the lowest close since 26 November. Luxury shares fell 3.1% to a four-year low and Stellantis dropped more than 9% after reports that it was paying suppliers late. Copenhagen resisted: the C25 gained 0.13%, thanks to a 5% jump in Vestas, although Danske Bank fell 2.1%.\n\n## Different interpretations\n\nCautious view: Chris Beauchamp of IG sees an orderly retreat before Christmas so far, but warns that it could turn into something bigger.\n\nPolicy view: Fiona Cincotta of StoneX expects the ECB to go ahead with a third hike and thinks it will hold back growth into 2027.",
+      "links": [
+        {
+          "title": "MLQ.ai: UK and euro zone flash PMIs miss forecasts",
+          "url": "https://mlq.ai/news/german-and-french-flash-pmis-miss-forecasts-as-france-shrinks-faster/"
+        },
+        {
+          "title": "Reuters via Yahoo Finance: European shares slide as soft PMI data adds to growth fears",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slide-soft-euro-180023438.html"
+        },
+        {
+          "title": "NPinvestor: C25 closes 0.13% higher (in Danish)",
+          "url": "https://npinvestor.dk/nyheder/39-danske-aktier-steg-onsdag-og-c25-lukkede-013-pct-hoejere"
+        },
+        {
+          "title": "Myntr: What the ECB's 17 December meeting means for loans (in Danish)",
+          "url": "https://myntr.dk/artikler/ecb-rentemoede-17-december-2026-laan-og-opsparing"
+        }
+      ],
+      "table": {
+        "caption": "Flash PMI, December 2026 (above 50 = growth)",
+        "headers": [
+          "",
+          "December",
+          "Expected",
+          "November"
+        ],
+        "rows": [
+          [
+            "Euro area, composite",
+            "51.3",
+            "52.0",
+            "51.9"
+          ],
+          [
+            "Euro area, services",
+            "50.9",
+            "51.5",
+            "51.4"
+          ],
+          [
+            "Euro area, manufacturing",
+            "52.1",
+            "52.9",
+            "53.0"
+          ],
+          [
+            "Germany, composite",
+            "53.1",
+            "55.4",
+            "55.9"
+          ],
+          [
+            "France, composite",
+            "46.0",
+            "47.7",
+            "47.1"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "European Union",
+      "title": "The EU and India sign their trade deal, nearly twenty years after talks began",
+      "why": "It is a live example of trade diversification: both sides are securing new markets while US tariffs make the American one less certain. It also shows how long the road is from signature to lower tariffs.",
+      "body": "The EU and India signed their free trade agreement in Brussels on Wednesday, with Prime Minister Narendra Modi present. Talks started in 2007, stopped in 2013, restarted in 2022 and ended in a political agreement last January. Together the two economies have about two billion people and roughly a quarter of world output.\n\nIndia will remove or reduce tariffs on almost 97% of what it buys from the EU by value. Cars are the most visible case: duties of up to 110% will come down in steps to 10%, within a yearly quota of 250,000 vehicles. Brussels expects its exporters to save around €4 billion a year in duties. Dairy, beef, sugar and rice remain protected.\n\nNothing changes immediately. The European Parliament must give its consent, probably in the first half of 2027, and India has to complete its own procedure. The EU's carbon border charge, a sore point for Indian steel, is dealt with in a separate annex, and the EU has promised €500 million in climate support over two years.\n\nDanish business groups DI and Dansk Erhverv welcomed the deal. According to the news agency Ritzau, it could raise Danish exports by six billion, presumably kroner.",
+      "links": [
+        {
+          "title": "European Commission: EU and India sign landmark Free Trade Agreement",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
+        },
+        {
+          "title": "Euronews: EU summit live, leaders meet Modi after signature",
+          "url": "https://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature"
+        },
+        {
+          "title": "Al Jazeera: What's on the agenda as EU and India sign trade deal",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal"
+        },
+        {
+          "title": "The Brussels Times: Council green light for the trade pact (background, 10 Dec)",
+          "url": "https://www.brusselstimes.com/2444678/eu-council-greenlights-singing-of-e180-billion-trade-pact-with-india"
+        },
+        {
+          "title": "Avisen Danmark: Danish business expects higher exports (in Danish)",
+          "url": "https://avisendanmark.dk/udland/dansk-erhvervsliv-forventer-at-eu-aftale-med-indien-vil-oege-eksport"
+        }
+      ],
+      "table": {
+        "caption": "Indian tariffs on EU goods",
+        "headers": [
+          "Product",
+          "Today, up to",
+          "Under the deal"
+        ],
+        "rows": [
+          [
+            "Cars (within quota)",
+            "110%",
+            "10%"
+          ],
+          [
+            "Wine",
+            "150%",
+            "20–30%"
+          ],
+          [
+            "Spirits",
+            "150%",
+            "40%"
+          ],
+          [
+            "Beer",
+            "110%",
+            "50%"
+          ],
+          [
+            "Machinery",
+            "44%",
+            "0%"
+          ],
+          [
+            "Pharmaceuticals",
+            "11%",
+            "0%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "European Union",
+      "title": "The EU's long-term budget slips to January as Washington attacks the digital tax",
+      "why": "The budget for 2028–2034 decides who pays for Europe's priorities. A tax on large tech firms would give the EU its own income, but it risks a new trade conflict with the United States.",
+      "body": "EU leaders had hoped to use this week's summit to make progress on the 2028–2034 budget. Instead they met for one shortened day on Wednesday and left the subject out. Spain's outgoing prime minister, Pedro Sánchez, said a caretaker government lacks the mandate for such a decision, so the talks have moved to the second half of January.\n\nThe most delicate question is how to pay for it. One option is an EU-wide tax on digital services, which Commission President Ursula von der Leyen says has broad support. On Wednesday US Treasury Secretary Scott Bessent wrote that he had told Emmanuel Macron at the G20 that Washington \"strongly opposes\" both that idea and the existing French version, because he believes they single out American companies.\n\nFrance has charged 3% on certain digital revenues of very large companies since 2019. Part of the cost reaches customers: Google will raise its surcharge on advertisements shown in France from 2% to 3% in January.\n\n## Different interpretations\n\nSupporters: the main centrist groups in the European Parliament reportedly want a digital tax as a condition for approving the budget.\n\nOpponents: Ireland, the European base of many US tech firms, rejects the tax, and since the budget needs unanimity a single country can block it.",
+      "links": [
+        {
+          "title": "IANS via Social News XYZ: US confronts France over digital taxes at G20",
+          "url": "https://www.socialnews.xyz/2026/12/16/us-confronts-france-over-digital-taxes-at-g20/"
+        },
+        {
+          "title": "Euronews: EU summit live blog, 16 December",
+          "url": "https://www.euronews.com/2026/12/16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature"
+        },
+        {
+          "title": "Matrix News: Parliament coalition makes digital tax a condition",
+          "url": "https://web.matrixnews.in/news/tfnqjtktl2erq/eu-parliament-coalition-makes-digital-tax-a-condition-for-budget-support"
+        },
+        {
+          "title": "European Council: António Costa's remarks after the summit",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-16-december-2026/"
+        }
+      ]
+    },
+    {
+      "region": "European Union",
+      "title": "Brussels makes it easier for governments to subsidise companies",
+      "why": "State aid rules exist so that rich countries cannot simply outspend their neighbours. Loosening them speeds up investment, but it tests the level playing field of the single market.",
+      "body": "The European Commission adopted a new General Block Exemption Regulation on Wednesday. This is the rulebook that lists which subsidies governments can give without asking Brussels for permission first. It applies from 1 January 2027.\n\nThe list becomes longer and the conditions lighter. Public money can cover all the costs of small innovation projects, up to €880,000. Start-ups and scale-ups will not be classified as companies in difficulty during their first ten years, a label that has kept many loss-making young firms away from aid. There is also more room for clean transport, decarbonisation, digitalisation of smaller companies and energy renovation of affordable housing.\n\nRegions on the EU's eastern border can receive an extra top-up because of the effects of Russia's war. Aid may come as grants, tax breaks or cheap loans.\n\nThe regulation already matters a great deal in practice: it covered 69% of active aid measures in 2025, against 57% in 2015.\n\nThe economic question is who benefits. Faster approval helps every government on paper, but countries with healthy public finances, such as Denmark, have more money to use the new freedom than highly indebted ones.",
+      "links": [
+        {
+          "title": "Agence Europe: Commission unveils Block Exemption Regulation applicable from early 2027",
+          "url": "https://agenceurope.eu/en/bulletin/article/14005/21/european-commission-unveils-block-exemption-regulation-applicable-from-early-2027"
+        },
+        {
+          "title": "ATHENA Grant Office: Commission adopts new State aid regulation",
+          "url": "https://grantoffice.athenauni.eu/2026/12/16/commission-adopts-new-state-aid-general-block-exemption-regulation/"
+        },
+        {
+          "title": "Reuters via GSM Global: Commission adopts simplified state aid rules",
+          "url": "https://gsmglobalnews.com/article/d20261216-sub13126-eustateaid1.html"
+        }
+      ]
+    },
+    {
+      "region": "United States",
+      "title": "The US economy loses speed while its cost problem returns",
+      "why": "Weak growth and stubborn costs together are the hardest mix for a central bank, because the cure for one makes the other worse. It explains why Fed officials avoid promising anything for 2027.",
+      "body": "Two reports on Wednesday suggested that American growth is cooling. Retail sales did not grow in November compared with October and stood at $748.7 billion, 6.2% more than a year earlier. The detail was less gloomy: leaving out volatile categories such as cars and petrol, sales rose 0.7%.\n\nThe December business survey from S&P Global was weaker. Its composite index fell to 51.3, a nine-month low, and factory output shrank for the first time since May 2025. S&P Global's Chris Williamson estimates that this matches annual growth of only about 1% in December. Companies' costs accelerated for the first time in four months, yet they found it harder to pass them on to customers.\n\nFed Vice Chair Michelle Bowman said the same morning that inflation has been more persistent than she expected and that lowering it remains her priority. She also stressed that policy is not on a fixed path and that cheaper energy could ease the pressure. The Fed raised its rate to 4.00–4.25% last week.\n\n## Different interpretations\n\nHawkish reading: solid core sales and rising costs support another increase, and one market summary puts the odds of a move in January at about 80%.\n\nDovish reading: with factories contracting and shoppers pausing, the increases already made may be enough.",
+      "links": [
+        {
+          "title": "Federal Reserve: Speech by Vice Chair Bowman (PDF)",
+          "url": "https://www.federalreserve.gov/newsevents/speech/files/bowman20261216a.pdf"
+        },
+        {
+          "title": "Market Chameleon: Retail sales flat in November",
+          "url": "https://marketchameleon.com/articles/b/2026/12/16/retail-sales-november-2026"
+        },
+        {
+          "title": "ActionForex: US PMI growth hits nine-month low",
+          "url": "https://www.actionforex.com/live-comments/664378-us-pmi-growth-hits-nine-month-low-as-manufacturing-output-contracts-and-costs-rise/"
+        },
+        {
+          "title": "The Company Chronicle: US growth slows to a nine-month low",
+          "url": "https://thecompanychronicle.com/story/us-flash-pmi-nine-month-low-51-3-december-2026"
+        },
+        {
+          "title": "FXBrokerTrust: Retail sales flat, Fed hike bets hold",
+          "url": "https://www.fxbrokertrust.com/insights/us-retail-sales-flat-in-november-fed-hike-bets-hold"
+        }
+      ],
+      "table": {
+        "caption": "US data published on 16 December",
+        "headers": [
+          "",
+          "Latest",
+          "Previous"
+        ],
+        "rows": [
+          [
+            "Retail sales, monthly change (Nov)",
+            "0.0%",
+            "0.3%"
+          ],
+          [
+            "Composite PMI (Dec)",
+            "51.3",
+            "53.7"
+          ],
+          [
+            "Services PMI (Dec)",
+            "51.7",
+            "53.8"
+          ],
+          [
+            "Manufacturing PMI (Dec)",
+            "52.2",
+            "53.8"
+          ],
+          [
+            "Manufacturing output index (Dec)",
+            "49.2",
+            "53.1"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "United States",
+      "title": "Apple's $8.5 billion memory order lifts chip shares and ends Wall Street's losing run",
+      "why": "The deal shows supply chain strategy in practice: a buyer commits money years ahead to secure a scarce component and local production. It also shows how much the whole market depends on chip shares.",
+      "body": "Apple will spend about $8.5 billion on memory chips made at Micron's factory in Manassas, Virginia, the two companies said on Wednesday. The chips are meant for the modems Apple designs itself. Production should start in 2028 and continue beyond 2030. Micron will invest more than $1 billion to expand the plant.\n\nFor Apple, the agreement secures supply at a time when memory for consumer products is scarce because AI data centres absorb so much of it. For Micron, it brings a customer that does not depend on the AI boom, as analyst Jacob Bourne of Emarketer pointed out. Micron publishes its quarterly results tonight.\n\nMicron's shares closed about 8% higher and an index of semiconductor stocks gained 6%. That was enough to turn the market around: the S&P 500 rose 1.17% and the Dow Jones ended a five-day decline. Bond investors were less relaxed, and the ten-year Treasury yield climbed to 4.90%.\n\n## Different interpretations\n\nOptimistic view: the order proves that demand for chips reaches well beyond data centres.\n\nSceptical view: one analyst, Daniel Jones, calls the rebound a \"dead cat bounce\", a brief recovery inside a longer fall. The S&P 500 is still almost 11% below its October record.",
+      "links": [
+        {
+          "title": "Apple: Micron and Apple expand partnership with American-made memory",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+        },
+        {
+          "title": "Reuters via The Spokesman-Review: Micron, Apple expand partnership",
+          "url": "https://www.spokesman.com/stories/2026/dec/16/micron-apple-expand-partnership-with-85-billion-de/"
+        },
+        {
+          "title": "CEO Economy: S&P 500 climbs 1.17% as chipmakers lead",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16"
+        },
+        {
+          "title": "Eurasia Business News: Stock market at close, 16 December",
+          "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+        }
+      ],
+      "table": {
+        "caption": "US markets at the close, 16 December",
+        "headers": [
+          "",
+          "Close",
+          "Day",
+          "2026 so far"
+        ],
+        "rows": [
+          [
+            "S&P 500",
+            "6,974.08",
+            "+1.17%",
+            "+1.9%"
+          ],
+          [
+            "Dow Jones",
+            "47,916.42",
+            "+0.43%",
+            "-0.3%"
+          ],
+          [
+            "Nasdaq Composite",
+            "23,448.50",
+            "+1.48%",
+            "n/a"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "United States",
+      "title": "Workers in AI-exposed jobs expect much more unemployment, New York Fed finds",
+      "why": "Expectations shape behaviour: people who fear for jobs save more, switch careers or retrain. The study is also directly relevant for anyone about to start a career in finance or management.",
+      "body": "Economists at the New York Fed compared what workers expect from the labour market with how much of their job artificial intelligence could speed up. They linked the bank's monthly consumer survey, from 2013 to June 2026, with an AI exposure score for each occupation, and divided the respondents into a high and a low group.\n\nBefore 2022 the two groups mostly moved together. Since 2024 they have separated. In June 2026 workers in exposed occupations saw the risk of losing their own job within a year as almost three percentage points higher than others did. The gap is much larger for the economy as a whole: they put the chance of higher US unemployment a year ahead more than 16 points above the estimate of less exposed workers.\n\nExposed workers are more often women, university graduates and higher earners. This may help explain why pessimism has risen among groups that usually feel safe.\n\nThe authors are careful. These are beliefs, not actual job losses, and they do not yet know whether the fears are justified. One detail supports the caution: exposed workers' worry about their own job is roughly back at its level from before the pandemic, while their view of the wider economy is far darker.",
+      "links": [
+        {
+          "title": "Liberty Street Economics: AI Exposure and the Rise of Labor Market Pessimism",
+          "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/ai-exposure-and-the-rise-of-labor-market-pessimism/"
+        }
+      ]
+    },
+    {
+      "region": "World",
+      "title": "British inflation stays at 3.6%, a little lower than feared before today's rate vote",
+      "why": "The Bank of England must choose between reacting to today's calmer numbers and to the price rise it can already see coming. It is a useful case of forward-looking monetary policy.",
+      "body": "Consumer prices in the United Kingdom were 3.6% higher in November than a year before, the same rate as in October. Most economists had expected 3.7%. Core inflation, which leaves out energy and food, also stood still, at 2.8%.\n\nBelow the surface, prices moved in opposite directions. Motor fuel became 3.7% cheaper in one month, the largest drop in more than two years. Food inflation went up from 0.9% to 1.5%, and clothing also pushed the rate higher.\n\nThe relief may be short. The cap on household energy bills rises by 26% on 1 January, and economists expect inflation to pass 4% early next year. The Bank of England announces its decision today at 13:00 Copenhagen time, after raising its rate to 4% in November. Investors saw an increase to 4.25% as more likely than not, but business surveys add doubt: the British composite PMI fell from 53.4 to 50.5, close to stagnation.\n\n## Different interpretations\n\nFor a hike: Thomas Pugh of RSM UK thinks the figures are not weak enough to stop the committee.\n\nNear the end: James Smith of ING also expects a rise today, but believes it will be the last one, with cuts possible before the end of 2027.",
+      "links": [
+        {
+          "title": "PA via Yahoo Finance UK: Why did inflation flatline?",
+          "url": "https://uk.finance.yahoo.com/news/why-did-inflation-flatline-does-135734432.html"
+        },
+        {
+          "title": "Generation Money: UK inflation holds at 3.6%",
+          "url": "https://generationmoney.co.uk/news/uk-inflation-november-2026/"
+        },
+        {
+          "title": "MLQ.ai: UK and euro zone flash PMIs miss forecasts",
+          "url": "https://mlq.ai/news/german-and-french-flash-pmis-miss-forecasts-as-france-shrinks-faster/"
+        }
+      ],
+      "table": {
+        "caption": "UK inflation, annual rate",
+        "headers": [
+          "",
+          "November",
+          "October"
+        ],
+        "rows": [
+          [
+            "All items (CPI)",
+            "3.6%",
+            "3.6%"
+          ],
+          [
+            "Core",
+            "2.8%",
+            "2.8%"
+          ],
+          [
+            "Services",
+            "3.7%",
+            "3.7%"
+          ],
+          [
+            "Food and soft drinks",
+            "1.5%",
+            "0.9%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Sweden's Riksbank waits at 2% and pushes its next hike further away",
+      "why": "Sweden has a floating currency and can set its own pace. Denmark, with the krone tied to the euro, cannot. Comparing the two neighbours this week shows what an exchange rate peg costs and gives.",
+      "body": "Sweden's central bank left its policy rate at 2.00% on Wednesday, as markets had expected. It had raised it by a quarter point in November, the first increase in three years.\n\nThe message changed more than the rate. The Riksbank still expects to raise it again during 2027, but now sees a smaller chance that this happens at the start of the year, and also a smaller chance of two increases. It explains the shift with underlying inflation that has been lower than expected and with supply problems that have eased. Governor Erik Thedéen described it as moving the next step back slightly.\n\nInvestors reacted quickly: the increase priced in for February roughly halved, from about 0.17 to 0.08 percentage points. Nomura, which had predicted hikes in both February and May, now expects a single one in March, to 2.25%.\n\nThe contrast with the rest of the region is striking. The Fed raised its rate last week, and the ECB is expected to do the same today. If it does, Danmarks Nationalbank will probably follow within a day to protect the krone's link to the euro, whatever the Danish economy needs. Its main deposit rate is now 2.10%.",
+      "links": [
+        {
+          "title": "The Local Sweden: Riksbank leaves interest rate unchanged at 2 percent",
+          "url": "https://www.thelocal.se/20261216/swedens-riksbank-leaves-interest-rate-unchanged-at-2-percent"
+        },
+        {
+          "title": "TradingPedia: Nomura sees one Riksbank hike in 2027",
+          "url": "https://www.tradingpedia.com/2026/12/16/nomura-sees-one-riksbank-hike-in-2027-after-hold/"
+        },
+        {
+          "title": "Myntr: ECB meeting and Danish rates (in Danish)",
+          "url": "https://myntr.dk/artikler/ecb-rentemoede-17-december-2026-laan-og-opsparing"
+        }
+      ]
+    },
+    {
+      "region": "World",
+      "title": "Oil jumps more than 3% after attacks on tankers and a surprise fall in US stocks",
+      "why": "Energy prices currently decide much of the inflation outlook, and therefore interest rates. The day also shows how inventories and geopolitics can overrule a weak long-term forecast in a few hours.",
+      "body": "Oil recovered strongly on Wednesday, one day after closing at its lowest level since early August. Brent crude rose about 3.6% to around $86 a barrel and US crude (WTI) roughly 3% to above $78.\n\nTwo things drove the move. New attacks on tankers reminded traders that the conflict around the Gulf can still interrupt deliveries. Then official US data showed that crude stocks fell by 2.1 million barrels in the week to 11 December, when an increase had been expected. Petrol stocks grew, however, which suggests that demand from drivers is not especially strong.\n\nThe bigger picture has not changed much. The International Energy Agency expects supply to exceed demand by 2.5 million barrels a day in 2027, although it previously predicted an even larger surplus of 3.8 million. The US energy department's statistics office sees Brent averaging $85 next year and $77 in the final quarter.\n\n## Different interpretations\n\nSupply view: ING argues that plentiful supply will limit any lasting recovery.\n\nRisk view: ANZ points to the attacks, lower Gulf exports in November and Ukrainian strikes on Russian energy sites as reasons why prices can stay high.",
+      "links": [
+        {
+          "title": "FX Leaders: Crude prices jump after tanker attacks and inventory draw",
+          "url": "https://www.fxleaders.com/news/2026/12/16/selling-brent-and-wti-crude-oil-price-jump-after-tanker-attacks-and-inventory-draw/"
+        },
+        {
+          "title": "FinanceFeeds: Brent rebounds after surprise US stock draw",
+          "url": "https://financefeeds.com/oil-price-today-brent-85-wednesday-rebounds-after-surprise-us-stock-draw-bull-90-bear-82/"
+        },
+        {
+          "title": "Eurasia Business News: Stock market at close, 16 December",
+          "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+        }
+      ],
+      "table": {
+        "caption": "Oil prices, dollars a barrel (16 December figures are evening quotes)",
+        "headers": [
+          "",
+          "15 December",
+          "16 December"
+        ],
+        "rows": [
+          [
+            "Brent",
+            "83.17",
+            "86.18"
+          ],
+          [
+            "WTI",
+            "76.08",
+            "78.34"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Bitcoin misses the stock market rebound and trades near $44,000",
+      "why": "When an asset falls with shares but does not recover with them, its value as diversification deserves a critical look. Higher real interest rates also raise the cost of holding something that pays no income.",
+      "body": "Bitcoin was worth about $44,000 on Wednesday evening, around 2% less than a day earlier, although US technology shares rose sharply. A month ago the price was close to $65,000, and a year ago almost $88,000, so it has halved in twelve months.\n\nThe pressure comes mainly from monetary policy. The dollar is at its strongest in 21 months and long US bond yields keep rising, which makes safe investments more attractive compared with an asset without interest or dividends. Investors also withdrew a net $289 million from US exchange-traded bitcoin funds on Monday.\n\nThe mood is very poor. A popular index of fear and greed in the crypto market shows 6 on a scale from 0 to 100. According to one market report, about 61% of all bitcoin in circulation is now worth less than its owners paid.\n\n## Different interpretations\n\nBearish view: the recoveries of recent days were short and weak, which suggests that buyers are still missing.\n\nBullish view: investor Arthur Hayes argues in a new essay that dollar liquidity will support prices until the end of March. He holds large crypto interests, so his opinion should be read with that in mind.",
+      "links": [
+        {
+          "title": "Fortune: Current price of bitcoin, 16 December 2026",
+          "url": "https://fortune.com/article/price-of-bitcoin-12-16-2026/"
+        },
+        {
+          "title": "CryptoTicker: Crypto market, 16 December 2026",
+          "url": "https://cryptoticker.io/en/crypto-market-december-16-2026/"
+        },
+        {
+          "title": "KuCoin: Crypto daily market report, 16 December",
+          "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-16-2026"
+        },
+        {
+          "title": "Investrade: Market review, 16 December",
+          "url": "https://investrade.com/market-review-december-16-2026/"
+        }
+      ],
+      "table": {
+        "caption": "Bitcoin price, morning of 16 December (New York)",
+        "headers": [
+          "",
+          "Price",
+          "Change since then"
+        ],
+        "rows": [
+          [
+            "16 December 2026",
+            "$43,957",
+            ""
+          ],
+          [
+            "One month earlier",
+            "$64,895",
+            "-32%"
+          ],
+          [
+            "One year earlier",
+            "$87,866",
+            "-50%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "Denmark",
+      "title": "A Danish tax on housing gains moves closer to the political centre",
+      "why": "Gains on your own home are normally tax-free in Denmark. Taxing them would change the return on the largest investment most families make, and the balance between owners and first-time buyers.",
+      "body": "The Danish debate about taxing profits from home sales now has a concrete model. The Social Liberals (Radikale Venstre) propose that the first 500,000 or 700,000 kroner of gain should be free of tax, with a rate that rises on larger profits, The Local reported on Wednesday in its news round-up.\n\nThe idea is no longer marginal. Finance Minister Peter Hummelgaard said last week that he would not rule out such a tax in the future. Prime Minister Mette Frederiksen calls the Copenhagen housing market unfair between generations, but has not said which solution she prefers. The government's programme promises a commission of experts, without a date, and any new tax would come after the next general election at the earliest.\n\nEconomically there are two effects to weigh. A tax on gains can dampen speculation and spread wealth more evenly. It can also keep people in homes that no longer suit them, because selling triggers the bill; economists call this the lock-in effect.\n\n## Different interpretations\n\nSupporters: large gains in Copenhagen come mostly from rising prices and not from the owner's effort, so taxing them is fair.\n\nOpponents: the Conservatives call it double taxation of homeowners.",
+      "links": [
+        {
+          "title": "The Local Denmark: Today in Denmark, 16 December",
+          "url": "https://www.thelocal.dk/20261216/today-in-denmark-a-roundup-of-the-latest-news-on-wednesday-83"
+        },
+        {
+          "title": "Ritzau via Tidende: Social Liberals propose progressive tax on housing gains (in Danish)",
+          "url": "https://tidende.dk/ind-og-udland/erhverv-politik/radikale-foreslaar-progressiv-beskatning-af-boliggevinster/411184"
+        },
+        {
+          "title": "Ritzau via Tidende: Frederiksen insists on housing debate (in Danish)",
+          "url": "https://tidende.dk/ind-og-udland/erhverv-politik/mette-f-insisterer-paa-boligdebat-men-vil-ikke-dele-egen-holdning/411203"
+        }
+      ]
+    },
+    {
+      "region": "Denmark",
+      "title": "Five experts will look for ways to keep the Danish labour model alive",
+      "why": "In Denmark unions and employers, not the law, set most wages and conditions. That only works while enough people are members, which makes this a question about business costs and flexibility too.",
+      "body": "The Danish government has appointed a group of five experts to recommend how the Danish model can be strengthened. The Local covered the news on Wednesday, after the ministry's announcement the afternoon before. The chair is Torben M. Andersen, an economics professor and former head of the Danish Economic Council. The other members are two professors, the head of the labour market research centre FAOS and the chief executive of the building materials group Stark Danmark.\n\nTheir first task is to describe what the model is worth, including flexicurity, the combination of easy hiring and firing with income support and training for the unemployed. Then they will suggest better conditions for the parties that negotiate collective agreements. Among the subjects are the tax deduction for union fees and possible payment for the public tasks that unions and employers' organisations carry out.\n\nThe declared aim is a high rate of organisation. The report is expected towards the summer of 2027.\n\nBoth the trade union confederation FH and the employers' organisation DI welcomed the group. The harder discussion comes later: a larger deduction would cost public money, and paying the organisations could raise doubts about their independence from the state.",
+      "links": [
+        {
+          "title": "The Local Denmark: Today in Denmark, 16 December",
+          "url": "https://www.thelocal.dk/20261216/today-in-denmark-a-roundup-of-the-latest-news-on-wednesday-83"
+        },
+        {
+          "title": "Ministry of Employment via Ritzau: Government appoints expert group (in Danish)",
+          "url": "https://via.ritzau.dk/pressemeddelelse/15352208/regeringen-udpeger-ekspertgruppe-for-at-styrke-den-danske-model?publisherId=90520&lang=da"
+        },
+        {
+          "title": "Ritzau via Tidende: Former chief economic adviser heads new group (in Danish)",
+          "url": "https://tidende.dk/ind-og-udland/erhverv-politik/tidligere-overvismand-stilles-i-spidsen-for-ny-ekspertgruppe/411208"
+        }
+      ]
+    },
+    {
+      "region": "Argentina",
+      "title": "Argentina is officially in a technical recession as investment sinks",
+      "why": "Falling inflation and falling output often come together in a stabilisation programme. Investment is the figure to watch, because it determines how much the economy can grow later.",
+      "body": "Argentina's economy shrank 1.6% in the third quarter compared with the second, the statistics agency INDEC reported on Wednesday. Output had already fallen 1% in the previous quarter, and two declines in a row are the usual definition of a technical recession. Compared with a year earlier GDP was 1.3% lower, although the first nine months together still show growth of about 1%.\n\nInvestment was the weakest part, 11.3% below its level of a year before, with machinery down 16.1%. Household consumption rose 0.9% in the quarter, while exports fell 3%. The differences between sectors are large: mining grew 10.3% over the year, but manufacturing lost 3.7% and finance 5.8%.\n\nThe result was slightly better than the 1.8% drop expected in the central bank's survey of analysts, who predict growth of 1.5% in the current quarter.\n\n## Different interpretations\n\nGovernment view: Economy Minister Luis Caputo speaks of one weak quarter. He rejects printing money or spending more to win next year's election, and says good management is the way to win it.\n\nLeft-leaning view: the newspaper Página/12 presents the collapse of investment as one of the most worrying parts of the report.\n\nAnalysts' view: the consultancy Outlier notes that the fall was milder than monthly data suggested, but also sees the deeper drop in investment as the key result.",
+      "links": [
+        {
+          "title": "Infobae: INDEC confirms technical recession (in Spanish)",
+          "url": "https://www.infobae.com/economia/2026/12/16/el-indec-confirmo-la-recesion-tecnica-la-economia-se-contrajo-16-en-el-tercer-trimestre/"
+        },
+        {
+          "title": "Infobae: What Caputo said after the confirmation (in Spanish)",
+          "url": "https://www.infobae.com/economia/2026/12/16/que-dijo-caputo-tras-la-confirmacion-oficial-de-la-recesion-tecnica-del-tercer-trimestre/"
+        },
+        {
+          "title": "Página/12: The economy enters technical recession (in Spanish)",
+          "url": "https://www.pagina12.com.ar/2026/12/16/la-economia-volvio-a-entrar-en-recesion-tecnica/"
+        },
+        {
+          "title": "Ámbito: Recession confirmed (in Spanish)",
+          "url": "https://www.ambito.com/economia/recesion-confirmada-el-pbi-cayo-16-el-tercer-trimestre-un-nuevo-desplome-la-inversion-n6356636"
+        }
+      ],
+      "table": {
+        "caption": "Argentina's GDP, third quarter 2026",
+        "headers": [
+          "",
+          "Against Q2",
+          "Against a year earlier"
+        ],
+        "rows": [
+          [
+            "GDP",
+            "-1.6%",
+            "-1.3%"
+          ],
+          [
+            "Investment",
+            "-4.1%",
+            "-11.3%"
+          ],
+          [
+            "Private consumption",
+            "+0.9%",
+            "-0.8%"
+          ],
+          [
+            "Public consumption",
+            "+0.2%",
+            "-3.9%"
+          ],
+          [
+            "Exports",
+            "-3.0%",
+            "+1.2%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "Argentina",
+      "title": "Argentine bonds rally and country risk drops below 900 points",
+      "why": "On the same day, the real economy disappointed and the bond market celebrated. Creditors care first about dollars and the ability to pay, not about this quarter's growth.",
+      "body": "Investors became more confident that Argentina will pay its debts. Its dollar bonds rose about 2% on average on Wednesday, with the longest ones gaining close to 4%. Country risk, the extra interest demanded over US bonds, fell 71 points to 877, the lowest since mid-November. On Monday it had stood at 971.\n\nThe market gives several reasons. The United States extended its currency swap until October 2027, the IMF approved its latest review and released about $900 million, and monthly inflation slowed to 1.5%.\n\nThe central bank added its own signal by buying $175 million, the most in one day since 15 October. It has now bought almost $17 billion this year, far above the $10 billion planned, although the Treasury used part of it to pay debt. Gross reserves stand at $50.2 billion.\n\nThe wholesale dollar slipped to 1,618 pesos. It has risen only 11% this year while prices have gone up about 28%, so the peso has become more expensive in real terms. That helps to lower inflation but makes life harder for exporters. Shares did not join the party: the Merval index lost 1.3% in pesos.\n\nDamián Vlassich of the broker IOL also links the rally to a possible buyback of debt. Vector Investments adds that the effect of lower inflation depends on whether it lasts.",
+      "links": [
+        {
+          "title": "Infobae: Argentine bonds rebound and country risk falls below 900 points (in Spanish)",
+          "url": "https://www.infobae.com/economia/2026/12/16/los-bonos-argentinos-rebotaron-hasta-4-y-el-riesgo-pais-cayo-debajo-de-los-900-puntos-basicos/"
+        },
+        {
+          "title": "Infobae: Central bank makes its largest dollar purchase in two months (in Spanish)",
+          "url": "https://www.infobae.com/economia/2026/12/16/el-banco-central-efectuo-la-mayor-compra-de-dolares-en-dos-meses-y-suma-casi-usd-17000-millones-en-2026/"
+        }
+      ]
+    }
+  ]
+}
