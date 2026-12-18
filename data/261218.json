@@ -1,0 +1,541 @@
+{
+  "code": "261218",
+  "date": "2026-12-18",
+  "title": "One Vote in London, One Voice in Frankfurt",
+  "window": "Covering Thursday 17 Dec, 06:00 to Friday 18 Dec, 06:00 (Copenhagen time)",
+  "note": "Some original pages could not be read automatically (among them CNBC, NPR, The Japan Times, Norges Bank and two US market reports), so those facts come from the other linked sources. The CBS report on the Lutnick hearing covers only its first part. The Bank of Japan's press conference took place after this edition closed.",
+  "stories": [
+    {
+      "region": "European Union",
+      "title": "The ECB raises its rate to 2.75% and gives up on 2% inflation before 2029",
+      "why": "Euro interest rates set the cost of money for companies and households across the region, and through the krone's peg they set it in Denmark too. The new forecasts matter more than the hike itself, which everybody expected.",
+      "body": "The European Central Bank raised its deposit rate by a quarter point to 2.75% on Thursday, its third increase of 2026. The new rates apply from 23 December.\n\nThe surprise was in the forecasts. Staff now expect inflation to average 3.1% in 2027, against 2.5% in September, with a peak of 3.9% early in the year. It returns to 2% only in 2029. Expensive energy is the main reason. Eurostat's final figure for November was 3.7%, down from 4.0% in October, but with large differences: 2.7% in Germany and 5.6% in Italy.\n\nChristine Lagarde described the outlook as a \"cloud of uncertainty\" and did not commit to a next step. She leaves in February, when Pablo Hernández de Cos takes over.\n\nShares were not worried. The Stoxx 600 gained 1.2%, ending a run of five declines, as European technology shares rose almost 4%. The German two-year yield climbed to 3.05%.\n\n## Different interpretations\n\nThe peak is here: Mark Wall of Deutsche Bank thinks this was probably the last hike of the cycle.\n\nOne more to come: Claus Vistesen of Pantheon expects 3% in March, and MUFG agrees. Traders put the chance of a March move at about 80%.",
+      "links": [
+        {
+          "title": "Euronews: Lagarde defends ECB rate hike",
+          "url": "https://www.euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty"
+        },
+        {
+          "title": "Eurosystem staff projections, December 2026 (ECB text via EIN Presswire)",
+          "url": "https://www.einpresswire.com/article/963243085/eurosystem-staff-macroeconomic-projections-for-the-euro-area-december-2026"
+        },
+        {
+          "title": "The Eastern Herald: ECB hike comes with no promise of another",
+          "url": "https://easternherald.com/2026/12/17/ecb-rate-hike-2-75-lagarde-no-commitment-next-move/"
+        },
+        {
+          "title": "Agence Europe: November inflation confirmed at 3.7%",
+          "url": "https://agenceurope.eu/en/bulletin/article/14006/37/november-2026-euro-area-inflation-confirmed-at-37"
+        },
+        {
+          "title": "The Irish Times: European shares rally",
+          "url": "https://www.irishtimes.com/business/2026/12/17/european-shares-rally-as-tech-stocks-gain-and-investors-digest-ecb-hike/"
+        }
+      ],
+      "table": {
+        "caption": "ECB staff projections, December 2026 (annual %)",
+        "headers": [
+          "",
+          "2026",
+          "2027",
+          "2028",
+          "2029"
+        ],
+        "rows": [
+          [
+            "Inflation",
+            "3.1",
+            "3.1",
+            "2.3",
+            "2.0"
+          ],
+          [
+            "Inflation without energy and food",
+            "2.4",
+            "2.8",
+            "2.4",
+            "2.3"
+          ],
+          [
+            "GDP growth",
+            "1.1",
+            "1.4",
+            "1.4",
+            "1.4"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "European Union",
+      "title": "EU sanctions on Russia extended to 2029, with 63 more banks cut off",
+      "why": "Sanctions are now a lasting part of doing business in Europe. Compliance, shipping, banking and energy teams have to plan for three years instead of renewing their assumptions every few months.",
+      "body": "The EU adopted its 22nd package of sanctions against Russia on Thursday. The most important change may be the calendar: the economic sanctions now run for 36 months, until the end of December 2029. That gives companies more certainty about the rules.\n\nOn finance, six more Russian banks have their assets frozen and 63 other credit and financial institutions are hit by a ban on transactions. Institutions in Kyrgyzstan, Serbia and Vietnam are also targeted, a sign that Brussels is going after the routes used to get around earlier rules.\n\nOn energy, the EU listed 20 companies and people, two Russian ports and two refineries, in Moscow and Omsk. Another 74 ships join the list of the \"shadow fleet\" that carries Russian oil, which now has 735 vessels after some removals. European firms can no longer provide services to the Russian energy sector, or to oil and gas tankers insured in Russia. Not everything got tighter: the Kulevi refinery in Georgia was taken off the list.\n\nFor exporters, controls widen on goods with both civil and military uses, such as capacitors and pressure sensors found in drones, and EU companies must report sales of aluminium oxide to Russia.\n\nThe package arrives in a week when attacks in the Gulf are pushing oil prices up, which makes the energy part more delicate.",
+      "links": [
+        {
+          "title": "Council of the EU: 22nd package of sanctions",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+        },
+        {
+          "title": "Agence Europe: EU adopts its 22nd sanctions package",
+          "url": "https://agenceurope.eu/en/bulletin/article/14006/11/eu-adopts-its-22nd-sanctions-package"
+        }
+      ]
+    },
+    {
+      "region": "European Union",
+      "title": "China uses Europe's own weapon: a subsidy check on three EU companies",
+      "why": "Trade conflicts are moving from tariffs to regulation. A European company in China can now face the same kind of investigation that Chinese companies face in Brussels.",
+      "body": "China's Ministry of Commerce has opened a preliminary investigation into the Chinese units of three EU companies, to see whether foreign subsidies give them an unfair advantage. Spokesperson Huang Ling announced it on Thursday. The companies were not named and have received questionnaires. The ministry will decide later whether to open a formal case and gave no timetable.\n\nThe method looks familiar. Since 2023 the EU has had a Foreign Subsidies Regulation, which lets the Commission examine companies that receive money from governments outside the bloc. It has been used on Chinese names such as the scanner maker Nuctech, the wind turbine maker Goldwind and the retailer JD.com.\n\nThe timing is no accident either. A week earlier the Commission presented DiversifyEU, a plan to make companies less dependent on a single supplier country. Beijing called it \"restrictive and discriminatory\". The EU's goods deficit with China reached €360 billion in 2025, close to one billion euros a day.\n\nThe pressure goes both ways: the EU also set definitive anti-dumping duties on Thursday on hot-rolled stainless steel from China, Indonesia and Taiwan, according to Newsquawk, quoted by Aju Press.\n\nFor managers, the lesson is that subsidies received at home may now have to be explained abroad.",
+      "links": [
+        {
+          "title": "Xinhua: China launches preliminary probe into 3 EU firms",
+          "url": "https://english.news.cn/20261217/9fc2c5a058b14c358f48c74bccf79f12/c.html"
+        },
+        {
+          "title": "Aju Press: China turns EU's subsidy weapon around",
+          "url": "https://www.ajupress.com/view/20261218030830720"
+        }
+      ]
+    },
+    {
+      "region": "United States",
+      "title": "Wall Street has its second-best day of the year as chip shares jump",
+      "why": "One sector can move the whole market when a few companies weigh so much in the index. It is a practical lesson in concentration risk, in both directions.",
+      "body": "US shares jumped on Thursday. The S&P 500 gained 3.2%, its second-best day of 2026, and the Nasdaq rose 4.1%. All of this happened while bond yields went up, which normally hurts technology shares: the 10-year Treasury yield approached 5%.\n\nChips did most of the work. The Philadelphia semiconductor index rose 8.7%, Nvidia 11.8% and AMD 11.6%. An S&P 500 version that gives every company the same weight rose only 1.7%, which shows how narrow the rally was. The main index is still 8% below its October record.\n\nThe reasons given differ. Market reports linked the move to the Senate hearing of Commerce Secretary Howard Lutnick about Nvidia chips that reached China despite export controls. Damián Vlassich, of the Argentine broker IOL, pointed to reports of new AI financing to buy Nvidia chips.\n\n## Different interpretations\n\nLutnick's defence: he rejected the claim that he is soft on national security and said Commerce began investigating Megaspeed, the Singapore company at the centre of the case, in late 2024.\n\nThe critics: Democratic senator Elizabeth Warren says his department put Nvidia's interests first. Republican John Kennedy compares the leaking controls to the Titanic. Tighter rules would be a risk for the same shares that rallied.",
+      "links": [
+        {
+          "title": "The Company Chronicle: Stocks close sharply higher",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+        },
+        {
+          "title": "Investrade: Mid-morning look, 17 December",
+          "url": "https://investrade.com/mid-morning-look-december-17-2026/"
+        },
+        {
+          "title": "CBS News: Lutnick Senate hearing, live updates",
+          "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/"
+        },
+        {
+          "title": "PBS NewsHour / AP: Lutnick faces Senate questioning",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china"
+        },
+        {
+          "title": "Infobae: market report with analyst comments (in Spanish)",
+          "url": "https://www.infobae.com/economia/2026/12/17/el-riesgo-pais-cayo-7-y-quedo-cerca-de-los-800-puntos-mientras-las-acciones-argentinas-se-dispararon-hasta-8-en-wall-street/"
+        }
+      ],
+      "table": {
+        "caption": "Close on Thursday 17 December 2026",
+        "headers": [
+          "",
+          "Close",
+          "Change"
+        ],
+        "rows": [
+          [
+            "S&P 500",
+            "7,196.60",
+            "+3.19%"
+          ],
+          [
+            "Nasdaq Composite",
+            "24,420.18",
+            "+4.14%"
+          ],
+          [
+            "Dow Jones",
+            "48,973.79",
+            "+2.21%"
+          ],
+          [
+            "Russell 2000",
+            "2,667.86",
+            "+2.34%"
+          ],
+          [
+            "Nvidia",
+            "$137.77",
+            "+11.75%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "United States",
+      "title": "Fed officials blame the AI boom for inflation and prepare more hikes",
+      "why": "If investment in data centres is now a source of inflation, the Fed cannot simply wait for tariffs and oil to fade. That changes the outlook for rates, the dollar and the valuation of technology companies.",
+      "body": "Several Federal Reserve officials now give the same explanation for stubborn inflation: the boom in artificial intelligence. Austan Goolsbee of the Chicago Fed said on Thursday that signs are growing that the construction of data centres is pushing prices up. John Williams of New York made a similar point on Tuesday, adding that tariffs and energy should fade with time.\n\nBeth Hammack of the Cleveland Fed was the most direct: she expects rates to rise \"a few more times\" next year and worries that people could get used to high inflation. The Fed raised its range to 4.00–4.25% last week. Markets now see an 87% chance of another step in January, up from 76% a week ago.\n\nThursday's data were mixed. New claims for unemployment benefits fell to 181,000, near the lowest in 57 years, but cyberattacks on state systems probably reduced the count. The Philadelphia Fed's factory index fell to 2.3 when 12 was expected, and building permits dropped 8.2%.\n\n## Different interpretations\n\nCautious view: Matthew Martin of Oxford Economics thinks the claims figure overstates the improvement.\n\nAustrian view: Ryan McMaken of the Mises Institute wrote after last week's hike that it was mostly political, and that the real error is years of market manipulation by the central bank.",
+      "links": [
+        {
+          "title": "Seoul Economic Daily: AI-driven inflation outweighs tariffs, Fed officials say",
+          "url": "https://en.sedaily.com/world/2026/12/18/fed-officials-say-ai-driven-inflation-outweighs-tariff"
+        },
+        {
+          "title": "Briefs: Hammack says rates likely need more hikes",
+          "url": "https://briefs.co/news/cleveland-fed-s-hammack-says-rates-likely-need-more-hikes-in"
+        },
+        {
+          "title": "AFP via Taipei Times: Top Fed official sees more tightening",
+          "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/17/2003869591"
+        },
+        {
+          "title": "Reuters via Yahoo Finance: Weekly jobless claims",
+          "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-back-170443838.html"
+        },
+        {
+          "title": "Investrade: Data on permits and the Philadelphia Fed",
+          "url": "https://investrade.com/mid-morning-look-december-17-2026/"
+        },
+        {
+          "title": "Mises Institute: The Fed (barely) hikes (background, 9 Dec)",
+          "url": "https://mises.org/mises-wire/fed-barely-hikes-target-interest-rate-after-months-growing-price-inflation"
+        }
+      ]
+    },
+    {
+      "region": "United States",
+      "title": "Micron earns more than four times last year's revenue, and its shares still fall",
+      "why": "A company's result is judged against expectations, not against last year. Micron also shows how pricing power works when demand grows faster than supply.",
+      "body": "Micron, the American maker of memory chips, published one of the most striking quarterly reports of the year after Thursday's close. Revenue reached $63.6 billion in the three months to early December, against $13.6 billion a year earlier. Net income was $47.2 billion.\n\nThe margin is the most unusual part. Micron kept about 87 cents of gross profit from each dollar of sales. Memory is normally a cyclical product with thin margins in bad years, but AI data centres need far more of it than the industry can deliver.\n\nThe company expects even more in the current quarter: revenue of about $68 billion, slightly above the $67.6 billion analysts had in mind. It also raised its share buyback programme by $36 billion.\n\nEven so, the shares slipped in late trading, by about 2.5% in an early reading and more afterwards. They had already risen 7.2% during the day, so much of the good news was in the price, and the guidance beat expectations by less than 1%.\n\nThe wider question is how long this can last. High margins encourage everyone to build factories, and new capacity has often ended earlier memory booms. The other side of Micron's profit is a cost for anyone who buys servers, computers or phones, which is part of what the Fed is now worried about.",
+      "links": [
+        {
+          "title": "Micron via Yahoo Finance: Record results for the first quarter of fiscal 2027",
+          "url": "https://finance.yahoo.com/technology/articles/micron-technology-inc-reports-record-210100143.html"
+        },
+        {
+          "title": "Quartz: Micron's record revenue tops guidance",
+          "url": "https://qz.com/micron-record-revenue-guidance-ai-memory-demand-121726"
+        },
+        {
+          "title": "The Company Chronicle: Micron falls after the close",
+          "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+        }
+      ],
+      "table": {
+        "caption": "Micron, quarter ended 3 December 2026 (GAAP)",
+        "headers": [
+          "",
+          "This quarter",
+          "Comparison"
+        ],
+        "rows": [
+          [
+            "Revenue",
+            "$63.61bn",
+            "$13.64bn a year earlier"
+          ],
+          [
+            "Gross margin",
+            "86.7%",
+            "about 87% expected next quarter"
+          ],
+          [
+            "Net income",
+            "$47.21bn",
+            ""
+          ],
+          [
+            "Earnings per share",
+            "$41.19",
+            "$43.15 ± $1.00 expected next quarter"
+          ],
+          [
+            "Revenue guidance",
+            "$68.0bn ± $1.5bn",
+            "$67.64bn analysts' average"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "The Bank of England surprises markets and holds at 4% by one vote",
+      "why": "A 5–4 vote shows how uncertain the experts are with the same data on the table. It also shows that markets can be wrong even when they are 75–80% sure.",
+      "body": "The Bank of England kept its rate at 4% on Thursday, although markets had given a hike a probability of roughly 75% to 80%. Five members voted to hold and four wanted 4.25%. Governor Andrew Bailey had the deciding vote: in his view the evidence was not strong enough to raise rates twice in a row, after November's increase.\n\nInflation stayed at 3.6% in November. The Bank now thinks it will peak at about 4% in the middle of next year, better than the 5% it feared a month ago, because energy prices had come down since its last meeting.\n\nThe pound fell as much as 0.3% to around $1.271, its weakest since April 2025, before recovering part of the loss. Two-year government bond yields fell and the shares of housebuilders rose. The FTSE 100 gained 0.8%.\n\n## Different interpretations\n\nFor waiting: Felix Feather of Aberdeen connects the decision to weak labour market figures and softer inflation earlier in the week.\n\nFor acting: Megan Greene, Clare Lombardelli, Catherine Mann and Huw Pill voted for a rise now. Two of the members who preferred to wait, Sarah Breeden and Dave Ramsden, signalled that it could come as early as February.",
+      "links": [
+        {
+          "title": "The Eastern Herald: Bank of England holds at 4% in 5–4 vote",
+          "url": "https://easternherald.com/2026/12/17/bank-of-england-holds-rates-4-percent-5-4-vote/"
+        },
+        {
+          "title": "The Irish Times: European shares rally",
+          "url": "https://www.irishtimes.com/business/2026/12/17/european-shares-rally-as-tech-stocks-gain-and-investors-digest-ecb-hike/"
+        },
+        {
+          "title": "MLQ.ai: European stocks close up 1.2%",
+          "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chipmakers-rally-and-the-ecb-hikes/"
+        }
+      ],
+      "table": {
+        "caption": "Central bank decisions in this edition",
+        "headers": [
+          "",
+          "Rate now",
+          "Before"
+        ],
+        "rows": [
+          [
+            "European Central Bank (deposit rate)",
+            "2.75%",
+            "2.50%"
+          ],
+          [
+            "Bank of England",
+            "4.00%",
+            "4.00%"
+          ],
+          [
+            "Bank of Japan",
+            "1.50%",
+            "1.25%"
+          ],
+          [
+            "Danmarks Nationalbank",
+            "2.35%",
+            "2.10%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Japan raises its rate to 1.5%, the highest in 31 years",
+      "why": "Cheap yen loans have financed investments around the world for decades. Each Japanese hike makes that money a little more expensive and can move markets far from Tokyo.",
+      "body": "The Bank of Japan raised its policy rate from 1.25% to 1.5% this morning, the highest level in 31 years. It is the third increase of 2026, the most in one year since 1989, and takes effect on Monday.\n\nSeven members voted in favour and two against. Toichiro Asada and Ayano Sato preferred to wait and study the effect of the earlier increases.\n\nThe bank said it will continue to raise rates, without giving a timetable. Core consumer prices rose 2.6% in November, up from 2.2%, and the bank expects inflation to move clearly above its 2% target.\n\nThe yen hardly celebrated. The dollar slipped 0.3% to about 161 yen, which leaves the Japanese currency close to its weakest since July. The hike was fully expected, and the gap with American rates of 4.00–4.25% is still wide, so investors still earn more by holding dollars. Japanese shares rose about 1%, helped by Thursday's rally in US technology, and the 10-year government bond yield edged up to around 2.7%.\n\nGovernor Kazuo Ueda's press conference comes after this edition closes. The signals about the speed of the next steps may matter more for the yen than the decision. A weak currency helps Japanese exporters, but it makes imported energy and food more expensive for households.",
+      "links": [
+        {
+          "title": "investingLive: Japan raises rates to a 31-year high",
+          "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"
+        },
+        {
+          "title": "MLQ.ai: Bank of Japan raises rates to 1.5% in 7–2 vote",
+          "url": "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/"
+        }
+      ]
+    },
+    {
+      "region": "World",
+      "title": "Oil climbs 4% after eight tankers are hit in one day",
+      "why": "Energy is behind much of the inflation that central banks fought this week. If transport through the Gulf gets more expensive, the forecasts published on Thursday could soon be out of date.",
+      "body": "Oil had its second strong day in a row. Brent closed on Thursday at $89.66, up 4%, and the American WTI at $81.51, also up 4%. On Tuesday Brent had touched a four-month low near $83.\n\nThe cause is a new wave of Iranian attacks on ships. At least eight tankers were hit in 24 hours, near the Iraqi port of Basra, off Fujairah in the United Arab Emirates and around the Strait of Hormuz. A tanker was also sunk off Djibouti. An unexpected fall of about 2 million barrels in US crude stocks added to the pressure.\n\nAccording to the Seoul Economic Daily, Iran wants to recover negotiating power in the ceasefire talks, now that traffic through Hormuz has almost returned to pre-war levels.\n\n## Different interpretations\n\nSupply risk: Dennis Kissler of BOK Financial says the attacks are slowing the movement of crude and will keep shipping costs high.\n\nNo real shortage: Mohammed Ahmed of Macrospine argues that the market is paying for the risk of moving oil, not for a lack of it. War insurance now costs 6–10% of a ship's value, while the International Energy Agency expects a surplus of 2.5 million barrels a day in 2027.\n\nIn between: Suvro Sarkar of DBS Bank sees effects in the first quarter and lower prices later in the year.",
+      "links": [
+        {
+          "title": "Matrix News: Oil prices rise 4% as tanker attacks renew supply fears",
+          "url": "https://web.matrixnews.in/news/66e73evafzxzm/oil-prices-rise-4-percent-as-tanker-attacks-renew-supply-fears"
+        },
+        {
+          "title": "Oil & Gas Journal: Oil prices rise on renewed tanker attacks",
+          "url": "https://www.ogj.com/general-interest/economics-markets/news/55425950/oil-prices-rise-on-renewed-tanker-attacks"
+        },
+        {
+          "title": "TalkMarkets: Eight tankers hit, Brent still under $90",
+          "url": "https://talkmarkets.com/article/oil-price-forecast-eight-tankers-hit-brent-still-under-90"
+        },
+        {
+          "title": "Seoul Economic Daily: Iran steps up Hormuz attacks",
+          "url": "https://en.sedaily.com/world/2026/12/17/iran-steps-up-hormuz-attacks-hitting-at-least-9-ships-in"
+        },
+        {
+          "title": "Trading Economics: Brent crude",
+          "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+        }
+      ]
+    },
+    {
+      "region": "World",
+      "title": "Bitcoin recovers to $45,600, but large investors keep leaving",
+      "why": "Price and money flows are telling different stories. Learning to separate a short-term bounce from a change of trend is useful for any asset, not only bitcoin.",
+      "body": "Bitcoin joined the recovery in risky assets on Thursday. It traded around $45,600, almost 4% more than a day earlier, after touching $42,450 on Wednesday.\n\nNo single piece of news explains the move. The news site Invezz points to a better mood after the rise in chip shares and to short covering: traders who had bet on a fall had to buy back when the price went up. Short positions made up 87% of the bets closed by force over 12 hours.\n\nThe larger picture is still weak. Bitcoin has lost about 29% in a month and 47% in a year. US exchange-traded funds that hold bitcoin lost $282 million on Wednesday, the fifth day in a row with money leaving, and more than $1 billion since 10 December. An index of market sentiment stands at 8 out of 100, deep in \"extreme fear\".\n\nThe broker Admirals lists several reasons for the weakness: last week's rate hike by the Federal Reserve, a strong dollar, and a call by the US National Security Agency to move faster to encryption that can resist quantum computers, which raised questions about bitcoin's long-term security.\n\nOn average, holders paid about $51,000 for their coins, according to data from Glassnode, so many of them are now losing money. Some may sell when the price returns to that level.",
+      "links": [
+        {
+          "title": "Invezz: Bitcoin rebounds despite ETF outflows",
+          "url": "https://invezz.com/news/2026/12/17/bitcoin-price-today-rebounds-highest-since-tuesday-despite-etf-outflows/"
+        },
+        {
+          "title": "Fortune: Current price of bitcoin, 17 December 2026",
+          "url": "https://fortune.com/article/price-of-bitcoin-12-17-2026/"
+        },
+        {
+          "title": "Admirals: Bitcoin price today, near yearly lows",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-17-december-2026"
+        }
+      ],
+      "table": {
+        "caption": "Bitcoin on 17 December 2026, 12:30 Copenhagen time",
+        "headers": [
+          "",
+          "Price",
+          "Change to $45,635"
+        ],
+        "rows": [
+          [
+            "One day earlier",
+            "$43,957",
+            "+3.8%"
+          ],
+          [
+            "One month earlier",
+            "$64,566",
+            "-29.3%"
+          ],
+          [
+            "One year earlier",
+            "$86,243",
+            "-47.1%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "Denmark",
+      "title": "Danmarks Nationalbank follows the ECB and raises its rate to 2.35%",
+      "why": "Denmark gives up its own interest rate policy in exchange for a stable krone. For anybody with a variable-rate loan or savings in Denmark, decisions in Frankfurt arrive the same day.",
+      "body": "Danmarks Nationalbank raised its rates by a quarter point on Thursday, a few hours after the European Central Bank. The rate it pays banks on their deposits goes from 2.10% to 2.35% and applies from today.\n\nThe move was almost automatic. Denmark keeps the krone in a narrow band against the euro, so the central bank normally copies Frankfurt. If it did not, money would move to the currency with the better return and the krone would come under pressure.\n\nDanish rates stay 0.4 points below those of the euro area. That difference is good for homeowners, says Sune Malthe-Thagaard, chief analyst at Nykredit, but he does not think it will last forever. If it narrows to 0.25 points, a mortgage with a variable rate would cost about 1,500 kroner more per year for each million borrowed. He does not expect that to happen next year.\n\n## Different interpretations\n\nSmall effect: Las Olsen, chief economist at Danske Bank, expects more ECB hikes next year but little impact on mortgage rates from this one. Investors already counted on it.\n\nMore to come: Philip Jagd of the pension company Sampension says that further ECB increases in 2027 would probably be copied in Denmark straight away.",
+      "links": [
+        {
+          "title": "Ritzau via Tidende: Nationalbanken follows the ECB (in Danish)",
+          "url": "https://tidende.dk/ind-og-udland/erhverv-politik/nationalbanken-foelger-ecb-og-haever-rente/411356"
+        },
+        {
+          "title": "Ritzau via Tidende: ECB raises its rate as expected (in Danish)",
+          "url": "https://tidende.dk/ind-og-udland/erhverv-politik/ecb-haever-som-ventet-sin-ledende-rente/411347"
+        },
+        {
+          "title": "The Private Banker: Denmark's central bank raises rates to 2.35%",
+          "url": "https://leprivatebanker.com/2026/12/17/denmarks-central-bank-raises-rates-25-basis-points-to-2-35-hours-after-the-ecb-keeping-its-spread-to-the-euro-area-unchanged/"
+        }
+      ]
+    },
+    {
+      "region": "Denmark",
+      "title": "Denmark approves its 2027 budget with more welfare and new taxes on tech and cruises",
+      "why": "The budget shows who pays and who receives next year. Students aged 17 to 21 get free public transport, while technology and cruise companies get a new bill.",
+      "body": "The Danish parliament passed the Finance Act for 2027 on Thursday with 89 votes against 22. The government made the deal in November with the left-wing parties Enhedslisten and Alternativet. Venstre, the Conservatives and the Denmark Democrats also voted for it, although they criticised several parts. Liberal Alliance and the Danish People's Party voted against.\n\nPensioners with tight finances are the main winners. About 151,000 of them will receive at least 1,000 kroner more a month after tax, and another 110,000 a smaller amount. Young people between 17 and 21 will travel free on public transport from September 2027, with exceptions such as the Copenhagen metro and trips across the Great Belt. Dental bills will be paid for vulnerable groups, with the aim of covering everyone by 2035.\n\nPart of the money comes from keeping the tax on chocolate and sweets, which the previous government wanted to remove. Higher taxes on technology companies and a fee on cruise passengers follow later.\n\nFinance Minister Peter Hummelgaard presents it as a budget that strengthens defence and welfare at the same time. That is also the economic question behind it: more public spending supports demand, just as the central bank raises rates to cool it down.",
+      "links": [
+        {
+          "title": "Ritzau via Tidende: Finance Act is passed (in Danish)",
+          "url": "https://tidende.dk/ind-og-udland/erhverv-politik/finanslov-med-goder-til-unge-aeldre-og-udsatte-er-vedtaget/411327"
+        }
+      ],
+      "table": {
+        "caption": "New or kept revenue in the 2027 Finance Act",
+        "headers": [
+          "",
+          "Amount (DKK)",
+          "From"
+        ],
+        "rows": [
+          [
+            "Tax on chocolate and sweets (kept)",
+            "2.3 billion",
+            "2027"
+          ],
+          [
+            "Cruise passenger fee",
+            "400 million",
+            "2028"
+          ],
+          [
+            "Higher tax on technology companies",
+            "1 billion a year",
+            "2029"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "Denmark",
+      "title": "Royal Unibrew loses the race for Coca-Cola, and its shares fall",
+      "why": "Licences can be worth as much as factories, but they expire. This is a clear case of what happens to a company that depends on a brand it does not own.",
+      "body": "The Danish soft drinks market is being dealt out again. The Coca-Cola Company plans to give the rights to bottle and sell its drinks in Denmark and Finland to Coca-Cola Europacific Partners from 1 January 2029. The two companies announced a letter of intent on Thursday. It is not binding yet.\n\nThe loser is Royal Unibrew, the Danish brewer behind Faxe Kondi. Its licence for Pepsi products in Denmark, Finland and the Baltic countries ends in 2028 and goes to Carlsberg. Coca-Cola, whose Danish licence Carlsberg holds until then, looked like the natural replacement. Without it, the company has to fill a large gap in its range and in its production. It does keep working with PepsiCo in the Benelux countries.\n\nInvestors reacted quickly. The shares were down 4.6% at midday and closed almost 4% lower, the worst result in the C25 index. The index itself rose 0.6%, led by two shipping companies: Torm gained 4.8% and Maersk 4.3%, on a day with new attacks on ships in the Gulf.\n\nFor business students there are two strategies to compare. Owning brands costs money in marketing, but nobody can take them away. Bottling someone else's drinks fills the factory and the trucks from the first day, but the owner of the brand decides when the contract ends. Royal Unibrew has two years to find its answer.",
+      "links": [
+        {
+          "title": "Ritzau via Tidende: Royal Unibrew misses out on Coca-Cola rights (in Danish)",
+          "url": "https://tidende.dk/ind-og-udland/erhverv-politik/royal-unibrew-gaar-glip-af-coca-cola-rettigheder/411334"
+        },
+        {
+          "title": "The Copenhagen Post: Royal Unibrew shares fall",
+          "url": "https://cphpost.dk/2026-12-17/news/round-up/royal-unibrew-shares-fall-as-coca-cola-chooses-rival-bottler-in-denmark/"
+        },
+        {
+          "title": "NPinvestor: Torm and Maersk lift the C25 (in Danish)",
+          "url": "https://npinvestor.dk/nyheder/torm-plc-og-a-p-moeller-maersk-trak-c25-op-torsdag/"
+        }
+      ]
+    },
+    {
+      "region": "Argentina",
+      "title": "Argentine reserves hit a seven-year high and country risk falls to 816 points",
+      "why": "Country risk is the extra interest a country pays to borrow. The lower it goes, the closer Argentina gets to refinancing its debt in the market instead of relying on the IMF and Washington.",
+      "body": "Argentina had another good day in the markets. Country risk, the difference between the yield of its dollar bonds and that of US Treasuries, fell 62 points to 816, the lowest since 2 November. Dollar bonds rose 2.1% on average and the Merval share index 3.6%.\n\nThe central bank's gross reserves jumped by $1.3 billion in one day to $51.6 billion, the highest since September 2019. The main reason was a payment of $845 million from the International Monetary Fund, with help from the gold price. The bank has also bought $17 billion in the market this year, the top of its target range.\n\nSupport from the United States adds to the mood: Treasury Secretary Scott Bessent has confirmed the $20 billion currency swap and mentioned possible help to buy back debt.\n\n## Different interpretations\n\nIMF view: growth of only 1% this year, instead of the 3.5% it expected before, and 3% in 2027, with inflation falling from about 30% to 20%. Infobae notes that most private economists are less optimistic about next year.\n\nCritical view: the IMF's own staff still call the central bank's position fragile. After buying $16.5 billion, net reserves grew by only $7.3 billion, because much of the money went to other payments. Election years also tend to push Argentines towards the dollar.",
+      "links": [
+        {
+          "title": "Infobae: Country risk falls 7% (in Spanish)",
+          "url": "https://www.infobae.com/economia/2026/12/17/el-riesgo-pais-cayo-7-y-quedo-cerca-de-los-800-puntos-mientras-las-acciones-argentinas-se-dispararon-hasta-8-en-wall-street/"
+        },
+        {
+          "title": "iProfesional: Central bank beats its annual target (in Spanish)",
+          "url": "https://www.iprofesional.com/finanzas/472558-reservas-banco-central-record-7-anos-calma-mercado-diciembre-2026"
+        },
+        {
+          "title": "Infobae: IMF expects 3% growth in 2027 (in Spanish)",
+          "url": "https://www.infobae.com/economia/2026/12/17/el-fmi-preve-que-la-economia-argentina-crecera-3-en-2027-cuales-serian-los-tres-motores-del-repunte/"
+        },
+        {
+          "title": "Infobae: US support and a key target push country risk down (in Spanish)",
+          "url": "https://www.infobae.com/economia/2026/12/17/el-apoyo-explicito-de-estados-unidos-y-el-cumplimiento-de-una-meta-clave-impulsaron-la-fuerte-baja-del-riesgo-pais/"
+        }
+      ]
+    },
+    {
+      "region": "Argentina",
+      "title": "Argentine wholesale prices stop rising in November",
+      "why": "Wholesale prices often move before consumer prices. A month at zero is good news, but one product can hide what the others are doing, so it pays to look inside the average.",
+      "body": "Wholesale prices in Argentina did not change in November, the statistics agency INDEC reported on Thursday. It is the lowest reading in 18 months, after 1.6% in October and a peak of 5.2% in April. Compared with a year ago, prices are 27.7% higher.\n\nEconomy Minister Luis Caputo celebrated that this is only the third month without an increase since the series began in 2016.\n\nThe details ask for some caution. The average was held down by crude oil and gas, which fell almost 10%, and by farm products, down 3.4%. Without those two, the picture changes: manufactured goods rose 1.7% and electricity 6.2%. Imported goods rose 0.6%, while national products fell 0.1%.\n\nThat matters because oil is moving in the other direction again. Brent gained 4% on Thursday after new attacks on tankers in the Gulf, so part of November's relief could disappear in the coming figures.\n\nWholesale prices measure what companies pay and charge each other before products reach the shops. When they stay calm, companies have fewer reasons to raise prices for consumers, although the effect takes time and depends on wages, rents and taxes. Consumer prices rose 1.5% in November, so Argentine households still see increases, while the economy itself is in recession.",
+      "links": [
+        {
+          "title": "Infobae: Wholesale inflation was 0% in November (in Spanish)",
+          "url": "https://www.infobae.com/economia/2026/12/17/la-inflacion-mayorista-en-noviembre-fue-0-y-acumulo-277-en-los-ultimos-doce-meses/"
+        },
+        {
+          "title": "Diario Río Negro: Lowest reading in 18 months (in Spanish)",
+          "url": "https://www.rionegro.com.ar/economia/la-inflacion-mayorista-fue-de-0-en-noviembre-2026-segun-el-indec-es-el-registro-mas-bajo-en-18-meses-4840735/"
+        }
+      ],
+      "table": {
+        "caption": "Wholesale prices, November 2026 (monthly change)",
+        "headers": [
+          "",
+          "Change"
+        ],
+        "rows": [
+          [
+            "Total index",
+            "0.0%"
+          ],
+          [
+            "Crude oil and gas",
+            "-9.9%"
+          ],
+          [
+            "Farm products",
+            "-3.4%"
+          ],
+          [
+            "Manufactured goods",
+            "+1.7%"
+          ],
+          [
+            "Electricity",
+            "+6.2%"
+          ],
+          [
+            "Imported goods",
+            "+0.6%"
+          ]
+        ]
+      }
+    }
+  ]
+}
