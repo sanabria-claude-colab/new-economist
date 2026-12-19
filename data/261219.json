@@ -1,0 +1,426 @@
+{
+ "code": "261219",
+ "date": "2026-12-19",
+ "title": "Borrowed Momentum",
+ "window": "Covering Friday 18 Dec, 06:00 to Saturday 19 Dec, 06:00 (Copenhagen time)",
+ "note": "The CNBC page on the Fed's dot plot could not be opened directly, so that story relies on a republished copy of the article; the link goes to the original.",
+ "stories": [
+  {
+   "region": "European Union",
+   "title": "The Bundesbank sees Germany growing again, but on borrowed money",
+   "why": "Germany is the EU's largest economy and a key market for Danish exporters. This forecast is a clear example of a fiscal stimulus: growth today, paid for with more debt and more inflation.",
+   "body": "Germany's central bank published new forecasts on Friday and now speaks of an upswing. Calendar-adjusted growth should reach 1.0% this year and 1.1% in 2027, when the June forecast for 2027 was only 0.8%. Bundesbank president Joachim Nagel said activity had been stronger than his staff assumed in June.\n\nPublic spending does much of the work, helped by better exports and a slow recovery of private demand. The price is visible in the budget: the deficit grows from 4.1% of GDP this year to 5.2% in 2029, with debt at about 71% of GDP. The bank warns that high debt could cost Germany its AAA rating.\n\nInflation is the second problem. It peaks at 3.2% in 2027, mainly because of energy, and is still slightly above 2% in 2029. The boost from public spending fades from 2028, while an ageing population, bureaucracy and foreign competition stay.\n\nA survey released the same day adds doubt about the export part. The ifo index of export expectations dropped from 9.1 to 2.1 points in December. Car makers that had planned for more exports now expect less, and chemical companies became even more pessimistic. Electronics firms are still fairly confident.",
+   "links": [
+    {
+     "title": "Deutsche Bundesbank: Forecast for Germany",
+     "url": "https://www.bundesbank.de/en/press/press-releases/the-bundesbank-s-forecast-for-germany-german-economy-in-an-upswing-1019410"
+    },
+    {
+     "title": "dpa via Yahoo Finance: German central bank forecasts lasting recovery",
+     "url": "https://finance.yahoo.com/economy/policy/articles/german-central-bank-forecasts-lasting-131829383.html"
+    },
+    {
+     "title": "ifo Institute: Export expectations, December 2026",
+     "url": "https://www.ifo.de/en/facts/2026-12-18/ifo-export-expectations-germany-fall-significantly-december-2026"
+    }
+   ],
+   "table": {
+    "caption": "Bundesbank forecast for Germany, December 2026 (annual %)",
+    "headers": [
+     "",
+     "2026",
+     "2027",
+     "2028",
+     "2029"
+    ],
+    "rows": [
+     [
+      "GDP growth (calendar adjusted)",
+      "1.0",
+      "1.1",
+      "1.0",
+      "0.9"
+     ],
+     [
+      "Inflation (HICP)",
+      "2.7",
+      "3.2",
+      "2.6",
+      "2.1"
+     ],
+     [
+      "Inflation without energy and food",
+      "2.5",
+      "3.1",
+      "2.4",
+      "2.3"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "European Union",
+   "title": "One day after the hike, ECB officials disagree about the next one",
+   "why": "The next ECB move also decides the next Danish one. Watching how policymakers argue in public is good practice in reading central bank communication.",
+   "body": "The European Central Bank raised its rate to 2.75% on Thursday without promising anything more. On Friday its policymakers began to fill in the silence.\n\nAustria's Martin Kocher said another step is possible next year, but that no path has been decided. Slovakia's Peter Kazimir said more may be needed, without openly asking for it. Estonia's Ülo Kaasik warned investors not to read too much into the recent fall in oil prices, because wages could grow faster next year.\n\nReuters also reports an internal argument about the bank's own forecasts, which keep inflation above 2% into 2029. Some governors think staff overestimate future prices. Others fear that traders will read the numbers as a signal for higher rates than the bank intends.\n\nTwo pieces of evidence will matter most: the wage agreements of the coming months, and how many companies change their prices on 1 January.\n\n## Different interpretations\n\nMore to come: markets see about a 60% chance of another rise by March and consider it certain by June.\n\nPossibly finished: Tore Stramer, chief economist at the Danish Chamber of Commerce, agrees that markets price one more increase, but says December could be the last if inflation spreads only slowly through the economy.",
+   "links": [
+    {
+     "title": "Reuters via Yahoo Finance: ECB policymakers put further rate hike on the table",
+     "url": "https://finance.yahoo.com/economy/policy/articles/ecb-policymakers-put-further-rate-104703883.html"
+    },
+    {
+     "title": "Dansk Erhverv: NøgletalsNyt, 18 December (in Danish)",
+     "url": "https://www.danskerhverv.dk/politik-og-analyser/nogletal/"
+    }
+   ]
+  },
+  {
+   "region": "European Union",
+   "title": "TikTok gets a record €1.91 billion fine for being too hard to put down",
+   "why": "This fine targets the design of a product, not its content or its price. Any business that earns money from user attention now has a regulatory risk inside its business model.",
+   "body": "The European Commission has fined TikTok €1.91 billion under the Digital Services Act. The decision was announced on Thursday. It is the largest penalty under that law so far and more than double all the earlier ones together.\n\nThe Commission says TikTok did not properly assess or reduce the harm caused by endless scrolling, autoplay and personalised feeds, especially for minors. Commissioner Henna Virkkunen compared the app to a \"slot machine\". TikTok has 189 million users in the EU, and 15% of minors there spend more than four hours a day on it.\n\nMoney is only half of the decision. TikTok must present a plan to change its design by the end of May 2027, or face periodic penalties of up to 5% of its average daily worldwide turnover. It may have to switch off infinite scroll and add screen-time breaks. Since longer sessions mean more advertising, this could cost more than the fine.\n\n## Different interpretations\n\nThe Commission: the design encourages compulsive use, and the company ignored the risk.\n\nTikTok: it strongly disagrees, calls the decision political, says it had offered solutions in good faith, and will appeal to the EU courts.",
+   "links": [
+    {
+     "title": "European Commission: Commission fines TikTok €1.91 billion",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+    },
+    {
+     "title": "Tech Times: TikTok hit with record EU fine",
+     "url": "https://techtimes.com/articles/332725/20261218/tiktok-hit-record-2-billion-eu-fine-over-user-safety-concerns-it-largest-under-dsa.htm"
+    },
+    {
+     "title": "CTOL Digital: EU fines TikTok and orders an end to infinite scroll",
+     "url": "https://www.ctol.digital/news/tiktok-eu-1-91-billion-fine-addictive-design-dsa-appeal-advertising/"
+    }
+   ],
+   "table": {
+    "caption": "Fines under the Digital Services Act",
+    "headers": [
+     "Company",
+     "Date",
+     "Fine (€ million)"
+    ],
+    "rows": [
+     [
+      "X",
+      "Dec 2025",
+      "120"
+     ],
+     [
+      "Temu",
+      "May 2026",
+      "200"
+     ],
+     [
+      "AliExpress",
+      "Jul 2026",
+      "550"
+     ],
+     [
+      "TikTok",
+      "Dec 2026",
+      "1,910"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "European Union",
+   "title": "\"Made in Europe\" rules for cars stall over Japan and South Korea",
+   "why": "Industrial policy always has to answer one question: who counts as \"us\"? The answer will shape car supply chains and public money in Europe for a decade.",
+   "body": "EU governments failed on Friday to agree a common position on the Industrial Accelerator Act, the law meant to favour production in Europe. Ambassadors try again on Monday 21 December, the last chance before Lithuania takes over the Council presidency from Ireland in January.\n\nThe delay came from a late joint proposal by France, Germany and Italy, which the Irish presidency and other capitals had not seen. The dispute is about which car parts qualify as European. Ireland wanted to accept Japanese and South Korean components until 2030. The three large countries want to leave them out and only mention cooperation with Asian supply chains in the introduction of the law.\n\nTheir text also gives Italy something it wanted: vehicles running on carbon-neutral fuels would count towards climate targets, from a limit of 1% in 2030 up to 25% in 2035.\n\nThe same protective mood was visible in a smaller decision. The Commission set anti-dumping duties of 75.2% to 102.4% on Chinese silico-manganese welding wire for five years. It found that unfairly cheap imports had hurt producers in five member states with about 2,000 workers. The EU market for this wire is worth €402 million, of which China supplies €69 million.",
+   "links": [
+    {
+     "title": "Agence Europe: Surprise proposal from Paris, Rome and Berlin",
+     "url": "https://agenceurope.eu/en/bulletin/article/14007/6/industrial-accelerator-surprise-proposal-from-paris-rome-berlin-postpones-eu-council-discussions-until-21-december"
+    },
+    {
+     "title": "Agence Europe: Anti-dumping duties on Chinese welding wire",
+     "url": "https://agenceurope.eu/en/bulletin/article/14007/24/european-commission-imposes-definitive-anti-dumping-duties-on-imports-of-welding-wire-from-china"
+    }
+   ]
+  },
+  {
+   "region": "United States",
+   "title": "Wall Street rises for a third day, and Anthropic passes $2 trillion",
+   "why": "A few technology companies now move the whole index, so a \"diversified\" US fund carries a large bet on AI. The way this boom is financed, more and more with debt, is worth following.",
+   "body": "US shares ended the week with another strong day. The S&P 500 gained 1.5% to 7,301, the Nasdaq 1.9% and the Dow 1.2%. Investors kept buying technology shares that had become cheaper during weeks of selling. The VIX, which measures expected volatility, fell almost 15% to 17.4.\n\nThe name of the day was Anthropic. Its shares rose about 12%, and the AI company closed above $2 trillion in market value for the first time since its stock market debut on 19 November, which raised $81 billion. On Monday it joins the Nasdaq-100, which forces funds that copy that index to own it. Bloomberg reports that it is also negotiating about $17 billion of debt to buy Nvidia chips. (Disclosure: Anthropic makes the AI model that writes this briefing.)\n\nNot everything supports the optimism. The ten-year Treasury yield is close to 5%, and bitcoin did not follow shares: it slipped 0.7% to about $44,450, almost half of its September peak.\n\n## Different interpretations\n\nOptimists: several large banks started covering Anthropic this week with positive recommendations.\n\nCautious: analyst Dan Ives remains positive for the long term, but describes the market as confusing and volatile, and says a Fed that is still raising rates leaves little room for mistakes.",
+   "links": [
+    {
+     "title": "New York Post via Yahoo Finance: Anthropic closes above $2 trillion",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html"
+    },
+    {
+     "title": "The Rio Times: Bitcoin falls as stocks rally",
+     "url": "https://www.riotimesonline.com/crypto-markets-bitcoin-majors-friday-december-18-2026/"
+    }
+   ],
+   "table": {
+    "caption": "US markets at the close, Friday 18 December",
+    "headers": [
+     "",
+     "Level",
+     "Day change"
+    ],
+    "rows": [
+     [
+      "S&P 500",
+      "7,301.33",
+      "+1.5%"
+     ],
+     [
+      "Dow Jones",
+      "49,574.63",
+      "+1.2%"
+     ],
+     [
+      "Nasdaq Composite",
+      "24,888.18",
+      "+1.9%"
+     ],
+     [
+      "Bitcoin",
+      "$44,447",
+      "-0.7%"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "United States",
+   "title": "The Fed's famous dot plot may be living its last months",
+   "why": "The dot plot is the chart that shows where each Fed official expects interest rates to go, and markets price loans and shares with it. Less guidance would probably mean more surprises.",
+   "body": "Four times a year, Federal Reserve officials place anonymous dots on a chart to show the interest rates they expect. Chair Kevin Warsh, who refuses to add his own dot, has said that the Fed's communication will change in 2027. Working groups report to the rate-setting committee from January, and the next set of projections is due in March.\n\nWarsh's concern is that published forecasts tie the hands of policymakers. They are also not very precise: the Fed's own margin of error for next year's rate is about 1.3 percentage points in either direction, and 2.3 points for 2029.\n\nThere is no agreement on a replacement. John Williams of the New York Fed supports starting again from zero, but admits that common ground is hard to find. One idea is to connect each official's rate forecast with their view of the economy.\n\n## Different interpretations\n\nRemove it: governor Michelle Bowman has long seen the projections as a distraction.\n\nRepair it: former Cleveland Fed president Loretta Mester wants to keep the useful part and show more of the reasoning. Economist Brad DeLong goes further, and argues that less guidance would let Warsh tell politicians and bond investors different things.\n\nAustrian view: for Ryan McMaken of the Mises Institute, writing after the December hike, the real error is not one decision but years of Fed manipulation of markets.",
+   "links": [
+    {
+     "title": "CNBC: The Fed 'dot plot' could change in 2027",
+     "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+    },
+    {
+     "title": "Brad DeLong: The near-consensus Fed (16 December)",
+     "url": "https://braddelong.substack.com/p/the-space-invaders-near-consensus"
+    },
+    {
+     "title": "Mises Wire: The Fed (barely) hikes (9 December)",
+     "url": "https://mises.org/mises-wire/fed-barely-hikes-target-interest-rate-after-months-growing-price-inflation"
+    }
+   ]
+  },
+  {
+   "region": "United States",
+   "title": "American consumers end the year in their best mood in ten months",
+   "why": "Household spending is the largest part of US demand. What people expect about prices also matters to the Fed, because expectations can become real inflation through wages.",
+   "body": "The University of Michigan's consumer sentiment index rose to 56.4 in December, from 51.5 in November. It is the second monthly increase in a row, the highest level in ten months, and a little better than the 55.7 economists had forecast.\n\nPrice expectations improved too. Households expect inflation of 3.5% over the next year, down from 3.7% in November, and 3.2% a year over the next five years.\n\nThe level still shows caution. Sentiment has not returned to where it was in February, before the war with Iran pushed up energy prices. Survey director Joanne Hsu called the improvement tentative. She noted that people worry more about inflation than about losing their job.\n\nFor the Fed this is mixed news. Expectations are moving in the right direction, but they remain well above its 2% target. War, import tariffs and the demand for technology created by AI all keep prices under pressure, and economists expect more rate increases in early 2027.",
+   "links": [
+    {
+     "title": "Reuters via Yahoo Finance: US consumer sentiment improves in December",
+     "url": "https://finance.yahoo.com/economy/articles/us-consumer-sentiment-improves-december-162124384.html"
+    }
+   ],
+   "table": {
+    "caption": "University of Michigan survey",
+    "headers": [
+     "",
+     "November",
+     "December"
+    ],
+    "rows": [
+     [
+      "Consumer sentiment index",
+      "51.5",
+      "56.4"
+     ],
+     [
+      "Expected inflation, next year",
+      "3.7%",
+      "3.5%"
+     ],
+     [
+      "Expected inflation, next five years",
+      "3.3%",
+      "3.2%"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "World",
+   "title": "Beijing confirms talks to extend the trade truce before 10 January",
+   "why": "The truce between the two largest economies keeps tariffs far below their 2025 peak. For companies, short extensions mean that long-term supply decisions remain difficult.",
+   "body": "China's Ministry of Commerce has confirmed that it is working with Washington on another extension of their trade truce, which ends on 10 January. Donald Trump had already said on 10 December that it would be extended, but without a date. He and Xi Jinping also dined together in Florida during this week's G20 meeting.\n\nThe agreement goes back to October 2025. Before it, tariffs had reached 145% on Chinese goods and 125% on American ones. It was last prolonged in September, for only two months.\n\nOther conflicts continue. The United States tightened its chip export rules in November. Congress has sent Trump a law that would keep Chinese cars out of the country until at least 2042. China, for its part, starts export controls on legged robots on 29 December.\n\n## Different interpretations\n\nCalm: Lynn Song of ING expects a deal before the deadline, because neither side wants to return to the tariffs of 2025.\n\nLess calm: Alicia García-Herrero of Natixis thinks China would accept a short extension, perhaps only a month. That would move the problem and not solve it.",
+   "links": [
+    {
+     "title": "Fortune: China confirms trade truce extension talks",
+     "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/"
+    }
+   ]
+  },
+  {
+   "region": "World",
+   "title": "Oil ends its best week in two months at $90, yet few expect $100",
+   "why": "Energy is the main reason why central banks are raising rates again. This week shows the difference between a risk to supply and a real loss of supply.",
+   "body": "Brent crude closed at about $90 on Friday, 6.2% higher than a week earlier. US crude ended at $81.25, up more than 5%. Friday itself was quiet. The increase came on Wednesday and Thursday, after Iran's largest attack so far on merchant ships and a fall in US oil stocks.\n\nIran has extended its campaign to places where tankers transfer oil from one ship to another. Even so, the oil keeps moving. Middle East shipments were close to their pre-war level of about 23 million barrels a day in early December, and global seaborne crude imports reached a record last month.\n\nThat explains why prices are not higher. Many forecasters also expect more oil than the world needs in 2027, although OPEC's top official rejects that idea. Trading is thin before the holidays, which can make price movements larger.\n\n## Different interpretations\n\nContained: Hamad Hussain of Capital Economics thinks Brent is unlikely to pass $100 soon, unless installations on land are hit.\n\nPolitics first: Ajay Parmar of ICIS says lower geopolitical tension is a major reason why the market is calmer. That also means it could change quickly.",
+   "links": [
+    {
+     "title": "Bloomberg via Rigzone: Oil posts biggest weekly gain in two months",
+     "url": "https://www.rigzone.com/news/wire/oil_posts_biggest_weekly_gain_in_two_months-18-dec-2026-185357-article/"
+    },
+    {
+     "title": "EnergyNow: Oil prices rebound more than 5% this week",
+     "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+    }
+   ],
+   "table": {
+    "caption": "Oil prices, Friday 18 December",
+    "headers": [
+     "",
+     "Close",
+     "Week change"
+    ],
+    "rows": [
+     [
+      "Brent",
+      "$90.01",
+      "+6.2%"
+     ],
+     [
+      "WTI (US)",
+      "$81.25",
+      "+5.3%"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "World",
+   "title": "Russia holds its rate at 14% and warns that the next move may be up",
+   "why": "Russia shows what happens when an economy reaches the limit of what it can produce: prices rise even when growth is close to zero, and expensive money cannot repair a refinery.",
+   "body": "The Bank of Russia kept its key rate at 14% on Friday, the third meeting in a row without a change. Almost every economist had expected that. The message was the news: the bank will now consider whether an increase is needed at its next meetings. The first one is on 12 February.\n\nAnnual inflation was 7.8% in mid-December, but the recent trend is worse. Prices rose at a yearly pace of 9.2% in October and November, against 8.0% in the third quarter, and core inflation went from 6.3% to 8.8%. The official forecast of 4% for 2027 looks distant.\n\nGovernor Elvira Nabiullina blames a temporary loss of production capacity above all, with oil production and refining as the weakest sectors. One-off increases in utility, telecom and food prices added to it.\n\nCompanies and the Kremlin had asked for cheaper credit. Nabiullina answered that a lower key rate does not guarantee cheaper long-term loans. The bond market seems to agree: the ten-year government yield is at a record of almost 17.5%, about three points higher than in January. Economic growth this year is expected to be 1% at most.",
+   "links": [
+    {
+     "title": "IntelliNews via Yahoo Finance: Russia's central bank holds rate at 14%",
+     "url": "https://finance.yahoo.com/economy/policy/articles/russias-central-bank-holds-rate-133616289.html"
+    }
+   ]
+  },
+  {
+   "region": "World",
+   "title": "British shoppers surprise in November, but discounts may have borrowed from Christmas",
+   "why": "Good data can hide a change in timing. Asking whether sales are new or only earlier is a basic skill for anyone who reads monthly figures or company results.",
+   "body": "British retail sales volumes grew 0.3% in November, when economists had expected a fall of the same size. October was also revised to 0.6%, and sales were 2.7% higher than a year earlier.\n\nEarly promotions and Black Friday helped department stores, furniture and clothing. Electronics had a special reason: a wave of new video games. Cheaper fuel brought more sales at petrol stations, while food sales fell after households had filled their cupboards in October.\n\nThe figures arrived one day after the Bank of England kept its rate at 4% by a single vote, and said it could act as early as February. Strong spending gives a little support to those who wanted a rise.\n\n## Different interpretations\n\nResilient: shoppers are still spending, although GDP has stopped growing and unemployment has started to rise.\n\nBorrowed from the future: Alice Cowley of Accenture says the hard part comes after Christmas. Household energy bills go up by 26% in January and food inflation is returning. Michael Murray, head of Frasers Group, says customers feel squeezed and look only for value.",
+   "links": [
+    {
+     "title": "Zhitong via Longbridge: UK November retail sales rebound",
+     "url": "https://longbridge.com/en/news/309162014"
+    },
+    {
+     "title": "West London Times: UK retail sales beat forecasts",
+     "url": "https://westlondontimes.co.uk/national/uk-retail-sales-london-shares-november-2026/"
+    }
+   ]
+  },
+  {
+   "region": "Denmark",
+   "title": "Novo Nordisk gets US approval for its new obesity drug, and the shares fall",
+   "why": "Novo weighs heavily on the Danish economy and stock market. The reaction is a classic lesson: prices move on the difference between news and expectations, not on the news itself.",
+   "body": "The US medicines regulator has approved Glemway, until now known as CagriSema. The weekly injection combines semaglutide, the substance in Wegovy, with a second one, cagrilintide. In the main trial, with 3,417 people over 68 weeks, patients lost 22.7% of their weight on average, against 2.3% with placebo. Sales in the United States begin in early January.\n\nNovo's shares still closed 2.2% lower in Copenhagen on Friday, at 272.95 kroner, the largest fall in the C25 index. Investors had expected the approval, so many of them sold once it was official.\n\nThe harder question is commercial. The American company Eli Lilly leads this market with Zepbound, and the competition is now about price and insurance coverage as much as about results.\n\nThe rest of the Danish market did better. The C25 rose 0.2%, with Demant, Maersk and Novonesis among the winners.\n\n## Different interpretations\n\nUndervalued: data provider GuruFocus calculates that the US-listed shares trade about 42% below what it considers fair value.\n\nWait for evidence: the real test is the number of prescriptions in the first months of 2027.",
+   "links": [
+    {
+     "title": "Novo Nordisk via GlobeNewswire: FDA approves Glemway",
+     "url": "https://www.globenewswire.com/news-release/2026/12/17/3424107/0/en/fda-approves-novo-s-glemway-cagrisema-the-first-dual-glp-1-and-amylin-peptide-combination-treatment-for-weight-loss.html"
+    },
+    {
+     "title": "GuruFocus via Yahoo Finance: Novo Nordisk falls despite approval",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/novo-nordisk-stocks-fall-3-180022399.html"
+    },
+    {
+     "title": "NPinvestor: C25 market close (in Danish)",
+     "url": "https://npinvestor.dk/nyheder/demant-steg-248-pct-paa-en-fredag-hvor-c25-lukkede-op-016-pct/"
+    }
+   ]
+  },
+  {
+   "region": "Denmark",
+   "title": "Finanstilsynet tells Fynske Bank that it is growing too fast",
+   "why": "Fast loan growth often looks like success until the losses arrive. Denmark's 20% limit comes from that experience, and this small case shows how preventive supervision works.",
+   "body": "Denmark's financial regulator has published a formal risk notice to Fynske Bank. The bank's lending grew 26.8% in the year to the third quarter of 2026, above the 20% that Finanstilsynet uses as a warning line for all banks.\n\nThe bank explains the growth with its strategy. It has opened branches outside its home island of Funen, in Horsens, Vejle and Copenhagen, and these have brought many new customers. It expects to be below 20% again during the second half of 2027, and by the end of that year at the latest.\n\nThe regulator's argument is that very fast growth means clearly higher credit risk. The general logic is simple: a bank that takes on many new customers in a short time knows less about them, and other banks may already have refused the weakest ones. Finanstilsynet also notes that the bank's extra capital and liquidity, the buffers above the legal minimum, have become considerably smaller.\n\nThis is not a fine, and nobody says the bank is in trouble. The regulator asks it to slow down and will follow it closely. Publishing the notice is itself a tool, because customers and investors can now read it.",
+   "links": [
+    {
+     "title": "Finanstilsynet: Risk notice to Fynske Bank (in Danish)",
+     "url": "https://www.finanstilsynet.dk/tilsyn/inspektionsredegoerelser-og-afgoerelser/2026/dec/risikooplysning-til-fynske-bank-as-om-at-nedbringe-udlaansvaeksten"
+    }
+   ]
+  },
+  {
+   "region": "Argentina",
+   "title": "Argentine unemployment reaches 8.3%, the highest since 2021",
+   "why": "Financial markets and the labour market are telling opposite stories about Argentina. A good analysis of the country has to explain both.",
+   "body": "Unemployment in Argentina rose to 8.3% in the third quarter, from 6.6% a year earlier, the statistics office INDEC reported. It is the fourth quarterly increase in a row. INDEC notes that the change from the previous quarter (7.9%) is not statistically significant, but the change over the year is.\n\nIn the 31 urban areas of the survey, 1.22 million people are looking for work, about 266,000 more than a year ago. The number of people with a job fell by 137,000, and formal employment explains the decline. About 44% of workers are informal. Almost a third of the unemployed have been searching for more than a year.\n\nThe average hides large differences. The rate is 10.2% in the suburbs of Buenos Aires and 5.1% in the city itself. Among women under 30 it reaches 17.5%.\n\nOn the same day, markets were celebrating: country risk fell to 805 points, 135 fewer than a week before, and central bank reserves rose to $51.8 billion.\n\n## Different interpretations\n\nLeft-leaning view: Página 12 presents the figures as a limit of Milei's programme. Industry, construction and shops are losing formal jobs, and the growing extractive sectors do not create enough to replace them.\n\nMarket view: investors look instead at the IMF's support, the renewed US currency swap and monthly inflation of 1.5%.",
+   "links": [
+    {
+     "title": "Bloomberg Línea: Unemployment rises for a fourth quarter (in Spanish)",
+     "url": "https://www.bloomberglinea.com/latinoamerica/argentina/desempleo-en-argentina-sube-por-cuarto-trimestre-consecutivo-y-marca-maximo-de-la-era-milei/"
+    },
+    {
+     "title": "El Litoral: INDEC labour market report (in Spanish)",
+     "url": "https://www.ellitoral.com/economia/indec-mercadolaboral-tercertrimestre-2026-desempleo-cuntapropismo-santafe-rosario_0_ZNrwxqQpo4.html"
+    },
+    {
+     "title": "Página 12 via Examedia: El drama de la desocupación (in Spanish)",
+     "url": "https://www.examedia.com.ar/portada/post/88457036"
+    },
+    {
+     "title": "Perfil: Country risk and reserves (in Spanish)",
+     "url": "https://www.perfil.com/economia/el-riesgo-pais-cierra-la-semana-cercano-a-los-800-puntos-y-las-reservas-del-bcra-llegaron-al-nivel-mas-alto-desde-2019-aSNJl5S46rtd"
+    }
+   ],
+   "table": {
+    "caption": "Argentina: unemployment rate (% of active population)",
+    "headers": [
+     "Q3 2025",
+     "Q4 2025",
+     "Q1 2026",
+     "Q2 2026",
+     "Q3 2026"
+    ],
+    "rows": [
+     [
+      "6.6",
+      "7.5",
+      "7.8",
+      "7.9",
+      "8.3"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "Argentina",
+   "title": "The Senate approves Argentina's 2027 budget and large tax breaks for AI investors",
+   "why": "The budget shows what the government believes about 2027, and the \"Súper RIGI\" shows how it hopes to get there. Tax competition for data centres is a strategy many countries are now discussing.",
+   "body": "Argentina's Senate approved the 2027 budget by 44 votes to 27, with more money for universities and science than the government had proposed. It then passed the so-called Súper RIGI, an investment law, by 42 to 28. Both texts were changed, so they return to the lower house, which could vote on the investment law on 22 December.\n\nThe budget assumes 4% growth and inflation of about 21% next year, with a small surplus after interest. That requires a fast recovery: private economists expect growth of 0.6% at most in 2026, and the country is in a technical recession.\n\nThe Súper RIGI is for new projects of at least $1 billion in areas such as AI, data centres, semiconductors, batteries and uranium. Companies would pay 15% income tax, against 25% in the existing scheme, with no import or export duties and stable rules for 30 years. After complaints that the earlier scheme brought a wave of imports, senators added protection for local suppliers.\n\n## Different interpretations\n\nGovernment: a balanced budget and stable rules are what attract investment.\n\nOpposition: the forecasts do not fit together, and the law sets no clear limits on the water and electricity that data centres use. Environmental lawyer Enrique Viale fears that communities will lose disputes over water.",
+   "links": [
+    {
+     "title": "EFE via Infobae: Senate changes the 2027 budget (in Spanish)",
+     "url": "https://www.infobae.com/america/agencias/2026/12/18/el-senado-de-argentina-introduce-modificaciones-en-el-presupuesto-2027/"
+    },
+    {
+     "title": "AFP via Yahoo: Senate approves budget and tech incentives (in Spanish)",
+     "url": "https://es-us.noticias.yahoo.com/senado-argentino-aprueba-presupuesto-2027-102844437.html"
+    },
+    {
+     "title": "Bloomberg Línea: Súper RIGI and Hojarasca (in Spanish)",
+     "url": "https://www.bloomberglinea.com/latinoamerica/argentina/super-rigi-y-hojarasca-tambien-reciben-luz-verde-del-senado-argentino-que-dicen-y-que-cambia/"
+    },
+    {
+     "title": "Infobae: The keys to the Súper RIGI (in Spanish)",
+     "url": "https://www.infobae.com/economia/2026/12/18/una-por-una-todas-las-claves-del-super-rigi-y-los-cambios-que-propone-el-senado/"
+    },
+    {
+     "title": "Hoy Día Córdoba: Senate approves the 2027 budget (in Spanish)",
+     "url": "https://hoydia.com.ar/politica/nacional/el-senado-aprobo-por-amplia-mayoria-el-presupuesto-2027/"
+    }
+   ]
+  }
+ ]
+}
