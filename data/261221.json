@@ -1,0 +1,589 @@
+{
+ "code": "261221",
+ "date": "2026-12-21",
+ "title": "A Short Week with Long Shadows",
+ "window": "Covering Saturday 19 Dec, 06:00 to Monday 21 Dec, 06:00 (Copenhagen time)",
+ "note": "A quiet weekend produced 13 stories, with few new items from EU institutions and Danish sources. Some pages could not be opened automatically (a CNBC week-ahead preview and a Le Temps report on France's budget), so those facts come from the other linked sources. The Agence Europe report on the Industrial Accelerator appeared in its 19 December bulletin. Only the headline figures of the Página 12 article could be read.",
+ "stories": [
+  {
+   "region": "European Union",
+   "title": "France pushes its 2027 budget through without a vote and aims for a 5% deficit",
+   "why": "France is the euro area's second-largest economy and one of its most indebted. Whether Paris can control its deficit matters for bond spreads, the euro and the ECB's room to act.",
+   "body": "France's state and social security budgets for 2027 were adopted on Friday evening, as reported on Saturday morning. Prime Minister Sébastien Lecornu has no majority, so he used Article 49.3 of the constitution seven times, a tool that passes a law without a vote unless parliament topples the government. He then survived 14 no-confidence motions from the left.\n\nThe far-right National Rally chose not to bring him down. With a presidential election about four months away, the party pointed to concessions such as pensions rising with inflation and said a weak budget was better than none.\n\nEconomy Minister Roland Lescure wants the deficit to fall from 5.4% of GDP in 2026 to 5% in 2027, with public debt near 120% of GDP. The fiscal watchdog, the High Council for Public Finances, judged the modest growth forecasts realistic and counted about €27 billion of tax increases. The one-off windfall tax on large companies stays for another year, better-off pensioners pay more, and several income-tax breaks disappear.\n\n## Different interpretations\n\nGovernment view: ministers call the plan balanced and \"reversible\", spreading the effort across workers, pensioners and companies while leaving the next government free to change course.\n\nCritical view: the report notes that roughly two-thirds of the burden falls on taxpayers rather than on spending cuts, and that the budget passed without a parliamentary vote. The Constitutional Council must still review it before the 31 December target.",
+   "links": [
+    {
+     "title": "Euronews via Yahoo: France passes 2027 budget after no-confidence motions fail",
+     "url": "https://www.yahoo.com/news/politics/articles/frances-2027-budget-adopted-14-083544108.html"
+    }
+   ],
+   "table": {
+    "caption": "France's public finances in the 2027 budget",
+    "headers": [
+     "",
+     "2026",
+     "2027"
+    ],
+    "rows": [
+     [
+      "Deficit (% of GDP)",
+      "5.4",
+      "5.0 (target)"
+     ],
+     [
+      "GDP growth forecast (%)",
+      "0.2",
+      "0.5"
+     ],
+     [
+      "Public debt (% of GDP)",
+      "about 120",
+      "about 120"
+     ],
+     [
+      "Tax increases counted by the fiscal council",
+      "",
+      "about €27 bn"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "European Union",
+   "title": "Paris, Rome and Berlin's surprise deal delays the 'Made in Europe' law to Monday",
+   "why": "The Industrial Accelerator Act decides which cars and parts count as European for public support. It shapes supply chains, trade relations with Japan and Korea, and the EU's climate rules for vehicles.",
+   "body": "EU governments again failed on Friday to agree their negotiating position on the Industrial Accelerator Act, the bill behind the \"Made in Europe\" preference rules. Agence Europe's bulletin of 19 December reports that a last attempt is scheduled for the ambassadors' meeting (Coreper) on Monday 21 December, with talks continuing over the weekend.\n\nThe Irish Council presidency had proposed limiting the automotive part of the scheme to the UK and EFTA countries, leaving out Japan and South Korea. That failed to win a qualified majority, so Ireland offered a fallback: Japanese and Korean car parts would count until 2030.\n\nThen Italy, France and Germany tabled a joint text, drafted overnight, which other capitals and the presidency say they had not seen. It gives Rome \"technological neutrality\": cars running on carbon-neutral fuels would be recognised from 2030 under a cap that rises from 1% in 2030 to 25% in 2035. Vans get CO2 targets of 35% in 2030 and 80% in 2035, and small car makers keep their exemption after 2035. In exchange, the concession for Japanese and Korean parts would be dropped and replaced by friendly wording.\n\nThe deal shows how industrial policy is also becoming climate policy and trade policy at once. If Monday fails, the file passes to Lithuania, which takes over the presidency in January 2027.",
+   "links": [
+    {
+     "title": "Agence Europe: Industrial Accelerator, surprise proposal postpones Council discussions to 21 December",
+     "url": "https://agenceurope.eu/en/bulletin/article/14007/6/industrial-accelerator-surprise-proposal-from-paris-rome-berlin-postpones-eu-council-discussions-until-21-december"
+    }
+   ],
+   "table": {
+    "caption": "Cap on carbon-neutral-fuel vehicles in the Franco-Italian-German text",
+    "headers": [
+     "Year",
+     "2030",
+     "2031",
+     "2032",
+     "2033",
+     "2035"
+    ],
+    "rows": [
+     [
+      "Cap (%)",
+      "1",
+      "2",
+      "10",
+      "15",
+      "25"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "United States",
+   "title": "A short Christmas week puts inflation, growth and a January hike to the test",
+   "why": "Wednesday's PCE inflation figure is the Fed's preferred measure. With markets already pricing another hike in January, it can move bond yields, mortgage rates and share prices worldwide.",
+   "body": "US markets enter a holiday-shortened week: trading ends at 1 p.m. Eastern on Thursday 24 December and stays closed on Christmas Day. Most of the important data arrive on Wednesday 23 December at 8:30 a.m. Eastern: November PCE inflation, the final estimate of third-quarter GDP (the second estimate was 4.3% annualised) and durable goods orders. New home sales follow later that morning.\n\nThe background is a Fed that raised rates in December and may not be done. Weekend previews say futures put the chance of a January hike above 80%. The 10-year Treasury yield closed Thursday near 4.99%, and New York Fed president John Williams has said stronger demand points to somewhat higher rates. Fed supervision chief Michelle Bowman estimates November core PCE at 3.4% a year, up from 3.3% in October.\n\nHousing is the weak spot. KB Home reports on Tuesday after a 20% fall in orders at Lennar, and November building permits were the lowest since April 2020. Payroll firm Paychex also reports on Tuesday. The Treasury sells 20-year bonds, five-year inflation-linked bonds and two-year floating-rate notes, a test of demand for long debt.\n\nIndex changes also take effect Monday: in the annual Nasdaq-100 reshuffle, Anthropic, General Motors, Hilton, Kimberly-Clark and Medline join, while CoreWeave is among five companies removed. Weekly jobless claims fell to 181,000, the lowest since 1969, although cyberattacks on state unemployment systems may have held filings down.",
+   "links": [
+    {
+     "title": "HK MoneyClub: The week ahead, final US Q3 GDP and November PCE due on the same day",
+     "url": "https://www.hkmoneyclub.com/en/2026/12/20/the-week-ahead-final-us-q3-gdp-and-november-pce-due-on-same-day-nasdaq-100-index-rebalancing-us-stocks-early-close-for-christmas-week/"
+    },
+    {
+     "title": "FinancialMarkets.com: Sunday Outlook, a short week to test the rate squeeze",
+     "url": "https://www.financialmarkets.com/article/financial-market-news-sunday-outlook-3c09"
+    },
+    {
+     "title": "Investing.com: Stocks to watch in the week ahead, 21-25 December 2026",
+     "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170"
+    }
+   ],
+   "table": {
+    "caption": "Key US dates this week (Eastern time)",
+    "headers": [
+     "Day",
+     "Event"
+    ],
+    "rows": [
+     [
+      "Mon 21 Dec",
+      "Nasdaq-100 reshuffle takes effect"
+     ],
+     [
+      "Tue 22 Dec",
+      "Consumer confidence; Paychex and KB Home results; 20-year bond auction"
+     ],
+     [
+      "Wed 23 Dec, 8:30",
+      "November PCE inflation, final Q3 GDP, durable goods"
+     ],
+     [
+      "Thu 24 Dec",
+      "Jobless claims; markets close at 1 p.m."
+     ],
+     [
+      "Fri 25 Dec",
+      "Markets closed"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "United States",
+   "title": "Rate hikes in a falling market: two columnists argue history favours patient investors",
+   "why": "These opinion pieces frame a live debate: should investors fear a Fed that keeps tightening while stocks are weak? Comparing past episodes is a useful exercise in reading market history critically.",
+   "body": "Two Motley Fool columns published on Saturday and Sunday make a bullish case for 2027 despite a difficult end to 2026. The S&P 500 fell about 5% in the first ten trading days of December, and the Fed raised its rate on 9 December to 4.00%-4.25%, its second hike of the year, with a median projection of two more in 2027.\n\nMatt Frankel looks back at earlier December hikes made during sell-offs. In 2018 the index fell more than 9% that month, but the Fed soon paused and stocks gained almost 29% in 2019. In 2022 the Fed kept hiking into 2023 and the index still rose about 24%. The bad case is 1980, when rising rates and double-digit inflation led to recession and a loss of almost 10% in 1981. He sees today as closer to 2022: no recession, strong profits and better consumer mood.\n\nTrevor Jennewine points to the presidential cycle: the third year of a term has historically been the best for stocks. He notes that the S&P 500 is up only about 7% this year, trades near 16.9 times expected earnings, and that the median forecast collected by FactSet points to about 9,007 by December 2027.\n\n## Different interpretations\n\nBullish view: weakness tied to Fed tightening has often been a buying opportunity, and valuations are below recent averages.\n\nCautious view: Frankel himself notes the Fed is not signalling a pause, inflation is 3.7% with core rising, and history-based patterns are not forecasts.",
+   "links": [
+    {
+     "title": "Motley Fool via Yahoo Finance: The Fed just raised rates during a December sell-off",
+     "url": "https://finance.yahoo.com/economy/policy/articles/fed-just-raised-rates-during-180601633.html"
+    },
+    {
+     "title": "Motley Fool: The stock market will make a big move in 2027 if history repeats",
+     "url": "https://www.fool.com/investing/2026/12/20/stock-market-will-make-big-move-2027-good-news/"
+    }
+   ],
+   "table": {
+    "caption": "December rate hikes during sell-offs and the following year (S&P 500)",
+    "headers": [
+     "Hike",
+     "Market that December",
+     "Next year"
+    ],
+    "rows": [
+     [
+      "Dec 2015",
+      "-1.8%",
+      "about +10% (2016)"
+     ],
+     [
+      "Dec 2018",
+      "more than -9%",
+      "+28.9% (2019)"
+     ],
+     [
+      "Dec 2022",
+      "about -6%",
+      "+24.2% (2023)"
+     ],
+     [
+      "Dec 1980",
+      "rising rates, recession",
+      "almost -10% (1981)"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "World",
+   "title": "Oil stays above $90 as attacks spread to tanker transfer points and halt pumping in Basra",
+   "why": "Energy prices drive inflation and central bank decisions in Europe and the US. Brent is up about 49% this year, so new supply shocks feed directly into the rate outlook.",
+   "body": "Oil opened the week higher. In early Asian trading on Monday, Brent for February rose about 0.6% to roughly $90.5 a barrel and WTI was near $81, after both benchmarks gained more than 5% last week, Brent's first weekly rise in three weeks.\n\nThe cause is a widening campaign of attacks on shipping linked to the war between the US, Israel and Iran, which began in February. Iran hit at least eight tankers on Thursday, the most in a single day since the war started, and is now targeting ship-to-ship transfers outside the Gulf that keep exports moving despite the US blockade of Iranian ports. On Sunday a drone struck a tanker in Iraqi waters near Basra, and Basra Oil Company temporarily stopped pumping crude as a precaution. Houthi rebels also attacked a pier near Saudi Arabia's Jazan refinery.\n\nShipping costs rise as transfers move to safer areas: the shipbroker Clarksons estimates that shifting operations from Fujairah to India would double a round trip from 8 to 16 days. Goldman Sachs expects higher freight costs to last until the conflict ends.\n\n## Different interpretations\n\nBullish view: analysts such as XAnalysts' Mukesh Sahdev point to unstable Hormuz traffic, Red Sea attacks and falling US crude stocks.\n\nBearish view: the IEA forecasts that world output in 2027 will exceed demand by about 2.5 million barrels a day, and bets on lower prices reached a 19-week high even as funds added long positions.",
+   "links": [
+    {
+     "title": "Investing.com via Yahoo Finance: Oil rises as Iran tanker attacks fuel supply disruption concerns",
+     "url": "https://finance.yahoo.com/energy/articles/oil-rises-iran-tanker-attacks-034057702.html"
+    },
+    {
+     "title": "Reuters via WTVB: Oil prices rise on supply worries stoked by Middle East attacks",
+     "url": "https://wtvbam.com/2026/12/20/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/"
+    },
+    {
+     "title": "The Nation: Brent rises 0.6% on Dec 21 as Iran steps up tanker attacks",
+     "url": "https://www.nationthailand.com/news/world/40074861"
+    },
+    {
+     "title": "Euronews: Drone strike halts oil pumping in Basra",
+     "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor"
+    }
+   ],
+   "table": {
+    "caption": "Oil prices, early Monday 21 December",
+    "headers": [
+     "",
+     "Price ($/barrel)",
+     "Change"
+    ],
+    "rows": [
+     [
+      "Brent (Feb)",
+      "about 90.5",
+      "+0.5% to +0.7%"
+     ],
+     [
+      "WTI (Feb)",
+      "about 81.1",
+      "+0.5% to +0.6%"
+     ],
+     [
+      "Brent, last week",
+      "",
+      "+6.2%"
+     ],
+     [
+      "Brent, 2026 so far",
+      "",
+      "+49%"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "World",
+   "title": "China leaves its lending rates untouched for the 19th month in a row",
+   "why": "China is the world's second-largest economy and the EU's main rival in trade disputes. Its decision not to ease despite weak demand says a lot about the limits of its monetary policy.",
+   "body": "The People's Bank of China kept its benchmark lending rates unchanged on Monday morning, Beijing time. The one-year loan prime rate, used to price most new and existing loans, stays at 3.00%, and the five-year rate, which guides mortgages, stays at 3.50%. It is the 19th month without a change.\n\nThe decision surprised no one: all 26 participants in a Reuters survey last week expected a hold. The rates are set each month from quotes submitted by 20 commercial banks.\n\nThe economy is not strong. Consumption is weak, the property slump drags on and investment is falling. Beijing has promised an \"appropriately loose\" monetary stance for 2027, so cuts are possible later. But banks' profit margins are already squeezed by low lending rates, and higher interest rates abroad, with the Fed, ECB and Bank of Japan all tightening, make it harder for China to cut without putting pressure on the yuan.\n\nFor students, this is a clear case of the constraints a central bank faces when domestic conditions call for easing but the global rate cycle points the other way.",
+   "links": [
+    {
+     "title": "Investing.com via Yahoo Finance: China keeps loan prime rates unchanged for 19th straight month",
+     "url": "https://finance.yahoo.com/economy/policy/articles/china-keeps-loan-prime-rates-015021719.html"
+    },
+    {
+     "title": "Reuters via KFGO: China holds lending benchmarks in December for 19th successive month",
+     "url": "https://kfgo.com/2026/12/20/china-holds-lending-benchmarks-in-december-for-19th-successive-month/"
+    }
+   ],
+   "table": {
+    "caption": "China's loan prime rates, December 2026",
+    "headers": [
+     "Rate",
+     "Level",
+     "Change"
+    ],
+    "rows": [
+     [
+      "One-year LPR",
+      "3.00%",
+      "unchanged"
+     ],
+     [
+      "Five-year LPR",
+      "3.50%",
+      "unchanged"
+     ],
+     [
+      "Months without change",
+      "19",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "region": "World",
+   "title": "Japan plans $410 billion for defence over five years, a 54% jump",
+   "why": "Large defence programmes are now a major fiscal story in Japan and Europe. They affect public debt, bond markets and industries from shipbuilding to aerospace.",
+   "body": "Japan's cabinet under Prime Minister Sanae Takaichi approved revised security strategy documents on Friday, the first update since 2022, and Euronews reported the international reactions on Sunday. The new defence programme for fiscal years 2027 to 2031 is worth 66.3 trillion yen, about $410 billion, which is 54% more than the previous 43 trillion yen plan. Including other security-related spending, Tokyo expects around 90 trillion yen, roughly $556 billion, over the period.\n\nThe money goes to munitions, a larger arms industry, drones and artificial intelligence, and Japan will decide by the end of fiscal 2027 whether to build nuclear-powered submarines. The documents name China's military activity as Japan's greatest strategic challenge. Japan is also working with the UK and Italy on a fighter jet due by 2035, which links its spending to European industry.\n\nThe US State Department called the plan a positive step, and the UK and Germany welcomed it. China protested strongly, Russia said it would adjust its planning, North Korea called Japan a \"war state\", and South Korea urged restraint. Tokyo insists its defence-only policy is unchanged.\n\nThe economic question is financing. The plan arrives just after the Bank of Japan raised its policy rate to 1.5%, the highest in 31 years, which makes Japan's very large public debt more expensive to carry.",
+   "links": [
+    {
+     "title": "Euronews: Japan's $410bn defence overhaul wins US and European support as China and Russia object",
+     "url": "https://www.euronews.com/2026/12/20/japans-410bn-defence-overhaul-wins-us-and-european-support-as-china-and-russia-object"
+    }
+   ],
+   "table": {
+    "caption": "Japan's five-year defence programmes",
+    "headers": [
+     "Plan",
+     "Yen",
+     "US dollars"
+    ],
+    "rows": [
+     [
+      "Previous plan",
+      "43 trillion",
+      ""
+     ],
+     [
+      "FY2027-31 plan",
+      "66.3 trillion",
+      "about $410 bn"
+     ],
+     [
+      "Including other security spending",
+      "about 90 trillion",
+      "about $556 bn"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "World",
+   "title": "Bitcoin slips back to about $46,500 as ETF money keeps leaving",
+   "why": "Bitcoin is now a test of risk appetite under rising interest rates. Its 2026 slump shows how tighter monetary policy hits speculative assets first.",
+   "body": "Bitcoin's attempt at a recovery faded again. A weekly review published on Sunday shows the price falling about 2.9% over the week, from roughly $47,900 to $46,500 on Binance. It touched about $42,500 on Wednesday, recovered above $47,000 on Friday and Saturday, then slipped back. An Indian business site put the price near $46,400 on Sunday morning.\n\nThe previous week had broken a run of nine weekly losses, but the gain lasted only a day. US spot bitcoin funds lost about $902 million over the week, with six days of outflows before a small inflow of $12.6 million on Friday. The Fear and Greed index rose from 7 to 13, still in \"extreme fear\". Bitcoin is about 63% below its October 2025 record of $126,080.\n\nThe macro picture is hostile. Strong US producer prices and retail sales raised the odds of another Fed hike in January, while the ECB and the Bank of Japan both raised rates this month. Futures open interest near record highs means thin holiday trading could bring sharp moves either way.\n\n## Different interpretations\n\nTechnology worry: part of the community argues bitcoin must first solve the risk that future quantum computers could break its cryptography, and developers disagree on which new signature scheme to adopt.\n\nMarket view: others see the drop as mainly a rate story, with year-end tax-loss selling adding pressure, and warn against chasing short bounces.",
+   "links": [
+    {
+     "title": "The Sunday Crypto Desk, 20 December 2026",
+     "url": "https://thecryptodesk.substack.com/p/the-sunday-crypto-desk-20-december"
+    },
+    {
+     "title": "Sunday Guardian: Bitcoin price today, 20 December 2026",
+     "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-20-2026-btc-trades-at-46379-4285-lakh-check-latest-bitcoin-price-in-usd-and-inr-market-trends-price-snapshot-more-338693/"
+    }
+   ],
+   "table": {
+    "caption": "Bitcoin, week to Sunday 20 December",
+    "headers": [
+     "",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Price, start of week",
+      "about $47,900"
+     ],
+     [
+      "Price, Sunday",
+      "about $46,500"
+     ],
+     [
+      "Weekly change",
+      "-2.9%"
+     ],
+     [
+      "US spot bitcoin ETF flows",
+      "-$902 million"
+     ],
+     [
+      "Fear and Greed index",
+      "13 (extreme fear)"
+     ],
+     [
+      "Below October 2025 record",
+      "about 63%"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "Denmark",
+   "title": "Novo Nordisk cuts more jobs in Denmark and the US after shedding about 13,000",
+   "why": "Novo is Denmark's largest company and a major driver of Danish growth. Its restructuring shows how a market leader responds when competition and prices squeeze its margins.",
+   "body": "Novo Nordisk has confirmed further job cuts in both the US and Denmark, according to a report published on Sunday. In Denmark the company cut positions in its product and portfolio strategy department, without saying how many. In the US, 31 jobs go at the Bloomington, Indiana plant, and 323 people linked to the US headquarters in Plainsboro, New Jersey will leave between late December and February 2027, according to state notices.\n\nThese come on top of a large restructuring. Novo's original plan called for about 9,000 cuts, around 5,000 of them in Denmark, and the company later said its global workforce had shrunk by about 13,000 in a year, including retirements and voluntary departures. No new overall figure has been given for the latest rounds.\n\nThe cuts follow a strong week for Novo's product pipeline: US regulators approved its new obesity drug, as covered in our previous edition. The company's challenge under chief executive Maziar Mike Doustdar is to defend its position against Eli Lilly while restoring profitability.\n\nFor Denmark, the story has two sides. The government expects pharmaceuticals, led by Novo, to account for a large share of this year's growth, yet the company is trimming staff at home. This is a reminder that a sector's contribution to GDP can grow while its employment falls.",
+   "links": [
+    {
+     "title": "IBTimes UK: Novo Nordisk announces more layoffs in US and Denmark",
+     "url": "https://www.ibtimes.co.uk/novo-nordisk-further-layoffs-us-denmark-1839820"
+    }
+   ],
+   "table": {
+    "caption": "Novo Nordisk job cuts reported",
+    "headers": [
+     "Item",
+     "Jobs"
+    ],
+    "rows": [
+     [
+      "Original restructuring plan",
+      "about 9,000"
+     ],
+     [
+      "of which in Denmark",
+      "about 5,000"
+     ],
+     [
+      "Total fall in workforce reported",
+      "about 13,000"
+     ],
+     [
+      "New: Plainsboro HQ (Dec 2026 to Feb 2027)",
+      "323"
+     ],
+     [
+      "New: Bloomington plant",
+      "31"
+     ],
+     [
+      "New: Denmark, strategy department",
+      "not disclosed"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "Argentina",
+   "title": "Argentina may see its lowest December inflation in a decade, but services stay expensive",
+   "why": "December inflation is a key test of Argentina's stabilisation plan before an election year. The gap between goods and service prices shows where the adjustment still hurts households.",
+   "body": "After November's consumer prices rose just 1.5%, the lowest monthly rate since May 2025, analysts quoted by Infobae on Sunday expect December to come in below 2%, which would be the lowest December reading since 2016. December usually brings higher prices because of holidays, the mid-year bonus and summer travel.\n\nThe central bank's survey of forecasters (REM) expects 1.9% in December and 31.1% for 2026. Consultancies are a little more optimistic: Econviews and Empiria see about 1.8%, Qualy 1.6%. Food prices are calm: vegetables fell sharply in November and meat barely moved.\n\nThe limit is services. In November, services rose 2.8% against 0.8% for goods, the widest gap since June 2025. Regulated prices rose 2.6%, and electricity and gas about 5.6%, as tariffs were adjusted and cold-zone discounts ended. Year to date, services are up 37.5% versus 23.7% for goods.\n\n## Different interpretations\n\nOptimistic view: core inflation was 1.4% in November, the lowest since late 2017, and several consultancies see December below 2%.\n\nCautious view: LCG says core inflation stalled at 1.7% for months and may not fall much further. Econviews and Invecq expect about 25% inflation in 2027, and warn the peso could come under pressure before the October elections.\n\nCritical view (Página 12): a study by the UBA-Conicet tariff observatory finds that a typical Buenos Aires household without subsidies pays about 309,766 pesos a month for electricity, gas, water and transport, after a 6.4% rise in December, and over 1,000% more than when Milei took office.",
+   "links": [
+    {
+     "title": "Infobae: December inflation could be the lowest for that month in a decade",
+     "url": "https://www.infobae.com/economia/2026/12/20/fin-de-la-estacionalidad-de-diciembre-la-inflacion-podria-marcar-su-menor-registro-para-ese-mes-en-una-decada/"
+    },
+    {
+     "title": "Infobae: How disinflation continues after November's positive surprise",
+     "url": "https://www.infobae.com/economia/2026/12/20/como-seguira-la-desinflacion-tras-la-sorpresa-positiva-de-noviembre-el-limite-que-ponen-los-precios-de-servicios/"
+    },
+    {
+     "title": "Página 12: Essential services take off",
+     "url": "https://www.pagina12.com.ar/2026/12/20/los-servicios-esenciales-vuelan/"
+    }
+   ],
+   "table": {
+    "caption": "Argentine inflation: latest data and forecasts (%)",
+    "headers": [
+     "",
+     "Value"
+    ],
+    "rows": [
+     [
+      "November CPI, monthly",
+      "1.5"
+     ],
+     [
+      "November core, monthly",
+      "1.4"
+     ],
+     [
+      "November services / goods, monthly",
+      "2.8 / 0.8"
+     ],
+     [
+      "December forecast, REM",
+      "1.9"
+     ],
+     [
+      "December forecasts, consultancies",
+      "1.6 to 1.8"
+     ],
+     [
+      "2026 forecast, REM",
+      "31.1"
+     ],
+     [
+      "2027 forecast, Econviews and Invecq",
+      "about 25"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "Argentina",
+   "title": "A US-backed swap and the end of the primaries strengthen Milei for the election year",
+   "why": "Argentina's country risk and access to dollars depend on political stability and outside support. This analysis explains why bond prices rallied and what could reverse it.",
+   "body": "An analysis by Pablo Wende in Infobae on Sunday argues that two events have given the government a strong start to the 2027 election year. The first is US Treasury Secretary Scott Bessent's renewed support: a one-year extension of the $20 billion currency swap line. Economy Minister Luis Caputo said the funds would not be used to pay dollar debt. Bessent's comments about a distorted yield curve fuelled talk of a debt buyback, which has not been confirmed. The Inter-American Development Bank will also offer guarantees so the government can issue debt at lower rates.\n\nMarkets reacted quickly: country risk fell from about 1,000 points to near 800 in a few days. The second event is the suspension of the PASO primaries, which moves the first national vote to October. The author believes Milei does better in a general election than in a primary. Polls cited put his support back above 40%.\n\nThe government's goals for 2027 include inflation below 2% a month throughout the year. The IMF expects 3% growth in 2027 against a market consensus of 1% to 1.5%.\n\n## Different interpretations\n\nSupportive view: outside backing and a calmer political calendar reduce default risk and should keep financing costs falling.\n\nSceptical view: the author warns that further gains in the polls will be small and victory is not guaranteed. Kirchnerist leaders such as Senator Mariano Recalde and Máximo Kirchner call part of the IMF debt \"illegitimate\", rhetoric that could push the default-risk premium back up.",
+   "links": [
+    {
+     "title": "Infobae: Bessent's cheque and the end of the PASO boost the government for the election year",
+     "url": "https://www.infobae.com/economia/2026/12/20/el-cheque-de-bessent-y-el-fin-de-las-paso-le-dan-un-gran-impulso-al-gobierno-para-enfrentar-al-ano-electoral/"
+    }
+   ],
+   "table": {
+    "caption": "Key figures",
+    "headers": [
+     "",
+     "Value"
+    ],
+    "rows": [
+     [
+      "US swap line renewed for one year",
+      "$20 billion"
+     ],
+     [
+      "Country risk, before and after",
+      "about 1,000 to near 800 points"
+     ],
+     [
+      "Milei's support in polls cited",
+      "above 40%"
+     ],
+     [
+      "2027 growth: IMF / market consensus",
+      "3% / 1% to 1.5%"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "Argentina",
+   "title": "Oxford Economics bets on 3.6% Argentine growth in 2027, twice the local consensus",
+   "why": "Growth forecasts shape investment decisions and bond prices. The wide spread between forecasters shows how uncertain Argentina's recovery still is.",
+   "body": "While most forecasters have trimmed their outlook, the British consultancy Oxford Economics raised its forecast for Argentina's growth in 2027 by 0.2 points to 3.6%, after just 0.4% this year, El Cronista reported on Sunday. That is more than double the 1.7% expected by the central bank's REM survey, which itself cut its estimate by 0.4 points.\n\nPart of the jump is statistical: a rebound at the end of 2026 mechanically lifts the yearly average for 2027. Oxford expects industry to grow 4.7% after falling 1.7% this year, and investment to rise 2.3% after an 8.5% drop. Private consumption would barely move, up only 0.1%. The government's own budget is more optimistic still, with 4% growth and investment up 9.2%.\n\nOxford's senior Latin America economist Tim Hunter expects the government to try to support activity before the October elections, but not to loosen policy much. The firm sees the dollar at 2,199 pesos at the end of 2027, above the REM's 2,028. In a severe energy shock with oil at $150 a barrel, its growth forecast falls to 2.9%.\n\n## Different interpretations\n\nOptimistic view: Oxford, the IMF (3.5%) and the government see a solid recovery led by industry and exports.\n\nCautious view: banks such as JP Morgan (1.8%) and Barclays (1.2%), plus the REM, expect much slower growth, given weak consumption and the election-year risk to the peso.",
+   "links": [
+    {
+     "title": "El Cronista: An influential international centre raises its 2027 growth forecast for Argentina",
+     "url": "https://www.cronista.com/economia-politica/economia-2027-un-influyente-centro-internacional-va-a-contramano-y-sube-su-pronostico-de-crecimiento/"
+    }
+   ],
+   "table": {
+    "caption": "Forecasts for Argentina's GDP growth in 2027 (%)",
+    "headers": [
+     "Forecaster",
+     "Growth"
+    ],
+    "rows": [
+     [
+      "Government budget",
+      "4.0"
+     ],
+     [
+      "Oxford Economics",
+      "3.6"
+     ],
+     [
+      "IMF (October)",
+      "3.5"
+     ],
+     [
+      "Goldman Sachs",
+      "2.5"
+     ],
+     [
+      "Citi",
+      "2.2"
+     ],
+     [
+      "FocusEconomics",
+      "2.2"
+     ],
+     [
+      "JP Morgan",
+      "1.8"
+     ],
+     [
+      "REM (central bank survey)",
+      "1.7"
+     ],
+     [
+      "Barclays",
+      "1.2"
+     ]
+    ]
+   }
+  },
+  {
+   "region": "Argentina",
+   "title": "Congress closes the year with the 2027 budget, the 'Super RIGI' and the US trade deal",
+   "why": "These votes set Argentina's fiscal framework, its incentives for large investors and its trade relationship with the US for next year.",
+   "body": "Argentina's political calendar this week is full of economic decisions, according to El Cronista's preview published on Sunday evening.\n\nOn Tuesday 22 December the Senate will debate the trade and investment agreement between Argentina and the United States, a key part of the government's alignment with Washington. The same afternoon, the Chamber of Deputies will vote on the Senate's changes to the 2027 budget and on the \"Super RIGI\", an expanded regime of tax and customs incentives for large investments, including, as reported in our previous edition, generous breaks for artificial intelligence projects. Deputies will also consider rules on cabotage, the merchant marine, temporary import admission and a framework for a carbon market.\n\nPresident Javier Milei will speak to the nation on Tuesday evening in a national broadcast whose topic has not been announced. Spokesman Adrián Ravier holds a press conference that afternoon. Milei also gives interviews to journalists Antonio Laje on Monday and Pedro Rosemblat, a critic of the government, on Wednesday.\n\nFor the government, passing the budget and the investment regime before year-end would give investors a clearer set of rules ahead of the October 2027 elections.",
+   "links": [
+    {
+     "title": "El Cronista: Milei's agenda for the week, from interviews to a national broadcast",
+     "url": "https://www.cronista.com/economia-politica/la-agenda-de-milei-de-la-entrevista-con-rosemblat-a-la-cadena-nacional-que-le-espera-al-presidente-esta-semana/"
+    }
+   ],
+   "table": {
+    "caption": "Argentina's economic agenda this week",
+    "headers": [
+     "Day",
+     "Event"
+    ],
+    "rows": [
+     [
+      "Tue 22 Dec, 12:00",
+      "Senate debates Argentina-US trade and investment agreement"
+     ],
+     [
+      "Tue 22 Dec, 15:00",
+      "Deputies vote on 2027 budget changes and Super RIGI"
+     ],
+     [
+      "Tue 22 Dec, 20:30",
+      "Milei national broadcast"
+     ]
+    ]
+   }
+  }
+ ]
+}
