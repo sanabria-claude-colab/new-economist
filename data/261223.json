@@ -1,0 +1,646 @@
+{
+  "code": "261223",
+  "date": "2026-12-23",
+  "title": "Chips Down, Crude Up, Spirits Sagging",
+  "window": "Covering Tuesday 22 Dec, 06:00 to Wednesday 23 Dec, 06:00 (Copenhagen time)",
+  "note": "",
+  "stories": [
+    {
+      "region": "European Union",
+      "title": "Brussels and The Hague push back as a US chip law takes aim at Europe's toolmakers",
+      "why": "Extraterritorial export rules turn a US–China tech fight into a direct cost for Europe's most valuable tech company and a test of transatlantic trade relations.",
+      "body": "The US Congress has now cleared the MATCH Act, a package that tightens controls on advanced AI chips and chipmaking equipment bound for China. What alarms Europe is the reach of the law: allies would have about 150 days to adopt Washington's own controls on advanced lithography and related tools, or the US could impose restrictions directly on their companies. It would also require licences just to service machines already installed in Chinese fabs. The bill still needs President Trump's signature, and reports say he has voiced doubts about limiting chip sales.\n\nCommission President Ursula von der Leyen said the EU regrets controls that apply even to Washington's closest partners and urged the US to use the window before the law takes effect to find a multilateral approach. The Dutch government went further, calling the law unnecessary and ill-advised and arguing that Congress has no grounds to force allies to rewrite their own export policy. Dutch ministers have lobbied in Washington, and EU trade chief Maroš Šefčovič plans a mission early next year.\n\nMarkets reacted quickly. ASML, which earns roughly 30% of its revenue in China, fell 3.2% on Tuesday, its second daily drop, and other equipment makers such as ASM International, BE Semiconductor and Aixtron lost between 3% and 4.5%. German suppliers Zeiss and Trumpf are also exposed.\n\n## Different interpretations\n\nEuropean governments' view: the rules are an overreach that punishes allies who already run targeted controls, and should be negotiated, not imposed.\n\nUS sponsors' view: lawmakers backing the bill say allied loopholes let China keep buying and servicing advanced tools, and note they received little outreach from the Dutch or German governments.",
+      "links": [
+        {
+          "title": "World Today News (via Euronews): EU regrets chip export restrictions, calls for reconsideration of MATCH Act",
+          "url": "https://www.world-today-news.com/regrets-chip-export-restrictions-calls-reconsideration-match-act/"
+        },
+        {
+          "title": "MLQ.ai: Reckitt sinks 7.7% and BKW 11% as European stocks rise for a fourth day",
+          "url": "https://mlq.ai/news/reckitt-sinks-77-and-bkw-11-as-european-stocks-rise-for-a-fourth-day"
+        }
+      ],
+      "table": {
+        "caption": "European chip-equipment shares, Tuesday 22 Dec 2026",
+        "headers": [
+          "Company",
+          "Change",
+          "Close"
+        ],
+        "rows": [
+          [
+            "ASML",
+            "-3.2%",
+            "EUR 1,254"
+          ],
+          [
+            "ASM International",
+            "-3.4%",
+            "EUR 620"
+          ],
+          [
+            "BE Semiconductor",
+            "-3.8%",
+            "EUR 137"
+          ],
+          [
+            "Aixtron",
+            "-4.4%",
+            "EUR 30.14"
+          ],
+          [
+            "STMicroelectronics",
+            "-3.8%",
+            "n/a"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "European Union",
+      "title": "Commerzbank's chief and three board members agree to go as UniCredit takes control",
+      "why": "The biggest cross-border bank takeover in the eurozone in years is a live case study in banking union, corporate governance and hostile M&A.",
+      "body": "Bettina Orlopp, chief executive of Commerzbank, has agreed to step down together with three other management board members, including the deputy CEO, the finance chief and the head of human resources, as Italy's UniCredit takes control of the German lender. All four will remain in office until successors are in place; no names have been given yet.\n\nThe move defuses a governance fight that had escalated this month. UniCredit had called for no-confidence votes against each Commerzbank board member at an extraordinary general meeting planned for February, which Commerzbank described as an unnecessary escalation. Orlopp said the conditions now exist for an orderly handover, while UniCredit's chief executive Andrea Orcel welcomed the clarity and urged the two banks to combine their strengths.\n\nA full combination would create a group with more than EUR 1.3 trillion in assets, one of the largest banks in Europe. The deal has long been resisted by Commerzbank's management, its employees and the German government, which kept a stake after rescuing the bank in the financial crisis. Reports in September had already suggested that Orcel wanted a new leader at the Frankfurt bank.\n\nFor students of finance, the case shows how a minority shareholder can build a stake through the market and derivatives, then use shareholder rights to force change at board level. It also tests whether European politicians will accept cross-border bank consolidation, which supervisors have long argued is needed to complete the banking union and create lenders able to compete with US giants.",
+      "links": [
+        {
+          "title": "Euronext (Reuters): Commerzbank CEO and three board members agree to step down as UniCredit takes control",
+          "url": "https://live.euronext.com/en/financial-news/commerzbank-ceo-and-three-board-members-agree-step-down-unicredit-takes-control"
+        }
+      ]
+    },
+    {
+      "region": "European Union",
+      "title": "Electric cars take a third of the EU market in November as Chinese brands double their share",
+      "why": "The shift in Europe's car market is reshaping one of the continent's largest industries and shows how fast Chinese competitors are gaining ground.",
+      "body": "New car registrations in the EU rose 7.8% in November compared with a year earlier, according to industry data from the European automobile makers' association ACEA, bringing growth for January to November to 5.6%. The striking change is in the mix: battery-electric cars reached a 32% share of November sales, with hybrids close behind, while petrol cars fell to about 16% and diesel to just over 5%.\n\nOver the first eleven months, 2.5 million fully electric cars were registered, a 24.2% share compared with 16.9% a year earlier. Electric sales grew strongly in France (+83%), Germany (+63%) and Denmark (+44%). Petrol and diesel combined now account for only about 27% of the market, down from 36%.\n\nThe competitive picture is shifting too. Volkswagen Group remains the leader but its November share slipped to 25.4% from 28.5%, and Stellantis, Renault and BMW also lost ground. Chinese brands gained: BYD doubled its share to 3.6%, Geely reached 3.4% and SAIC 2.7%, and six Chinese groups together hold about 10.8% of the year-to-date market. Tesla's share more than doubled to 3.1%.\n\nEuronews framed the data as a paradox: the market is growing, yet European producers face a competitiveness crisis, squeezed between cheaper Chinese rivals, high energy costs and the EU's CO2 rules. This links to the unfinished debate on 'Made in Europe' rules and car emission targets covered in recent editions.",
+      "links": [
+        {
+          "title": "ACEA: New car registrations +5.6% in November 2026 year-to-date; battery-electric 24.2% market share",
+          "url": "https://www.acea.auto/pc-registrations/new-car-registrations-5-6-in-november-2026-yearto-date-battery-electric-24-2-market-share/"
+        },
+        {
+          "title": "Newmobility: New EU car registrations up 7.8% in November, BEVs reach a 32% share",
+          "url": "https://newmobility.news/en/2026/12/22/new-eu-car-registrations-up-7-8-in-november-bevs-reach-a-32-share/"
+        }
+      ],
+      "table": {
+        "caption": "EU car market, November 2026 (share of registrations)",
+        "headers": [
+          "Item",
+          "Nov 2026",
+          "Nov 2025"
+        ],
+        "rows": [
+          [
+            "Battery-electric share",
+            "32%",
+            "n/a"
+          ],
+          [
+            "Petrol share",
+            "16.1%",
+            "n/a"
+          ],
+          [
+            "Volkswagen Group",
+            "25.4%",
+            "28.5%"
+          ],
+          [
+            "Stellantis",
+            "12.9%",
+            "14.1%"
+          ],
+          [
+            "BYD",
+            "3.6%",
+            "1.8%"
+          ],
+          [
+            "Tesla",
+            "3.1%",
+            "1.4%"
+          ],
+          [
+            "Total market, y/y",
+            "+7.8%",
+            ""
+          ]
+        ]
+      }
+    },
+    {
+      "region": "European Union",
+      "title": "Cost of living is the top worry for half of Europeans as inflation climbs back to 3.7%",
+      "why": "Public anxiety about prices shapes the political pressure on governments and the ECB, which has just raised rates.",
+      "body": "Almost half of EU citizens (49%) name rising living costs as one of the three biggest challenges facing their country, according to the European Investment Bank's 2026–2027 Climate Survey, analysed by Euronews. It is the top concern in 19 of the 27 member states.\n\nThe worry is strongest in southern and peripheral economies: 80% of Cypriots cite it, followed by Greece (72%), Croatia and Ireland (71% each) and Bulgaria (68%). In the large economies the share is lower but still high, at 55% in France and 47% in Germany and Italy. Sweden and Hungary sit at the bottom with 36%. Climate change ranks a distant second EU-wide at 30%, followed by migration (24%) and access to healthcare (23%). Where cost of living is not the main issue, housing leads in Luxembourg and Spain, healthcare in Latvia, Hungary and Poland, and unemployment in Finland.\n\nThe timing matters. Eurostat figures cited in the piece show EU annual inflation rose to 3.7% in November from 2.4% a year earlier, with energy prices up 16%. Euronews found only a weak link between national inflation rates and how worried people are, which suggests that housing costs, wages and past price shocks also shape how households feel.\n\nFor economists, the survey is a reminder that price levels, not just inflation rates, drive public sentiment: even when inflation slows, households compare today's prices with what they paid a few years ago. That keeps pressure on governments for subsidies and on the ECB, which raised rates in December.",
+      "links": [
+        {
+          "title": "Euronews: Cost of living is the top challenge in Europe: Who worries most?",
+          "url": "https://www.euronews.com/2026/12/22/cost-of-living-is-the-top-challenge-in-europe-who-worries-most"
+        }
+      ],
+      "table": {
+        "caption": "Share naming cost of living as a top-3 national challenge",
+        "headers": [
+          "Country",
+          "Share"
+        ],
+        "rows": [
+          [
+            "EU average",
+            "49%"
+          ],
+          [
+            "Cyprus",
+            "80%"
+          ],
+          [
+            "Greece",
+            "72%"
+          ],
+          [
+            "France",
+            "55%"
+          ],
+          [
+            "Germany",
+            "47%"
+          ],
+          [
+            "Italy",
+            "47%"
+          ],
+          [
+            "Sweden",
+            "36%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "European Union",
+      "title": "European shares rise for a fourth day while Reckitt and BKW issue profit warnings",
+      "why": "Profit warnings show how China demand and weather risk feed into company guidance, even when the overall market is rising.",
+      "body": "European stocks shrugged off the chip sell-off on Tuesday. The STOXX 600 gained 0.5% to 650.54, its fourth straight rise, with the DAX, CAC 40 and FTSE MIB each up about 0.6% and the FTSE 100 up 0.45%. Carmakers led, with Mercedes-Benz up 2.6% and BMW up 2.2%, and energy stocks climbed alongside crude oil. Shell rose 2.4% after agreeing to sell its stake in US solar developer Silicon Ranch to Apollo for USD 1.46 billion. Banks, insurers and drugmakers also advanced, while semiconductors and SAP, which entered exclusive talks to buy software firm Pigment, fell.\n\nTwo companies stood out on the downside. Reckitt, the British maker of Dettol and Durex, sank 7.7% after cutting its 2026 like-for-like revenue growth outlook to 3–3.5%. It expects China sales to fall by a mid-teens percentage in the fourth quarter after new content restrictions hit its social e-commerce channels, although it kept its margin and earnings-per-share guidance.\n\nSwiss utility BKW plunged 11% after slashing its 2026 operating profit forecast to CHF 490–550 million, from at least CHF 650 million. It blamed its energy trading and production arm: low wind and solar output, drought and cold-weather demand forced it to buy replacement power at high prices, and geopolitical tension added to costs.\n\nThe two warnings illustrate different business risks a manager must plan for: regulatory change in a key foreign market, and weather-driven volatility in energy, where hedging and diversification matter as much as demand.",
+      "links": [
+        {
+          "title": "MLQ.ai: Reckitt sinks 7.7% and BKW 11% as European stocks rise for a fourth day",
+          "url": "https://mlq.ai/news/reckitt-sinks-77-and-bkw-11-as-european-stocks-rise-for-a-fourth-day"
+        }
+      ],
+      "table": {
+        "caption": "European indices, close Tuesday 22 Dec 2026",
+        "headers": [
+          "Index / stock",
+          "Close",
+          "Change"
+        ],
+        "rows": [
+          [
+            "STOXX 600",
+            "650.54",
+            "+0.53%"
+          ],
+          [
+            "DAX",
+            "25,939.93",
+            "+0.59%"
+          ],
+          [
+            "CAC 40",
+            "8,267.09",
+            "+0.55%"
+          ],
+          [
+            "FTSE 100",
+            "10,802.32",
+            "+0.45%"
+          ],
+          [
+            "Reckitt",
+            "5,042p",
+            "-7.7%"
+          ],
+          [
+            "BKW",
+            "CHF 114.90",
+            "-11.1%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "United States",
+      "title": "China chip curbs end Wall Street's winning streak as Nvidia loses its AA credit rating",
+      "why": "The sell-off shows how much of the US market rally rests on AI chipmakers, and how exposed they are to trade policy and governance risk.",
+      "body": "US stocks fell on Tuesday as investors digested the chip export package that has now cleared both chambers of Congress. The House vote was 331–0, and the bill now awaits President Trump. It would tighten limits on advanced AI chip sales to China, require tracking of exported chips to curb smuggling and push allies to restrict more equipment sales.\n\nThe S&P 500 slipped 0.42% to 7,318, ending its longest winning run since October, and the Nasdaq dropped 1.1%. The Dow was almost flat because gains in most non-tech stocks offset the chip slide. Nvidia fell about 4.6%, AMD more than 5%, Intel nearly 4% and Micron about 3%, while chip-design software firm Cadence lost almost 14%. Separately, S&P Global Ratings cut Nvidia's long-term credit rating to AA- from AA, citing possible export-control violations, ongoing investigations and weaknesses in executive oversight. Lawmakers have questioned CEO Jensen Huang and plan further hearings.\n\nThe 10-year Treasury yield hovered around 5%, and markets broadly expect another quarter-point Fed hike in January. Energy and utilities outperformed.\n\n## Different interpretations\n\nContained-risk view: the Motley Fool's coverage sees mainly a China-specific hit; the key question is whether Chinese customers simply switch to local suppliers or whether a wider pullback in AI spending follows. Watch guidance, order backlogs and capital expenditure.\n\nBroader-risk view: Invezz links the slide to deeper worries about stretched AI valuations, debt-financed data centres and higher interest rates, and says the year-end rally is now in doubt.",
+      "links": [
+        {
+          "title": "Motley Fool: Stock Market Today, Dec. 22: AI stocks tumble as Congress passes sweeping China chip restrictions",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/"
+        },
+        {
+          "title": "Invezz: Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks",
+          "url": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"
+        },
+        {
+          "title": "Yahoo Finance (AP): How major US stock indexes fared Tuesday 12/22/2026",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"
+        }
+      ],
+      "table": {
+        "caption": "US markets, close Tuesday 22 Dec 2026",
+        "headers": [
+          "Index / stock",
+          "Close",
+          "Change"
+        ],
+        "rows": [
+          [
+            "S&P 500",
+            "7,318.07",
+            "-0.42%"
+          ],
+          [
+            "Dow Jones",
+            "49,781.23",
+            "-0.04%"
+          ],
+          [
+            "Nasdaq Composite",
+            "24,745.98",
+            "-1.08%"
+          ],
+          [
+            "Russell 2000",
+            "2,676.87",
+            "-0.70%"
+          ],
+          [
+            "Nvidia",
+            "",
+            "about -4.6%"
+          ],
+          [
+            "Cadence Design",
+            "",
+            "-13.9%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "United States",
+      "title": "US consumer confidence tumbles ten points, erasing the post-election bounce",
+      "why": "Household sentiment is a leading signal for consumer spending, about two-thirds of the US economy, just as the Fed is still raising rates.",
+      "body": "The Conference Board's consumer confidence index fell to 92.2 in December from a revised 102.4 in November, far below the roughly 102 that forecasters expected. The drop reverses most of November's jump, which Axios attributes to a burst of optimism among Democrats and independents after the midterm elections that has since faded, especially among independents.\n\nBoth parts of the index weakened. The present-situation gauge fell 11.4 points to 119.9, and the expectations index dropped 9.2 points to 73.8. That is the 23rd month in a row below 80, a level the Conference Board associates with a higher risk of recession within a year. The labour market was a key worry: the gap between people saying jobs are plentiful and those saying jobs are hard to get shrank to 5.9 points from 12, and more consumers expect fewer jobs ahead. The Conference Board's economist pointed to stock-market losses, higher rates signalled by the Fed, persistent inflation and slower hiring. Lower petrol prices offered only partial relief, and people were more upbeat about their own finances than about the economy as a whole.\n\nThe data set the stage for a busy Wednesday, outside this edition's window: November PCE inflation (core inflation was 3.3% in October, the highest this year), the third estimate of Q3 GDP (previously 4.3% annualised) and durable goods orders. Also on Tuesday, payroll firm Paychex beat earnings forecasts, while homebuilder KB Home missed and reported a 24% fall in net orders, another sign of strain in housing.",
+      "links": [
+        {
+          "title": "Axios: Consumer confidence tumbles in December, reversing post-election surge",
+          "url": "https://axios.com/2026/12/22/consumer-confidence-index-independents"
+        },
+        {
+          "title": "NAHB Eye on Housing: Consumer confidence weakened at year-end",
+          "url": "https://eyeonhousing.org/2026/12/consumer-confidence-weakened-at-year-end"
+        },
+        {
+          "title": "Regards of Wallstreet: Stock market week ahead (Dec 21–25)",
+          "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-21-2026"
+        }
+      ],
+      "table": {
+        "caption": "Conference Board consumer confidence",
+        "headers": [
+          "Measure",
+          "Dec 2026",
+          "Nov 2026"
+        ],
+        "rows": [
+          [
+            "Headline index",
+            "92.2",
+            "102.4"
+          ],
+          [
+            "Present situation",
+            "119.9",
+            "131.3"
+          ],
+          [
+            "Expectations",
+            "73.8",
+            "83.0"
+          ],
+          [
+            "Jobs plentiful minus hard to get",
+            "5.9",
+            "12.0"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Oil jumps 3.6% as attacks on tankers spread across the Gulf",
+      "why": "Energy prices feed straight into inflation, central bank decisions and company costs on both sides of the Atlantic.",
+      "body": "Brent crude for February delivery settled at USD 93.90 a barrel on Tuesday, up USD 3.29 or 3.6%, its fifth straight gain and highest close since early December. US WTI rose 3.3% to USD 84.34. In the morning Brent had traded near USD 90.5, so most of the move came during the day as reports of new attacks multiplied.\n\nProjectiles struck an LNG carrier and a cargo ship off Khor Fakkan in the United Arab Emirates, with all crew reported safe. In Iraq, a tanker at Basra port was hit by an unidentified projectile and a drone struck the bridge of another vessel in Iraqi waters. Nobody claimed the ship attacks. Yemen's Houthis claimed strikes on Saudi gas and oil facilities, which had not been confirmed, and Iran's Revolutionary Guards said they fired missiles at a US base in Kuwait after a US strike in Iraq killed three Iranians.\n\nSupply data point the other way. Saudi crude exports rose 16.5% in October to 6.27 million barrels a day, an eight-month high, and the International Energy Agency still expects a surplus in 2027. The US Strategic Petroleum Reserve, meanwhile, has fallen to 259.4 million barrels, the lowest since records began in 1982, leaving less room for emergency releases.\n\n## Different interpretations\n\nRisk-premium view: analysts at Ritterbusch & Associates see much of the jump as a hard-to-measure geopolitical premium magnified by thin holiday trading.\n\nNo-shortage view: TP ICAP's Scott Shelton notes Gulf shipments are almost back to pre-March levels, so physical supply is not yet short; Barclays keeps a USD 88 forecast with upside risks.",
+      "links": [
+        {
+          "title": "Global Oil Shock: Brent crude price closes at $93.90 as tanker attacks spread",
+          "url": "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/"
+        },
+        {
+          "title": "Aktiencheck: Oil price – Saudi exports at eight-month high, US reserve at record low",
+          "url": "https://aktiencheck.de/en/artikel/oelpreis-brent-90-dollar-saudi-exporte-us-reserve-rekordtief-22-12-2026"
+        }
+      ],
+      "table": {
+        "caption": "Oil market, Tuesday 22 Dec 2026",
+        "headers": [
+          "Item",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Brent settle (Feb)",
+            "USD 93.90 (+3.6%)"
+          ],
+          [
+            "WTI settle (Feb)",
+            "USD 84.34 (+3.3%)"
+          ],
+          [
+            "Saudi crude exports, Oct",
+            "6.27m barrels/day"
+          ],
+          [
+            "US Strategic Petroleum Reserve",
+            "259.4m barrels (record low)"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Bitcoin rebounds about 7% as new research eases fears of a quantum threat",
+      "why": "Bitcoin's sharp swings this year show how sentiment, technology risk and liquidations can move an asset that many investors now hold in portfolios.",
+      "body": "Bitcoin rallied on Tuesday, gaining more than 7% during the New York session and briefly climbing back above USD 49,000 for the first time since early December, before settling around USD 47,600–48,000 in late trading, about 6% higher on the day. Crypto-linked stocks followed after hours, with Strategy up more than 6%, Coinbase over 4% and miners such as MARA and CleanSpark also higher.\n\nThe trigger, according to Investing.com, was a set of preliminary cryptography research notes posted on GitHub by Anthropic, the AI company. One study evaluates a proposal by Bitcoin developer Antoine Poinsot and nine collaborators for a new transaction format designed to protect Bitcoin against future quantum computers, and looks at how wallets could adopt it. The market read this as evidence that a practical defence exists. That mattered because, less than three weeks earlier, AI labs had disclosed that their models had found weaknesses in mathematics used to secure the internet, adding to the sell-off. Rising prices forced short sellers to close about USD 340 million of bearish bets within four hours, amplifying the move.\n\nThe bounce comes from a low base. Bitcoin dropped below USD 41,000 earlier in December and is heading for an annual loss approaching 50%. US spot bitcoin ETFs saw about USD 1.9 billion of net outflows in December to the 21st, and 2026 is on track to be their first year of net outflows.\n\n## Different interpretations\n\nOptimistic view: concrete research on quantum-resistant designs reduces a tail risk that had weighed on prices.\n\nSceptical view: Bitcoin's decentralised governance makes network-wide upgrades slow, institutional demand remains weak, and a short squeeze in thin holiday markets may not last.",
+      "links": [
+        {
+          "title": "Investing.com: Bitcoin rallies above $49,000 as Anthropic research eases quantum fears",
+          "url": "https://ca.investing.com/news/cryptocurrency-news/bitcoin-rallies-above-49000-as-anthropic-research-eases-quantum-fears-5027119"
+        },
+        {
+          "title": "Yahoo Finance: Crypto stocks rally as Bitcoin jumps on Anthropic quantum research",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-stocks-rally-bitcoin-jumps-230422562.html"
+        },
+        {
+          "title": "Global Banking & Finance Review (Reuters): Bitcoin rises 6% to $47,580.80",
+          "url": "https://www.globalbankingandfinance.com/bitcoin-rises-6-47-580/"
+        }
+      ],
+      "table": {
+        "caption": "Bitcoin snapshot, 22 Dec 2026",
+        "headers": [
+          "Item",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Intraday gain",
+            "more than 7%"
+          ],
+          [
+            "Brief high",
+            "above USD 49,000"
+          ],
+          [
+            "Late level (Reuters)",
+            "USD 47,580.80 (+6%)"
+          ],
+          [
+            "Short positions liquidated",
+            "about USD 340m in 4 hours"
+          ],
+          [
+            "Spot ETF net flows, 1–21 Dec",
+            "about -USD 1.92bn"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "UK growth revised down to 0.6% in the third quarter as AI spending carries the load",
+      "why": "Britain is a major trading partner for the EU and Denmark, and its mix of slowing growth and a likely rate rise mirrors pressures across Europe.",
+      "body": "Britain's economy grew 0.6% in the third quarter of 2026, slightly less than the 0.7% first estimated, the Office for National Statistics said on Tuesday. Growth in the second quarter was left unchanged at 0.5%. Year-on-year growth was revised to 1.8% from 1.9%, according to market calendars.\n\nServices again drove the expansion. Computer programming and consultancy was the largest contributor, helped by companies involved in artificial intelligence and cloud computing, and production also added to growth. Advertising and the rental and leasing sector contributed less than previously thought, while construction contracted. The ONS's director of economic statistics said the overall picture was much the same as before.\n\nThe outlook looks weaker. The economy recorded zero growth in October, the first month of the fourth quarter.\n\n## Different interpretations\n\nOfficial view: the ONS presents the revision as minor, with the broad story of steady, services-led growth intact.\n\nCautious market view: Kit Rees of Quilter argues that AI investment is doing much of the heavy lifting, that household energy bills are set to jump in January, and that the Bank of England is likely to raise interest rates early in 2027 to fight inflation, adding to risks for growth next year.",
+      "links": [
+        {
+          "title": "Euronews: UK economy grows less than thought in third quarter as growth outlook weakens",
+          "url": "https://www.euronews.com/2026/12/22/uk-economy-grows-less-than-thought-in-third-quarter-as-growth-outlook-weakens"
+        },
+        {
+          "title": "XTB: Economic calendar – UK GDP revised down, US consumer confidence data (22.12.2026)",
+          "url": "https://xtb.com/int/market-analysis/news-and-research/economic-calendar-uk-gdp-revised-down-us-consumer-confidence-data-22-12-2026"
+        }
+      ],
+      "table": {
+        "caption": "UK GDP growth",
+        "headers": [
+          "Period",
+          "Growth"
+        ],
+        "rows": [
+          [
+            "Q3 2026, q/q (revised)",
+            "0.6%"
+          ],
+          [
+            "Q3 2026, q/q (first estimate)",
+            "0.7%"
+          ],
+          [
+            "Q2 2026, q/q",
+            "0.5%"
+          ],
+          [
+            "Q3 2026, y/y (revised)",
+            "1.8%"
+          ],
+          [
+            "October 2026, m/m",
+            "0.0%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "Denmark",
+      "title": "Danish growth revised up to 0.9% in the third quarter, putting 2026 on course for its fastest expansion in decades",
+      "why": "Denmark's boom is unusually concentrated in pharmaceuticals, which matters for jobs, the krone and public finances if that one sector stumbles.",
+      "body": "Statistics Denmark revised its estimate of third-quarter growth up to 0.9% from 0.8%, seasonally adjusted, in figures published on Tuesday. The first and second quarters were each trimmed by 0.1 percentage point, to 1.0% and 0.7%. GDP was 3.3% higher than a year earlier, and growth in the first nine months of 2026 came to about 4.5%, putting the economy on track for annual growth above 4%, a pace the Confederation of Danish Industry says has not been seen since the mid-1980s.\n\nIndustry, and above all the pharmaceutical sector, drove the quarter. Exports rose 2.4%, led by chemicals and medicines. Household consumption was revised up to 0.9%, with car purchases jumping 9.7%, and public consumption rose 1.8%, boosted by defence spending. On the weaker side, fixed investment fell 2.3%, including drops in construction and intellectual property. Employment grew 0.2%, about 5,600 people. Gross value added outside pharma rose 0.7%, a figure the statistics office flags as more uncertain.\n\nDI's chief economist Allan Sørensen stresses that growth is uneven: roughly half of Danish growth over the past three years has come from pharma. That concentration is visible in recent labour data, which showed employment falling by 1,100 in October, the largest monthly drop since the pandemic, partly linked to layoffs at Novo Nordisk. For a student, Denmark is a textbook example of how one globally successful sector can lift headline GDP while much of the domestic economy grows far more slowly.",
+      "links": [
+        {
+          "title": "Danmarks Statistik: BNP-vækst på 0,9 pct. i tredje kvartal (GDP growth of 0.9% in the third quarter)",
+          "url": "https://www.dst.dk/nyt/53770"
+        },
+        {
+          "title": "The Copenhagen Post: Danish economy set to grow by more than 4% in 2026",
+          "url": "https://cphpost.dk/2026-12-22/news/round-up/danish-economy-set-to-grow-by-more-than-4-in-2026/"
+        }
+      ],
+      "table": {
+        "caption": "Danish national accounts, Q3 2026 (q/q, seasonally adjusted)",
+        "headers": [
+          "Item",
+          "Change"
+        ],
+        "rows": [
+          [
+            "GDP",
+            "+0.9%"
+          ],
+          [
+            "GDP, y/y",
+            "+3.3%"
+          ],
+          [
+            "Exports",
+            "+2.4%"
+          ],
+          [
+            "Household consumption",
+            "+0.9%"
+          ],
+          [
+            "Public consumption",
+            "+1.8%"
+          ],
+          [
+            "Fixed investment",
+            "-2.3%"
+          ],
+          [
+            "Employment",
+            "+0.2%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "Argentina",
+      "title": "Argentina lines up China swap cash and a possible bond buyback to cover January's debt wall",
+      "why": "How Argentina pays USD 4.4 billion on 9 January will decide whether country risk keeps falling and the government regains access to markets.",
+      "body": "With roughly USD 4.4 billion of principal and interest due on 9 January, the Milei government has switched to a 'plan B', Infobae reports. The original plan relied on raising about USD 5 billion through new local-law dollar bonds, but that became unworkable when country risk rose above 1,000 points before the elections.\n\nThe new plan has three parts. First, USD 1.788 billion from the swap line with China's central bank has been activated for the January payments, part of a request for about USD 5 billion to be drawn in stages because interest accrues once a tranche is used. Second, the USD 20 billion swap with the US Treasury has been renewed, though Economy Minister Luis Caputo says it will serve as a backstop against currency pressure, not to buy back debt. Third, a sovereign bond buyback is being studied, possibly backed by guarantees from the IDB, World Bank or CAF; some bonds trade around 60–65 cents on the dollar. A USD 250 million CAF loan is due on 28 December.\n\nMarkets were calm on Tuesday. Country risk edged up to 793 points, just under the 800 mark, while the Merval stock index rose 0.6% to its highest since late October. The central bank bought USD 17 million, taking 2026 purchases to over USD 17.1 billion, though gross reserves dipped USD 23 million to USD 52.1 billion, ending an 11-day rising streak. The wholesale dollar held at 1,628 pesos.\n\n## Different interpretations\n\nGovernment and market view: using cheap official credit lines buys time until Argentina can borrow voluntarily again, and lower country risk makes that more likely.\n\nCritical view (Página 12): the left-leaning daily argues that drawing on the China swap uses one of the last emergency tools far too early and simply means taking on more debt to pay existing debt.",
+      "links": [
+        {
+          "title": "Infobae: El Gobierno activó su plan B para garantizar el pago de la deuda en 2027 y bajar el riesgo país",
+          "url": "https://www.infobae.com/economia/2026/12/22/el-gobierno-activo-su-plan-b-para-garantizar-el-pago-de-la-deuda-en-2027-y-bajar-el-riesgo-pais/"
+        },
+        {
+          "title": "La Capital: Mercado: subió el riesgo país y las reservas cortaron once jornadas de alzas",
+          "url": "https://www.lacapital.com.ar/economia/mercado-subio-el-riesgo-pais-y-las-reservas-cortaron-once-jornadas-alzas-n10299081.html"
+        },
+        {
+          "title": "Sumario: Subió el riesgo país en una jornada marcada por la deuda y el uso del swap chino",
+          "url": "https://www.sumario.com.ar/economia/2026/12/22/subio-el-riesgo-pais-en-una-jornada-marcada-por-la-deuda-y-el-uso-del-swap-chino/"
+        },
+        {
+          "title": "Página 12: Están usando la bala de plata muy anticipadamente",
+          "url": "https://www.pagina12.com.ar/2026/12/21/estan-usando-la-bala-de-plata-muy-anticipadamente/"
+        }
+      ],
+      "table": {
+        "caption": "Argentina: debt and markets, 22 Dec 2026",
+        "headers": [
+          "Item",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Debt service due 9 Jan 2027",
+            "about USD 4.4bn"
+          ],
+          [
+            "China swap tranche activated",
+            "USD 1.788bn"
+          ],
+          [
+            "Country risk (JP Morgan)",
+            "793 points"
+          ],
+          [
+            "Merval",
+            "96,080 (+0.6%)"
+          ],
+          [
+            "Gross reserves",
+            "USD 52.1bn"
+          ],
+          [
+            "BCRA purchases in 2026",
+            "USD 17.1bn"
+          ],
+          [
+            "Wholesale dollar",
+            "1,628 pesos"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "Argentina",
+      "title": "Argentina's economy stalls in October as the government's favourite indicator shows seven months of decline",
+      "why": "Weak activity after a technical recession tests the sustainability of Milei's stabilisation plan ahead of 2027 and affects jobs, credit and company earnings.",
+      "body": "Economic activity in Argentina was flat in October compared with September after seasonal adjustment, and 1.8% lower than a year earlier, according to INDEC's monthly activity estimator (EMAE). It was the steepest annual fall of 2026 and the fourth year-on-year decline in a row. Activity for January to October is still 0.7% above the same period of 2025, but the gain has been shrinking month after month. The data follow confirmation earlier in December that the economy had entered a technical recession, with two consecutive quarterly contractions.\n\nEleven of fifteen sectors shrank. Commerce fell 5.6% and manufacturing 2.6%, together subtracting 1.2 percentage points from growth; transport, finance and public administration also declined. Mining (+11.5%) and hotels and restaurants (+8.4%) were the main bright spots.\n\nInfobae highlights an awkward detail for the government: the trend-cycle series, which Deputy Minister José Luis Daza had promoted in July as a cleaner signal without monthly noise, has now fallen 0.1% in each of the seven months from April to October.\n\n## Different interpretations\n\nGovernment view: Minister Luis Caputo notes the seasonally adjusted index held steady in October after a 1% rise in September and is 1.1% above July, arguing that the low point has passed.\n\nCritical view: business economists quoted by La Arena say consumption has stalled and indebted households now buy only essentials, hurting small firms, while the shrinking sectors employ about three-quarters of all workers, so gains in mining do not offset job losses.",
+      "links": [
+        {
+          "title": "La Arena: La actividad económica cayó 1,8% en octubre",
+          "url": "https://www.laarena.com.ar/la-pampa/la-actividad-economica-cayo-1-8-en-octubre-20261222000900"
+        },
+        {
+          "title": "Infobae: Actividad económica: el indicador favorito del Gobierno registró siete meses consecutivos de caídas",
+          "url": "https://www.infobae.com/economia/2026/12/22/actividad-economica-el-indicador-favorito-del-gobierno-registro-siete-meses-consecutivos-de-caidas/"
+        }
+      ],
+      "table": {
+        "caption": "INDEC EMAE, October 2026",
+        "headers": [
+          "Measure",
+          "Change"
+        ],
+        "rows": [
+          [
+            "Year on year",
+            "-1.8%"
+          ],
+          [
+            "Month on month (seasonally adjusted)",
+            "0.0%"
+          ],
+          [
+            "Trend-cycle, monthly",
+            "-0.1% (7th fall)"
+          ],
+          [
+            "January–October cumulative",
+            "+0.7%"
+          ],
+          [
+            "Commerce, y/y",
+            "-5.6%"
+          ],
+          [
+            "Manufacturing, y/y",
+            "-2.6%"
+          ],
+          [
+            "Mining, y/y",
+            "+11.5%"
+          ]
+        ]
+      }
+    }
+  ]
+}
