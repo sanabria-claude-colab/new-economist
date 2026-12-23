@@ -104,6 +104,33 @@ def css_version():
     return hashlib.sha256((ROOT / "assets" / "style.css").read_bytes()).hexdigest()[:10]
 
 
+# Runs before the page is drawn, so a reader who chose dark never sees a light flash.
+THEME_HEAD = """<script>
+try { if (localStorage.getItem("ne-theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (err) {}
+</script>"""
+
+THEME_BUTTON = """<button class="theme-toggle" type="button" aria-label="Switch between light and dark mode">
+<svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+<svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+<span class="label">Dark</span></button>"""
+
+THEME_SCRIPT = """<script>
+(function () {
+  var root = document.documentElement, btn = document.querySelector(".theme-toggle");
+  if (!btn) return;
+  var label = btn.querySelector(".label");
+  function show() { label.textContent = root.dataset.theme === "dark" ? "Light" : "Dark"; }
+  show();
+  btn.addEventListener("click", function () {
+    var dark = root.dataset.theme !== "dark";
+    if (dark) root.dataset.theme = "dark"; else delete root.dataset.theme;
+    try { localStorage.setItem("ne-theme", dark ? "dark" : "light"); } catch (err) {}
+    show();
+  });
+})();
+</script>"""
+
+
 def page(title, body, rel=""):
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -112,10 +139,12 @@ def page(title, body, rel=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>{e(title)}</title>
+{THEME_HEAD}
 <link rel="stylesheet" href="{rel}assets/style.css?v={css_version()}">
 </head>
 <body>
-<header class="masthead"><a href="{rel}index.html"><span class="the">The</span> New Economist</a>
+<header class="masthead">{THEME_BUTTON}
+<a href="{rel}index.html"><span class="the">The</span> New Economist</a>
 <p>Daily briefing on economics, business and finance</p></header>
 <main>
 {body}
@@ -123,6 +152,7 @@ def page(title, body, rel=""):
 <footer>
 <p>A personal daily briefing. Every story is a summary written for this site; the facts and full reporting belong to the original sources linked under each story. Read them for the complete picture.</p>
 </footer>
+{THEME_SCRIPT}
 </body>
 </html>
 """
