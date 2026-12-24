@@ -1,0 +1,646 @@
+{
+  "code": "261224",
+  "date": "2026-12-24",
+  "title": "Hot Prices, Cold Gold, Warm Truce",
+  "window": "Covering Wednesday 23 Dec, 06:00 to Thursday 24 Dec, 06:00 (Copenhagen time)",
+  "note": "Some pages could not be opened (the Bank of Japan speech text, a Danish TV 2 article and the EU representation press review), so the Bank of Japan story relies on newswire headlines and preview coverage. Denmark has one story because few Danish economic releases fell in this pre-Christmas window.",
+  "stories": [
+    {
+      "region": "European Union",
+      "title": "Euro-area inflation cools to 3.7%, but the Christmas basket is still getting dearer",
+      "why": "Headline inflation and the items households actually buy in December can tell different stories; that gap shapes both ECB policy and retail sales.",
+      "body": "Price growth in the euro area slowed in November to 3.7% a year, down from 4.0% in October, according to Eurostat's flash estimate. It is the first easing since June. A Euronews analysis published on Wednesday shows, however, that the costs that matter most at Christmas are still running well ahead of the average.\n\nEnergy prices were 18.1% higher than a year earlier, and fresh food inflation picked up to 5.1% from 4.6%. In Italy, regulated energy tariffs were almost 63% above last year's level. Inflation also varies widely between countries: Lithuania and Bulgaria are above 6% and Italy is at 5.6%, while Germany sits at 2.7%, helped by a temporary fuel tax cut that ends in January. The euro has lost more than 10% against the dollar since late January, which makes imports dearer. Retail volumes were almost flat on the year in October, and sales fell in Germany, Italy and Spain.\n\n## Different interpretations\n\nOptimistic view: Pantheon Macroeconomics read the softer core figures as an early gift for the ECB, which raised its deposit rate to 2.75% last week, and as a sign that pressure may be peaking.\n\nCautious view: HSBC warned that the euro area is not yet in the clear, since energy and food shocks can feed into wages and services prices well into 2027.",
+      "links": [
+        {
+          "title": "Euronews: Christmas 2026: where inflation is hitting Europe's festive budgets hardest",
+          "url": "https://www.euronews.com/2026/12/23/christmas-2026-where-inflation-is-hitting-europes-festive-budgets-hardest"
+        }
+      ],
+      "table": {
+        "caption": "Euro-area inflation, November 2026 (year on year)",
+        "headers": [
+          "Measure",
+          "Rate"
+        ],
+        "rows": [
+          [
+            "Headline (Oct)",
+            "4.0%"
+          ],
+          [
+            "Headline (Nov)",
+            "3.7%"
+          ],
+          [
+            "Energy",
+            "18.1%"
+          ],
+          [
+            "Fresh food",
+            "5.1%"
+          ],
+          [
+            "Highest: Lithuania",
+            "6.1%"
+          ],
+          [
+            "Italy",
+            "5.6%"
+          ],
+          [
+            "Germany",
+            "2.7%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "European Union",
+      "title": "European shares post a fifth straight gain as cheaper oil lifts airlines and industrials",
+      "why": "Sector rotation around oil prices and defence spending is a live lesson in how macro news moves individual stocks.",
+      "body": "European stock markets rose for a fifth consecutive session on Wednesday. The STOXX 600 gained about 1% to 657.07 in late trading, its highest level since 9 December, and Germany's DAX reached a five-week high. Banks led early in the day, with BNP Paribas, Societe Generale, Commerzbank and Deutsche Bank each up more than 1%.\n\nThe main driver was a fall in crude prices after US President Donald Trump said he had no immediate plans to resume strikes on Iran. Lower fuel costs helped Lufthansa and Air France gain around 2%, while energy was the weakest sector. Industrials climbed 2% and aerospace and defence 1.4%, with Rheinmetall up 3.6%. Alstom jumped more than 6% after winning a contract to supply trains for the metro in Salvador, Brazil, and Sweden's Bravida rose on a data-centre order worth about $171 million. Chipmakers such as ASML and Infineon recovered part of Tuesday's losses, which followed a US vote to tighten export controls on advanced chips.\n\nA UBS wealth strategist cautioned against reading too much into moves in thin holiday trading, but said Europe could beat US markets in 2027 as investors grow more sceptical about the AI trade.",
+      "links": [
+        {
+          "title": "Reuters via AOL: European shares extend winning run as defence sector leads gains",
+          "url": "https://www.aol.co.uk/articles/european-shares-rise-strength-banks-082004000.html"
+        },
+        {
+          "title": "Reuters via WSAU: European shares rise on strength in banks, defence stocks",
+          "url": "https://wsau.com/2026/12/23/european-shares-rise-on-strength-in-banks-defence-stocks/"
+        }
+      ],
+      "table": {
+        "caption": "Selected moves, Wednesday 23 Dec",
+        "headers": [
+          "Index or stock",
+          "Change"
+        ],
+        "rows": [
+          [
+            "STOXX 600 (657.07)",
+            "+1.0%"
+          ],
+          [
+            "Industrials sector",
+            "+2.0%"
+          ],
+          [
+            "Defence and aerospace",
+            "+1.4%"
+          ],
+          [
+            "Alstom",
+            "+6.3%"
+          ],
+          [
+            "Rheinmetall",
+            "+3.6%"
+          ],
+          [
+            "Lufthansa, Air France",
+            "about +2%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "European Union",
+      "title": "Mastercard economists see modest euro-area growth in 2027 and relief from energy prices",
+      "why": "Growth forecasts by sector help a business student judge which industries are likely to hire and invest next year.",
+      "body": "A new outlook from the Mastercard Economics Institute, covering 62 economies and reported by Euronews on Wednesday, expects the euro area to grow by 1.1% in 2027, the same pace as this year. Europe as a whole is forecast to grow 1.5%. Central and Eastern Europe should do better, led by Poland at 3.3% and Romania at 2.8%, with Czechia and Hungary at 2.4%.\n\nThe institute expects euro-area inflation to peak early in 2027 and then ease from the second quarter, ending the year around 2.3% as energy prices moderate. Its chief economist for Europe said households should feel quick relief once energy bills fall, but that shoppers are likely to stay selective and focused on value even if their finances improve.\n\nThe sectors expected to benefit most are defence manufacturing, electrical equipment, construction, engineering and technology. On artificial intelligence, the report sounds cautious: card data show small firms in the UK and Germany buying AI tools for the first time at more than double last year's rate, but the gains so far come mainly from saving time on routine tasks rather than a jump in productivity or profits. That suggests the payoff from AI in Europe may take longer to show up in growth figures.",
+      "links": [
+        {
+          "title": "Euronews: AI, inflation and growth: what will shape Europe's economy in 2027?",
+          "url": "https://www.euronews.com/2026/12/23/europes-economic-outlook-for-2027-which-industries-will-thrive-and-will-consumers-feel-bet"
+        }
+      ],
+      "table": {
+        "caption": "Mastercard Economics Institute GDP forecasts for 2027",
+        "headers": [
+          "Economy",
+          "Growth"
+        ],
+        "rows": [
+          [
+            "Euro area",
+            "1.1%"
+          ],
+          [
+            "Europe",
+            "1.5%"
+          ],
+          [
+            "Poland",
+            "3.3%"
+          ],
+          [
+            "Romania",
+            "2.8%"
+          ],
+          [
+            "Czechia, Hungary",
+            "2.4%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "European Union",
+      "title": "Canal+ threatens to stop funding French cinema after the 2027 budget doubles pay-TV VAT",
+      "why": "A clear case of how a tax change can upend business contracts and a whole industry's financing model.",
+      "body": "France's 2027 budget, pushed through parliament without a vote on 18 December, doubles value added tax on pay-TV subscriptions from 10% to 20%. Canal+, the largest private funder of French films, says the change will cost it about 200 million euros a year; the government expects to collect around 300 million euros in 2027.\n\nIn response, Canal+ chief executive Maxime Saada wrote to French film industry bodies invoking the termination clauses in two financing agreements. One covers 2025 to 2027, worth up to about 170 million euros a year. The other, signed in July 2026, commits about 980 million euros to French and European films from 2028 to 2032. Both deals include a 30-day consultation period, and Saada proposed talks in the second half of January, so no contract has been cancelled yet. He called the tax decision damaging for culture and bad economics.\n\nIf Canal+ fell back to its minimum legal obligations, its yearly cinema contribution could drop to around 50 million euros. Public broadcaster France Televisions is also cutting film spending. Some directors blame the government rather than Canal+, while the head of a filmmakers' group doubted the broadcaster would really walk away, arguing it holds most of the cards in the negotiation.",
+      "links": [
+        {
+          "title": "Rio Times: Europe Intelligence Brief, Wednesday 23 December 2026",
+          "url": "https://www.riotimesonline.com/europe-intelligence-brief-wednesday-december-23-2026/"
+        },
+        {
+          "title": "FilmBunch: Canal+ warns it may end French cinema agreements over VAT rise",
+          "url": "https://www.filmbunch.com/2026/12/canal-plus-french-cinema-agreements-vat-rise/"
+        },
+        {
+          "title": "TAFS: Canal+ threatens to exit French cinema financing agreements",
+          "url": "https://tafs.uz/en/2026/12/22/canal-threatens-to-exit-french-cinema-financing-agreements-over-vat-doubling"
+        }
+      ]
+    },
+    {
+      "region": "United States",
+      "title": "The Fed's favourite inflation gauge stays hot as core prices rise 3.4%",
+      "why": "Sticky inflation makes a January Fed rate hike very likely, which affects bond yields, the dollar and borrowing costs worldwide.",
+      "body": "The Commerce Department reported on Wednesday that the personal consumption expenditures (PCE) price index, the inflation measure the Federal Reserve watches most closely, rose 3.8% in the year to November. That is a touch lower than October's upwardly revised 3.9%, but slightly above the 3.7% economists expected. Core PCE, which leaves out food and energy, climbed to 3.4% from 3.3%, its highest level since late 2023. On a monthly basis prices rose 0.1% overall and 0.2% at the core, in line with forecasts.\n\nHouseholds kept spending: outlays rose 0.4% in November and 0.3% after adjusting for inflation, while income grew 0.3%. The saving rate slipped to 4.2%, well below its 2025 peak, a sign that consumers are drawing on savings to keep up.\n\nThe Fed raised its target range to 4.00%-4.25% on 9 December. After the report, futures markets put the chance of another quarter-point increase at the 26-27 January meeting at about 85%, up from around 80% a week earlier.\n\n## Different interpretations\n\nHawkish view: an economist at Navy Federal Credit Union said the US has a sticky inflation problem, and the rise in core prices supports further tightening.\n\nRelaxed view: the monthly figures matched forecasts and headline inflation edged down, so some traders argue the worst of the energy-driven surge may be passing.",
+      "links": [
+        {
+          "title": "StockAnalysis: US PCE inflation eases to 3.8% as core rate climbs to 3.4%",
+          "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
+        },
+        {
+          "title": "Fox Business: November PCE: Fed's preferred inflation gauge remained elevated",
+          "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report"
+        }
+      ],
+      "table": {
+        "caption": "US PCE inflation, November 2026",
+        "headers": [
+          "Measure",
+          "October",
+          "November"
+        ],
+        "rows": [
+          [
+            "PCE, year on year",
+            "3.9%",
+            "3.8%"
+          ],
+          [
+            "Core PCE, year on year",
+            "3.3%",
+            "3.4%"
+          ],
+          [
+            "Real consumer spending, m/m",
+            "-0.1%",
+            "+0.3%"
+          ],
+          [
+            "Personal saving rate",
+            "4.3%",
+            "4.2%"
+          ],
+          [
+            "Odds of Jan. hike (CME)",
+            "about 80%",
+            "about 85%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "United States",
+      "title": "Third-quarter growth holds at 4.3%, but factory orders and new home sales point to a softer end of year",
+      "why": "Strong past growth and weakening forward indicators are the classic mix that makes Fed decisions and earnings forecasts hard.",
+      "body": "The Bureau of Economic Analysis confirmed on Wednesday that the US economy grew at an annualised 4.3% in the third quarter, the fastest pace in three years and unchanged from the previous estimate. Consumer spending was revised down to 3.9% from 4.2%, while equipment investment, boosted by spending on artificial intelligence, grew 22%. Gross domestic income rose 4.6%. Corporate profits were revised slightly lower.\n\nOther data released the same day were weaker. Orders for durable goods fell 1.6% in November, the first drop after five monthly gains, mainly because civilian aircraft orders slumped by about a fifth. Core capital goods orders, a guide to business investment plans, fell 1.5%. New home sales also slowed unexpectedly. The labour market still looks tight, though: initial jobless claims held at a low 181,000 in the week to 19 December.\n\nEconomists expect consumer spending to slow in the fourth quarter as the boost from tax refunds fades, a tech-led stock sell-off weighs on wealth and households rebuild savings. The figures leave the Fed facing strong backward-looking growth, signs of cooling ahead and inflation that is still too high.",
+      "links": [
+        {
+          "title": "Quartz: Q3 GDP held at 4.3% in the third estimate",
+          "url": "https://qz.com/q3-gdp-held-at-4-3-in-the-third-estimate-with-spending-profits"
+        },
+        {
+          "title": "Advisor Perspectives: Q3 GDP third estimate: real GDP at 4.3%",
+          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/23/gdp-gross-domestic-product-q3-2026-third-estimate"
+        },
+        {
+          "title": "MLQ: Durable goods orders fall 1.6% in November, ending a five-month run",
+          "url": "https://mlq.ai/news/durable-goods-orders-fall-16-in-november-ending-a-five-month-run/"
+        }
+      ],
+      "table": {
+        "caption": "US data released 23 December",
+        "headers": [
+          "Indicator",
+          "Latest",
+          "Previous"
+        ],
+        "rows": [
+          [
+            "Q3 GDP, annualised",
+            "4.3%",
+            "4.3% (2nd est.)"
+          ],
+          [
+            "Q3 consumer spending",
+            "3.9%",
+            "4.2%"
+          ],
+          [
+            "Durable goods orders, Nov",
+            "-1.6%",
+            "+0.1%"
+          ],
+          [
+            "Core capital goods orders",
+            "-1.5%",
+            "+1.1%"
+          ],
+          [
+            "Initial jobless claims",
+            "181,000",
+            "181,000"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "United States",
+      "title": "Chip stocks rebound and the Dow closes back above 50,000",
+      "why": "The 10-year Treasury yield above 5% raises the cost of capital for companies and households and pressures stock valuations.",
+      "body": "Wall Street ended Wednesday's session higher, with all three main indices gaining in the last full trading day before Christmas. The Dow Jones Industrial Average rose 0.65% to 50,106.46, closing above 50,000 for the first time since 9 December. The S&P 500 added 0.82% to 7,378.44, and the Nasdaq Composite climbed 1.14% to 25,028.96, its best close since mid-November.\n\nChipmakers led the recovery a day after Congress passed a bill tightening exports of advanced AI chips to China. Nvidia rose 4.4% after losing 4.6% on Tuesday, while Broadcom and AMD also gained. Investors were also cheered by news that Washington and Beijing would extend their trade truce by six months.\n\nThe economic data were mixed. Inflation came in a little hotter than forecast, which strengthened expectations that the Fed will raise rates at least twice more in 2027. The 10-year Treasury yield stood at 5.02%, up from 4.84% just over a week earlier. Brent crude fell 3.2%, easing fears about fuel costs. US markets close early on 24 December and are shut on Christmas Day.",
+      "links": [
+        {
+          "title": "AP via GSM Global News: Dow rises to reclaim 50,000 as chip stocks rebound",
+          "url": "https://gsmglobalnews.com/article/d20261223-mktclose1.html"
+        }
+      ],
+      "table": {
+        "caption": "US market close, Wednesday 23 Dec",
+        "headers": [
+          "Index",
+          "Close",
+          "Change"
+        ],
+        "rows": [
+          [
+            "Dow Jones",
+            "50,106.46",
+            "+0.65%"
+          ],
+          [
+            "S&P 500",
+            "7,378.44",
+            "+0.82%"
+          ],
+          [
+            "Nasdaq Composite",
+            "25,028.96",
+            "+1.14%"
+          ],
+          [
+            "10-year Treasury yield",
+            "5.02%",
+            "4.84% a week earlier"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Washington and Beijing extend their trade truce by six months, to July 2027",
+      "why": "The truce keeps tariffs between the world's two largest economies far below their 2025 peaks, which matters for supply chains, prices and earnings everywhere.",
+      "body": "US Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday that the United States and China will extend their tariff truce by six months, to 10 July 2027. The arrangement had been due to expire on 10 January. In a joint statement, the two officials said the extension avoids needless disruption to the economy while the US works to rebuild key industries.\n\nThe truce dates back to talks in 2025. Under it, cumulative US tariffs on Chinese goods fell from 145% to 30%, and China's tariffs on US goods from 125% to 10%. Presidents Trump and Xi had left a G20 meeting in Florida the previous week without agreeing an extension, so the announcement removes a near-term risk for markets.\n\nTensions remain. Beijing had not confirmed the extension when the announcement was made. Trump is also weighing whether to sign a bipartisan bill that would tighten exports of advanced AI chips and chipmaking equipment to China. He has warned it could start a new trade war, and Chinese officials have promised firm countermeasures if it becomes law. European chip toolmakers such as ASML would also be affected.",
+      "links": [
+        {
+          "title": "Yahoo Finance: US, China agree to extend trade truce for another 6 months",
+          "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+        },
+        {
+          "title": "Al Jazeera: US and China extend trade truce by 6 months",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+        }
+      ],
+      "table": {
+        "caption": "Tariff levels under the truce",
+        "headers": [
+          "Direction",
+          "Peak 2025",
+          "Under truce"
+        ],
+        "rows": [
+          [
+            "US tariffs on China",
+            "145%",
+            "30%"
+          ],
+          [
+            "China tariffs on US",
+            "125%",
+            "10%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Oil falls back as Trump rules out new strikes on Iran, but Gulf shipping stays costly and risky",
+      "why": "Oil prices feed directly into inflation, central bank decisions and the profits of airlines, shippers and energy companies.",
+      "body": "Crude prices dropped on Wednesday after a sharp rise earlier in the week. Brent ended the day around $88-91 a barrel, depending on the time of measurement, and US crude fell to around $81, after losses of up to about 4% during the session. The trigger was President Trump's comment that he had no immediate plan to resume attacks on Iran. Brent is still about 49% higher than at the start of 2026, and futures will not trade on Friday because of Christmas.\n\nThe security situation remains tense. Iraq reported that three tankers were attacked south of Basra, and Iranian media said two tankers carrying out an unauthorised ship-to-ship transfer struck mines near the Strait of Hormuz. A Gulf News analysis notes that Middle East oil exports have nearly returned to pre-war levels, at about 22.9 million barrels a day, but only through costly workarounds. Transits through Hormuz are about 80% below normal, attacks at Gulf anchorages rose to ten in the month to 19 December, and tanker charter rates have neared $1 million a day.\n\nLooking further ahead, the International Energy Agency expects supply to exceed demand by about 2.5 million barrels a day in 2027, which could pull prices lower once shipping normalises.",
+      "links": [
+        {
+          "title": "Briefs: Oil steadies after almost 4% drop as traders eye attacks near Hormuz",
+          "url": "https://www.briefs.co/news/oil-steadies-after-almost-4-drop-as-traders-eye-attacks-near/"
+        },
+        {
+          "title": "Gulf News: Gulf oil exports recover despite tanker attacks, but Hormuz shipping comes at a price",
+          "url": "https://gulfnews.com/business/energy/gulf-oil-exports-recover-despite-tanker-attacks-but-hormuz-shipping-comes-at-a-price-1.500793699"
+        }
+      ],
+      "table": {
+        "caption": "Oil market snapshot",
+        "headers": [
+          "Item",
+          "Figure"
+        ],
+        "rows": [
+          [
+            "Brent, 23 Dec",
+            "about $88-91"
+          ],
+          [
+            "WTI, 23 Dec",
+            "about $81-83"
+          ],
+          [
+            "Brent change in 2026",
+            "+49%"
+          ],
+          [
+            "Hormuz transits vs pre-war",
+            "about -80%"
+          ],
+          [
+            "IEA 2027 surplus",
+            "about 2.5 mb/d"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Bitcoin holds near $47,000 as hot US inflation lifts rate-hike bets",
+      "why": "Bitcoin has become sensitive to interest-rate expectations, so it is a useful gauge of risk appetite.",
+      "body": "Bitcoin traded around $47,000 on Wednesday, after a jump of almost 7% on Tuesday that briefly took it above $49,000. Analysts described Tuesday's move mainly as a short squeeze: traders who had bet on further falls were forced to close those positions, with hundreds of millions of dollars in short bets liquidated. New research suggesting that the risk from quantum computing is further away than feared also helped sentiment.\n\nThe US inflation report then cooled the rally. Core PCE inflation rose to 3.4%, and markets now see about an 85% chance that the Fed raises rates again in January. Higher rates make non-yielding assets less attractive. Investors in US spot bitcoin funds kept withdrawing money: about $77 million left on Tuesday, and roughly $2 billion has gone in December.\n\nMore than $9 billion of bitcoin options expire on Christmas Day, which could cause sharp moves in thin holiday trading. Bitcoin is still down by about half this year, well below its October 2025 record of around $126,000.",
+      "links": [
+        {
+          "title": "Cointelegraph: Bitcoin trades near $47K as January Fed rate hike odds rise",
+          "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?amp=&amp="
+        },
+        {
+          "title": "Capital Street FX: Daily crypto report, 23 December 2026",
+          "url": "https://www.capitalstreetfx.com/market-analysis/daily-crypto-report-23-dec-2026/"
+        }
+      ],
+      "table": {
+        "caption": "Bitcoin snapshot",
+        "headers": [
+          "Item",
+          "Figure"
+        ],
+        "rows": [
+          [
+            "Price, 23 Dec (approx.)",
+            "$47,000"
+          ],
+          [
+            "Tuesday gain",
+            "about +6.7%"
+          ],
+          [
+            "Spot ETF outflows, Tuesday",
+            "about $77m"
+          ],
+          [
+            "Spot ETF outflows, December",
+            "about $2bn"
+          ],
+          [
+            "Options expiring 25 Dec",
+            "over $9bn"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Gold ends a bruising year 30% below its peak as forecasters push recovery into late 2027",
+      "why": "Gold's slide shows how rising real interest rates can hurt a classic safe-haven asset.",
+      "body": "Gold futures opened Wednesday around $3,616 an ounce, about 30% below the record close of $5,354 reached on 29 January, when prices briefly topped $5,600 during the day. The metal is down roughly 19% over the past twelve months and 2.9% over the past week, although it has gained about 1% in the last month.\n\nA Yahoo Finance survey of forecasters shows that most expect a recovery, but a slow one. Citi sees gold at $4,500 by late 2027, JPMorgan at $4,600, while UBS and TD Securities expect around $5,000, mostly in the final quarter of 2027. A precious-metals dealer quoted in the piece said the road back may be longer than expected.\n\nThe main reason is interest rates. With the Fed and other central banks still raising rates and the US 10-year Treasury yield above 5%, investors earn a solid return on bonds and cash, making gold, which pays no interest, less attractive. The pace of any recovery will depend largely on when central banks stop tightening. For investors, the year is a reminder that even safe-haven assets can suffer large losses.",
+      "links": [
+        {
+          "title": "Yahoo Finance: Gold price today, Wednesday, December 23, 2026: gold experts weigh in on next year",
+          "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-23-2026-gold-experts-weigh-in-on-next-year-after-a-disappointing-2026-122519705.html"
+        }
+      ],
+      "table": {
+        "caption": "Gold price and forecasts (US$ per ounce)",
+        "headers": [
+          "Item",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Opening price, 23 Dec",
+            "3,616"
+          ],
+          [
+            "Record close, 29 Jan",
+            "5,354"
+          ],
+          [
+            "Citi, late 2027",
+            "4,500"
+          ],
+          [
+            "JPMorgan, 2027",
+            "4,600"
+          ],
+          [
+            "UBS, TD Securities, Q4 2027",
+            "about 5,000"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Bank of Japan chief names artificial intelligence as a key factor for future rate hikes",
+      "why": "A central bank linking AI to the natural rate of interest is a new idea in monetary economics and could shape how fast Japanese rates rise.",
+      "body": "Bank of Japan Governor Kazuo Ueda gave a speech titled 'AI and Japan's Economy' to the business federation Keidanren in Tokyo early on Thursday, Japanese time. According to newswire headlines, he said developments in artificial intelligence will be a key factor in deciding the timing and pace of further interest-rate increases. He also said the bank must study how AI, through changes in the economy and society, affects the natural rate of interest, the level that neither stimulates nor restrains growth, and underlying inflation.\n\nThe speech came less than a week after the BoJ raised its policy rate by a quarter point to 1.50%, its third increase of 2026 and the highest level since 1995. Two board members voted to hold. Ueda has not given a timetable for the next move, and a Reuters poll points to 1.75% by the end of March. The bank estimates the neutral rate at somewhere between 1.1% and 2.5%.\n\nThe yen is weak, trading near 162 per dollar, and Ueda has said currency moves now have a bigger effect on prices than before. Tokyo consumer price data for December, due on Friday, are expected to show core inflation rising to about 3.2%.",
+      "links": [
+        {
+          "title": "Bank of Japan: Speech by Governor Ueda at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
+          "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm"
+        },
+        {
+          "title": "Squawk News: BoJ Governor Ueda speaks on AI and the Japanese economy",
+          "url": "https://squawknews.com/news/1152071-boj-governor-ueda-speaks-on-ai-and-the-japanese-economy-at-keidanren-council-full-repo"
+        },
+        {
+          "title": "investingLive: Economic and event calendar in Asia, Thursday 24 December 2026",
+          "url": "https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-thursday-december-24-2026-boj-gov-ueda-speaks/"
+        }
+      ]
+    },
+    {
+      "region": "Denmark",
+      "title": "Danish government debt falls to 5% of GDP, the lowest share in 50 years",
+      "why": "Very low public debt gives Denmark room to absorb shocks and supports its AAA rating, the fixed krone and low borrowing costs.",
+      "body": "Figures from Danmarks Nationalbank published on Wednesday show that Denmark's central government debt stood at 174 billion kroner at the end of November, about 5% of gross domestic product. According to Kristian Skriver, head of macroeconomics at the business organisation Dansk Erhverv, the debt has not been this low relative to the economy since 1976, when it was 4%.\n\nThe decline reflects several years of strong public finances: high employment, solid tax revenue, large budget surpluses, strong corporate tax payments and, this year, possibly large receipts from the tax on pension returns. Skriver said Denmark is heading for a surprisingly large public surplus in 2026. Growth has helped too: Statistics Denmark revised third-quarter growth up to 0.9% this week, putting the economy on course for expansion above 4% this year, much of it driven by the pharmaceutical industry.\n\nSkriver expects debt to fall further in 2027, but to rise gradually in later years as the population ages and the share of people of working age shrinks, increasing pressure on public spending.",
+      "links": [
+        {
+          "title": "The Copenhagen Post: Denmark's national debt falls to its lowest share of GDP in 50 years",
+          "url": "https://cphpost.dk/2026-12-23/news/round-up/denmarks-national-debt-falls-to-its-lowest-share-of-gdp-in-50-years/"
+        },
+        {
+          "title": "The Copenhagen Post: Danish economy set to grow by more than 4% in 2026",
+          "url": "https://cphpost.dk/2026-12-22/general/danish-economy-set-to-grow-by-more-than-4-in-2026/"
+        }
+      ],
+      "table": {
+        "caption": "Danish public finances and growth",
+        "headers": [
+          "Item",
+          "Figure"
+        ],
+        "rows": [
+          [
+            "Central government debt, end-Nov",
+            "DKK 174bn"
+          ],
+          [
+            "Debt as share of GDP",
+            "about 5%"
+          ],
+          [
+            "Last time this low",
+            "1976 (4%)"
+          ],
+          [
+            "Q3 2026 GDP, q/q",
+            "+0.9%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "Argentina",
+      "title": "Argentina lines up a CAF loan and cash reserves to pay January's bondholders",
+      "why": "How Argentina covers its January debt payments is the key test of market confidence in the Milei government's programme.",
+      "body": "The Development Bank of Latin America and the Caribbean (CAF) said it would disburse a 250 million dollar liquidity loan to Argentina on 24 December. Its board approved the line on Monday, with six months' grace and repayment over about eight years. The money will help cover around 4.3 billion dollars owed to private bondholders in January.\n\nFinance Secretary Federico Furiase said the January coupon will not be paid with the roughly 1.8 billion dollars just drawn from the currency swap with China. Instead, the Treasury will use 1.4 billion dollars of cash, about 1 billion dollars from multilateral lenders and 340 million dollars from the privatisation of water company AySA, and will buy the rest from the central bank with pesos from its budget surplus. Economy Minister Luis Caputo has also said a debt buyback of up to about 8 billion dollars is being considered, while central bank reserves have risen above 52 billion dollars.\n\n## Different interpretations\n\nGovernment view: officials argue Argentina now has a solid financial shield for 2027, including the US swap, a trade surplus and dollar purchases by the central bank.\n\nCritical view (Pagina 12): the left-leaning daily argues the government is using its last emergency tools too early, taking on new debt to pay old debt, and noted that country risk rose again to about 793 basis points.",
+      "links": [
+        {
+          "title": "El Cronista: Para el arbolito de Caputo: el giro navideño que llega para cerrar el plan financiero en paz",
+          "url": "https://www.cronista.com/economia-politica/para-el-arbolito-de-caputo-el-giro-navideno-que-llega-para-cerrar-el-plan-financiero-en-paz/"
+        },
+        {
+          "title": "Página 12: El riesgo país volvió al alza",
+          "url": "https://www.pagina12.com.ar/2026/12/22/el-riesgo-pais-volvio-al-alza/"
+        },
+        {
+          "title": "Página 12: Están usando la bala de plata muy anticipadamente",
+          "url": "https://www.pagina12.com.ar/2026/12/21/estan-usando-la-bala-de-plata-muy-anticipadamente/"
+        }
+      ],
+      "table": {
+        "caption": "Funding for January bond payments (US$)",
+        "headers": [
+          "Source",
+          "Amount"
+        ],
+        "rows": [
+          [
+            "Total due to private bondholders",
+            "about 4.3bn"
+          ],
+          [
+            "Treasury cash",
+            "1.4bn"
+          ],
+          [
+            "Multilateral disbursements",
+            "about 1.0bn"
+          ],
+          [
+            "AySA privatisation",
+            "340m"
+          ],
+          [
+            "CAF liquidity loan",
+            "250m"
+          ],
+          [
+            "China swap drawn (not for coupon)",
+            "about 1.8bn"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "Argentina",
+      "title": "Caputo celebrates the 2027 budget's passage and mocks the government's critics",
+      "why": "The budget sets the official targets for inflation, the exchange rate and the fiscal surplus that markets will use to judge Argentina in 2027.",
+      "body": "Economy Minister Luis Caputo used social media on Wednesday to thank lawmakers for approving what he called laws that change the country. He singled out three measures: the 2027 budget, the expanded investment incentive regime known as the 'Super RIGI', and a new regime for coastal shipping. He also mocked analysts who say the government keeps shooting itself in the foot politically, asking his team to keep doing so.\n\nThe Chamber of Deputies approved the 2027 budget with 144 votes in favour, 6 against and 85 abstentions. The plan assumes 4% growth, annual inflation of 18%, an official exchange rate of about 1,848 pesos per dollar at the end of 2027 and a primary surplus of 1.1% of GDP. Negotiations with provinces added roughly 2.6 trillion pesos of spending.\n\nIn a national broadcast on Tuesday evening, President Javier Milei said the economy would stay on a disinflationary path and that 2027 should be a year of growth, arguing that without the fiscal adjustment Argentina would have faced hyperinflation. The backdrop is mixed: official data show economic activity fell 1.8% a year in October, unemployment has risen to 8.3%, and Caputo admitted his forecast of the 'best 18 months' since April had not come true because of external shocks.",
+      "links": [
+        {
+          "title": "Prensa Mercosur: Caputo celebró el respaldo legislativo e ironizó sobre los analistas",
+          "url": "https://prensamercosur.org/2026/12/23/argentina-caputo-celebro-el-respaldo-legislativo-e-ironizo-sobre-los-analistas-que-cuestionan-al-gobierno/"
+        },
+        {
+          "title": "La Nación: El Presidente dijo que la economía seguirá su curso desinflacionario",
+          "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-nunca-negamos-que-hay-un-sector-que-no-la-esta-pasando-bien-dijo-nid22122026/"
+        },
+        {
+          "title": "NODAL: Caputo reconoce que no se concretó su pronóstico de los mejores 18 meses",
+          "url": "https://www.nodal.am/2026/12/argentina-el-ministro-de-economia-luis-caputo-reconocio-que-no-se-cumplieron-sus-previsiones-de-que-el-pais-atravesaria-los-mejores-18-meses-a-partir-de-abril-pasado/"
+        }
+      ],
+      "table": {
+        "caption": "Argentina's 2027 budget assumptions",
+        "headers": [
+          "Item",
+          "Target"
+        ],
+        "rows": [
+          [
+            "GDP growth",
+            "4%"
+          ],
+          [
+            "Annual inflation",
+            "18%"
+          ],
+          [
+            "Official exchange rate",
+            "about 1,848 pesos per US$"
+          ],
+          [
+            "Primary surplus",
+            "1.1% of GDP"
+          ],
+          [
+            "Deputies vote",
+            "144 for, 6 against, 85 abstentions"
+          ]
+        ]
+      }
+    }
+  ]
+}
