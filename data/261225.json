@@ -1,0 +1,529 @@
+{
+  "code": "261225",
+  "date": "2026-12-25",
+  "title": "Stockings, Squeezes and Stubborn Prices",
+  "window": "Covering Thursday 24 Dec, 06:00 to Friday 25 Dec, 06:00 (Copenhagen time)",
+  "note": "Christmas Eve was an unusually quiet news day: most European exchanges and many statistics offices were closed. No Danish economic story was published within the window, so the Denmark section is empty, and the edition has 11 stories. Some pages (Euronews articles, the Japan Times) could not be opened by the agent; the EssilorLuxottica story relies on the Newsquawk report and the Tokyo inflation story on investingLive.",
+  "stories": [
+    {
+      "region": "European Union",
+      "title": "ECB signals a breather: Stournaras says a pause is likely after December's hike",
+      "why": "The ECB's next move sets borrowing costs, the euro and bond prices across the region; a signal that tightening is nearly over changes the outlook for mortgages, corporate funding and valuations.",
+      "body": "Bank of Greece governor Yannis Stournaras, one of the more dovish members of the ECB's Governing Council, said a pause in rate increases at the bank's next meeting is likely. His comments, carried in Christmas Eve market briefings, follow the ECB's quarter-point hike on 17 December, as euro-area inflation sits at 3.7%, almost double the 2% target.\n\nStournaras was not alone. CaixaBank Research noted on Thursday morning that several ECB officials had signalled that the bulk of the tightening cycle is now behind them. Even so, money markets still price in one further ECB increase during 2027, and roughly two Federal Reserve hikes, after US inflation data came in slightly hotter than expected this week.\n\nThe bond market did not fully buy the softer message: euro-area government yields rose across maturities on Wednesday and spreads between core and peripheral countries widened a little. The euro also lost ground, with EUR/USD slipping about 0.3% to near 1.067, as the dollar extended its gains on expectations that the Fed will keep tightening in January.\n\n## Different interpretations\n\nPause camp: officials such as Stournaras argue that the hikes already delivered need time to work through the economy, and that energy prices are easing, so waiting is the prudent choice.\n\nMarket view: traders still see at least one more hike next year because core inflation remains sticky and wage growth is firm; they read the pause talk as a breather rather than the end of the cycle.",
+      "links": [
+        {
+          "title": "TMGM: Daily Financial Breakfast 24 December 2026 – US-China truce extended, Stournaras says pause likely",
+          "url": "https://www.tmgm.com/en/analysis/market-insight/morning-brief-2026-12-23"
+        },
+        {
+          "title": "CaixaBank Research: Financial Markets Daily Report, 24 December 2026",
+          "url": "https://www.caixabankresearch.com/en/publications/financial-markets-daily-report/24-december-2026"
+        }
+      ],
+      "table": {
+        "caption": "Rate and currency snapshot, 23–24 Dec",
+        "headers": [
+          "Indicator",
+          "Level"
+        ],
+        "rows": [
+          [
+            "Euro-area inflation",
+            "3.7%"
+          ],
+          [
+            "ECB target",
+            "2.0%"
+          ],
+          [
+            "Further ECB hikes priced for 2027",
+            "about 1"
+          ],
+          [
+            "Fed hikes priced for 2027",
+            "about 2"
+          ],
+          [
+            "EUR/USD",
+            "≈1.067 (−0.3%)"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "European Union",
+      "title": "Christmas Eve deal flurry: EssilorLuxottica and Michelin buy abroad as Europe's bourses go quiet",
+      "why": "Year-end acquisitions show where European champions are putting their cash – retail networks, industrial niches – and the US gas push shapes Europe's energy bill after the Russian LNG ban.",
+      "body": "European trading was thin on 24 December: German, Swiss and Italian exchanges were shut and London closed at lunchtime, after a strong Wednesday in which the Euro Stoxx 50 gained 1.1% and the DAX 1.4%. Companies used the lull to announce deals.\n\nEssilorLuxottica, the Franco-Italian eyewear giant, agreed to buy New Look Vision Group, a Canadian chain of optical stores and eye-care services, adding close to 500 locations in North America; completion is expected in the second half of 2027. Tyre maker Michelin is acquiring the IMPREG Group from private-equity firm FSN Capital, with closing planned for the first half of 2027 and no price disclosed. French property developer Nexity entered exclusive talks to sell its student-housing arm Studea to Valority at an enterprise value of €112 million, while Spanish drugmaker Almirall sold its Azelex product.\n\nOn the energy side, Newsquawk relayed a Financial Times report that Washington is targeting about $45 billion of liquefied natural gas sales to Europe over 13 years, according to the US ambassador to Belgium. The timing matters: the EU's ban on Russian LNG imports takes effect next month, so European buyers need replacement supply, and the US wants long contracts.\n\nFor students of corporate strategy, the pattern is familiar: European groups with strong balance sheets are buying distribution and specialist capacity in North America, where growth and margins are higher, while selling non-core units at home.",
+      "links": [
+        {
+          "title": "Newsquawk: Daily European Equity Opening News – 24th December 2026",
+          "url": "https://www.newsquawk.com/headlines/daily-european-equity-opening-news---24th-december-2026"
+        },
+        {
+          "title": "Euronews: EssilorLuxottica buys Canada's New Look Vision Group",
+          "url": "https://www.euronews.com/2026/12/24/essilorluxottica-buys-canadas-new-look-vision-group-adding-nearly-500-north-american-store"
+        }
+      ],
+      "table": {
+        "caption": "Deals and markets, 23–24 Dec",
+        "headers": [
+          "Item",
+          "Detail"
+        ],
+        "rows": [
+          [
+            "EssilorLuxottica → New Look Vision",
+            "~500 stores; close H2 2027"
+          ],
+          [
+            "Michelin → IMPREG Group",
+            "terms undisclosed; close H1 2027"
+          ],
+          [
+            "Nexity sells Studea",
+            "€112m enterprise value"
+          ],
+          [
+            "US LNG target for Europe",
+            "~$45bn over 13 years"
+          ],
+          [
+            "Euro Stoxx 50 (23 Dec)",
+            "6,243 (+1.14%)"
+          ],
+          [
+            "DAX (23 Dec)",
+            "26,315 (+1.44%)"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "United States",
+      "title": "Santa arrives early: Dow climbs 0.9% in a half-day Christmas Eve session",
+      "why": "The 'Santa Claus rally' window is a classic seasonal pattern; combined with 5% ten-year yields and expected Fed hikes, it tests how much optimism the market can carry into 2027.",
+      "body": "US stocks rose for a second straight day in a shortened Christmas Eve session, with the NYSE and Nasdaq closing at 1 p.m. Eastern and the bond market two hours later. Markets are shut on 25 December and reopen on Monday 28 December. The traditional Santa Claus rally period – the last five trading days of the year plus the first two of the new one – runs this year from 24 December to 5 January.\n\nThe Dow Jones Industrial Average added about 0.9% to 50,539, building on Wednesday's first-ever close above 50,000. The S&P 500 gained 0.7% to 7,431 and the Nasdaq Composite 0.6%. Sentiment was helped by the six-month extension of the US-China trade truce and by signs that President Trump has doubts about signing a bill tightening chip export curbs. Semiconductors nonetheless lagged, with the PHLX chip index down 0.9% and Intel, Applied Materials and Arm each losing about 1.5%. AI-linked names such as Anthropic, CoreWeave and Oracle led the gainers. The VIX fear gauge fell below 15.\n\nThe backdrop is far from easy money. The ten-year Treasury yield ended near 5.04%, and CME FedWatch data put the probability of a quarter-point Fed hike in January at about 86%, up from 83%, after this week's hotter-than-expected PCE inflation. The S&P 500 is up about 8.6% for the year but still roughly 5% below its October record.",
+      "links": [
+        {
+          "title": "CEO Economy: S&P 500 climbs 0.71% to 7,430.93",
+          "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+        },
+        {
+          "title": "GSM News: US stocks rise in shortened Christmas Eve session",
+          "url": "https://gsmglobalnews.com/article/d20261224-sub14686-xmaseve1.html"
+        },
+        {
+          "title": "TradingView / CNBC TV18: US stocks rise as Wall Street hopes for a year-end rally",
+          "url": "https://www.tradingview.com/news/cnbctv:953ac49db094b:0/"
+        }
+      ],
+      "table": {
+        "caption": "Christmas Eve close, 24 Dec",
+        "headers": [
+          "Index / rate",
+          "Close",
+          "Change"
+        ],
+        "rows": [
+          [
+            "Dow Jones",
+            "50,539",
+            "+0.86%"
+          ],
+          [
+            "S&P 500",
+            "7,431",
+            "+0.71%"
+          ],
+          [
+            "Nasdaq Composite",
+            "25,187",
+            "+0.63%"
+          ],
+          [
+            "PHLX Semiconductor",
+            "9,743",
+            "−0.90%"
+          ],
+          [
+            "VIX",
+            "14.82",
+            "−5.5%"
+          ],
+          [
+            "10-year Treasury",
+            "5.04%",
+            "+1 bp"
+          ],
+          [
+            "S&P 500 year to date",
+            "",
+            "+8.55%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Tokyo inflation breaks 3% for the first time since mid-2025, keeping the BoJ on its hiking path",
+      "why": "Japan is the last major economy normalising rates; each BoJ hike can pull capital home from abroad and move the yen, global bond yields and carry trades.",
+      "body": "Consumer prices in Tokyo, published early on Friday 25 December and seen as a lead indicator for Japan as a whole, rose 3.1% from a year earlier in December. Core inflation, which strips out fresh food, also reached 3.1%, up from 2.9% in November and the first reading above 3% since June 2025, though a touch below the 3.2% economists expected. The measure that also excludes energy, which the Bank of Japan watches closely, edged up to 2.6%.\n\nThe labour market data released at the same time were slightly softer: the national unemployment rate rose to 2.5% in November from 2.4%, against expectations that it would hold steady, while there were 1.20 job openings per applicant, a little more than in October.\n\nPart of the jump in inflation is a base effect: Tokyo core inflation was only 2.3% a year ago. Still, the numbers support the BoJ's gradual tightening. The bank lifted its policy rate to 1.50% on 18 December, and Governor Kazuo Ueda said on Thursday that rates will keep rising in line with the economy and prices, naming artificial intelligence among the factors that will shape the timing. Most analysts expect the BoJ to hold at its next meeting on 21–22 January and to publish new forecasts. With the yen near 162 per dollar, any hint of faster hikes would matter for currency markets.",
+      "links": [
+        {
+          "title": "investingLive: Tokyo core inflation tops 3% in December but falls just short of forecast",
+          "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/"
+        }
+      ],
+      "table": {
+        "caption": "Japan data released 25 Dec",
+        "headers": [
+          "Indicator",
+          "Actual",
+          "Expected",
+          "Prior"
+        ],
+        "rows": [
+          [
+            "Tokyo CPI, Dec y/y",
+            "3.1%",
+            "3.1%",
+            "2.8%"
+          ],
+          [
+            "Tokyo core CPI (ex fresh food)",
+            "3.1%",
+            "3.2%",
+            "2.9%"
+          ],
+          [
+            "Core ex fresh food & energy",
+            "2.6%",
+            "2.6%",
+            "2.5%"
+          ],
+          [
+            "Unemployment, Nov",
+            "2.5%",
+            "2.4%",
+            "2.4%"
+          ],
+          [
+            "Jobs per applicant, Nov",
+            "1.20",
+            "–",
+            "1.19"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Mexico's inflation jumps to 4.68%, putting Banxico's rate pause to the test",
+      "why": "Mexico is a key nearshoring hub and emerging-market bellwether; a surprise in its inflation can move the peso, local bonds and the rate path of a major Latin American central bank.",
+      "body": "Mexican consumer prices rose 4.68% year on year in the first half of December, according to the statistics institute INEGI, well above the 4% that economists surveyed by Bloomberg had expected and up from 3.8% in late November. Prices jumped about 1% in just two weeks. Core inflation, which excludes food and energy, climbed to 3.77% from 3.62%, also above forecasts.\n\nThe figure lands only a week after the Bank of Mexico (Banxico) left its benchmark rate unchanged at 6.25%. That decision was not unanimous: deputy governor Jonathan Heath voted for a quarter-point increase, warning that inflation faces too many risks to reach the 3% target in 2027. Banxico itself raised its forecast for year-end 2026 inflation from 3.7% to 4% and for the first quarter of 2027 from 3.4% to 3.8%, arguing that holding rates steady for a long time would be enough to bring prices back to target.\n\nThe surprise weakens that argument. Analysts now say a cut is hard to justify, and the debate shifts to whether Banxico may need to tighten again. Elsewhere in the region, Brazil's mid-December inflation came in at 5.08%, in line with forecasts, with its Selic rate at 13.75%.",
+      "links": [
+        {
+          "title": "Bloomberg Línea: Mexico's inflation accelerates more than expected and tests Banxico's pause",
+          "url": "https://www.bloomberglinea.com/latinoamerica/mexico/inflacion-de-mexico-se-acelera-mas-de-lo-previsto-y-pone-a-prueba-la-pausa-de-banxico/"
+        }
+      ],
+      "table": {
+        "caption": "Mexico inflation, first half of December 2026",
+        "headers": [
+          "Measure",
+          "Actual",
+          "Expected",
+          "Previous"
+        ],
+        "rows": [
+          [
+            "Headline CPI, y/y",
+            "4.68%",
+            "4.00%",
+            "3.80%"
+          ],
+          [
+            "Core CPI, y/y",
+            "3.77%",
+            "3.67%",
+            "3.62%"
+          ],
+          [
+            "Banxico policy rate",
+            "6.25%",
+            "",
+            ""
+          ],
+          [
+            "Banxico 2026 year-end forecast",
+            "4.0%",
+            "",
+            "3.7%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Bitcoin jumps toward $50,000 on Christmas Eve as short sellers are squeezed",
+      "why": "Bitcoin's swings around big options expiries show how derivatives positioning, not just news, can drive prices in thin holiday markets.",
+      "body": "Bitcoin rose more than 5% on 24 December to about $49,500, touching an intraday high near $49,850 – its strongest level since 10 December and within about $150 of the $50,000 mark. The move came a day after an earlier rally stalled just over $400 short of that level, and leaves the price more than 10% above its 16 December close near $44,000.\n\nA squeeze on bearish bets did much of the work: about $108 million of short positions were forcibly closed in 24 hours, according to Blockmetric data. US spot bitcoin ETFs also returned to inflows, taking in a net $19.8 million on 23 December after three days of withdrawals totalling more than $270 million, with BlackRock's IBIT gaining and Grayscale's GBTC losing money. Bitcoin-linked shares rallied in the half-day US session: Strategy rose about 7%, Coinbase 3.6%.\n\nAttention now turns to the large monthly options expiry on Deribit, settled at 08:00 UTC on 25 December, worth roughly $9–12 billion depending on the estimate, or more than 40% of the exchange's bitcoin options. Put options are concentrated at $35,000–45,000 and calls at $80,000 and above, and analysts warn that dealer hedging in thin holiday liquidity could amplify swings. The broader backdrop remains difficult, with expectations of further Fed hikes weighing on risk assets.",
+      "links": [
+        {
+          "title": "crypto.news: Bitcoin price rebounds to $48,650 as Christmas puts $50,000 back in play",
+          "url": "https://crypto.news/bitcoin-price-50000-christmas-options-expiry/"
+        },
+        {
+          "title": "Stockcircle: Bitcoin jumps 5.4% toward $50,000 on Christmas Eve",
+          "url": "https://stockcircle.com/feed/bitcoin-jumps-5-4-toward-50-000-on-christmas-eve-lifting-strategy-7-3-as-short-40d3bb81"
+        },
+        {
+          "title": "Crypto Briefing: Bitcoin puts keep an edge ahead of $12B Christmas options expiry",
+          "url": "https://cryptobriefing.com/bitcoin-options-expiry-christmas-puts-advantage/"
+        }
+      ],
+      "table": {
+        "caption": "Bitcoin on Christmas Eve",
+        "headers": [
+          "Item",
+          "Figure"
+        ],
+        "rows": [
+          [
+            "Price, 24 Dec",
+            "≈$49,500 (+5.4%)"
+          ],
+          [
+            "Intraday high",
+            "≈$49,850"
+          ],
+          [
+            "Shorts liquidated (24h)",
+            "≈$108m"
+          ],
+          [
+            "Spot ETF net flow, 23 Dec",
+            "+$19.8m"
+          ],
+          [
+            "Options expiring 25 Dec",
+            "≈$9–12bn"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Imperial Brands signals it will accept a 'final' £40-a-share bid from Altria and Japan Tobacco",
+      "why": "One of the largest UK takeovers in years shows how cash-rich global groups use break-ups – here splitting a target's US and non-US businesses – to justify big premiums.",
+      "body": "The long takeover battle for Imperial Brands, the British maker of tobacco and vaping products, appears to be nearing an end. Altria, the US owner of Marlboro's domestic rights, and Japan Tobacco tabled what they called their best and final proposal on 23 December: £40 per share in cash plus up to £1.70 in dividends through 2028, valuing the company at about £31 billion ($40 billion). It was the fifth approach after four rejections, and 150 pence higher than the previous offer.\n\nOn Christmas Eve, Imperial said it was minded to recommend the bid, and the deadline under UK takeover rules for the suitors to make a firm offer or walk away – originally 5 p.m. on 24 December – was pushed back to 15 January 2027. Imperial shares had risen almost 7% to about £36.60 on Wednesday, still below the offer price, a gap that reflects remaining deal risk.\n\nUnder the plan, Japan Tobacco would take Imperial's US business, its largest market, while Altria would take the rest. The price is about 38% above the share price before the approach became public in late November. A completed deal would end roughly three decades of Imperial's London listing. Some analysts, such as Peel Hunt with a £60 target, argued that shareholders would be better off with an independent company – a reminder of the debate over whether London-listed companies are undervalued.",
+      "links": [
+        {
+          "title": "Stocknow / Newsquawk: Additional European Equity News – 24th December 2026",
+          "url": "https://stocknow.ai/en/breaking-news/tae29aicjavbkyrkkpcc3il7/additional-european-equity-news-24th-december-2026"
+        },
+        {
+          "title": "City AM: Altria and Japan Tobacco table 'final' £30bn offer for Imperial",
+          "url": "https://cityam.com/altria-and-japan-tobacco-table-final-30bn-offer-for-imperial"
+        },
+        {
+          "title": "Devdiscourse (Reuters): Altria, Japan Tobacco lift Imperial Brands bid to $40 billion",
+          "url": "https://www.devdiscourse.com/article/international/4025203-altria-japan-tobacco-lift-imperial-brands-bid-to-40-billion-as-deadline-looms"
+        }
+      ],
+      "table": {
+        "caption": "The final offer for Imperial Brands",
+        "headers": [
+          "Item",
+          "Figure"
+        ],
+        "rows": [
+          [
+            "Cash per share",
+            "£40.00"
+          ],
+          [
+            "Extra dividends to 2028",
+            "up to £1.70"
+          ],
+          [
+            "Total value",
+            "≈£31.3bn ($40bn)"
+          ],
+          [
+            "Premium to 25 Nov close",
+            "≈37.6%"
+          ],
+          [
+            "Share price, 23 Dec",
+            "≈£36.63"
+          ],
+          [
+            "New deadline",
+            "15 Jan 2027"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Nissan shares surge on reports of revived Honda talks and a Toyota engine tie-up",
+      "why": "Japan's car industry is consolidating under pressure from Chinese electric-vehicle makers and US tariffs; alliances like these reshape supply chains and competition worldwide.",
+      "body": "Shares in Nissan jumped in Tokyo trading on 24 December after reports that the struggling carmaker has revived merger discussions with Honda and is talking to Toyota about cooperation on engines. The Honda-Nissan merger plan collapsed at the start of 2025, but Nissan's position has weakened since: it fell to fourth place among Japanese carmakers behind Suzuki in 2025.\n\nAccording to the Nikkei newspaper, Toyota and Nissan have discussed the supply of hybrid powertrains, possibly with a capital tie-up giving Toyota a stake. A person familiar with the talks told Reuters that Toyota approached Nissan with an offer of hybrid technology but is not considering taking a stake, and Toyota officially said it is not looking at a capital alliance. Nissan declined to comment on speculation and Renault, its long-time partner, said it was not involved. Honda also declined to comment on the reported revival of cooperation, which could include capital ties.\n\n## Different interpretations\n\nOptimistic view: an analyst at the Itochu Research Institute called a Toyota-Nissan link a truly epoch-making development, since Nissan lacks a competitive hybrid line-up and Toyota leads in that technology.\n\nCautious view: the companies' denials of any equity deal suggest the talks may stop at a supplier relationship, which would help Nissan's product gap but not fix its weak balance sheet and falling market share.",
+      "links": [
+        {
+          "title": "Newsquawk: Daily European Equity Opening News – 24th December 2026",
+          "url": "https://www.newsquawk.com/headlines/daily-european-equity-opening-news---24th-december-2026"
+        },
+        {
+          "title": "Khaleej Times (Reuters): Toyota and Nissan in talks on engine cooperation, source says",
+          "url": "https://www.khaleejtimes.com/business/toyota-and-nissan-in-talks-on-engine-cooperation-source-says"
+        }
+      ]
+    },
+    {
+      "region": "Argentina",
+      "title": "Argentines' dollar deposits hit $45 billion, the highest since the end of convertibility",
+      "why": "Dollar deposits are a gauge of savers' trust in banks after the 2001 deposit freeze; rising balances give banks dollars to lend and show how households protect themselves against the peso.",
+      "body": "Private-sector dollar deposits in Argentine banks reached $45.2 billion on 19 December, Infobae reported on Christmas Eve, based on central bank data. That is the highest level since the convertibility regime collapsed in 2001, when the stock was close to $49 billion. Balances grew by about $2.2 billion in the last 22 trading days alone and by $8.2 billion, or 22%, since the end of 2025.\n\nPart of the recent increase is seasonal: households converted part of their year-end bonus (aguinaldo) into dollars, and November's 5% rise in the exchange rate encouraged savers to buy. There is also a tax angle: money in savings accounts and term deposits on 31 December is exempt from the personal assets tax, unlike declared cash, so savers have an incentive to keep their dollars in banks over the year-end cut-off.\n\nThe deposits are still small compared with the dollars Argentines keep outside the system. According to INDEC's balance of payments, residents held about $220 billion in cash outside banks at the end of the third quarter, around five times the deposit stock. Meanwhile the peso has been relatively stable: the wholesale dollar at about 1,630 pesos is up only 12% this year, roughly 18 points less than inflation of about 30%, which means a real appreciation that exporters complain about.",
+      "links": [
+        {
+          "title": "Infobae: Private dollar deposits exceeded USD 45 billion, a record since convertibility",
+          "url": "https://www.infobae.com/economia/2026/12/24/los-depositos-privados-en-dolares-superaron-los-usd-45000-millones-y-marcaron-un-nuevo-record-desde-la-convertibilidad/"
+        }
+      ],
+      "table": {
+        "caption": "Dollar deposits in Argentina",
+        "headers": [
+          "Item",
+          "Figure"
+        ],
+        "rows": [
+          [
+            "Private USD deposits, 19 Dec",
+            "$45.2bn"
+          ],
+          [
+            "End-2025",
+            "$37.0bn"
+          ],
+          [
+            "Rise in 2026",
+            "+$8.2bn (+22%)"
+          ],
+          [
+            "2001 peak",
+            "≈$49bn"
+          ],
+          [
+            "Cash dollars outside banks (Q3)",
+            "≈$220bn"
+          ],
+          [
+            "Wholesale dollar",
+            "≈1,630 pesos (+12% in 2026)"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "Argentina",
+      "title": "Furiase details how Argentina will pay January's $4.4 billion without touching the China swap",
+      "why": "How Argentina covers its debt maturities drives country risk, bond prices and the government's chances of returning to international markets in 2027.",
+      "body": "Argentine markets had a calm, shortened Christmas Eve session. The Merval stock index edged up 0.2% to about 95,500 points, led by Vista Energy and MercadoLibre, while dollar bonds rose 0.2% and country risk held at around 792 basis points. Sovereign bonds have gained about 5% over the last six sessions as investors grow more confident about the 9 January payment. The wholesale dollar stood at 1,630 pesos, up only 1.2% in December.\n\nEconomy secretary Federico Furiase set out on social media how the roughly $4.4 billion due to bondholders in January will be covered. The Treasury starts with about $1.4 billion in cash, expects around $1 billion from multilateral lenders and $340 million from the privatisation of water company AySA, and will buy the $1.8 billion needed for interest from the central bank. He insisted that the $1.79 billion activated earlier this week from the currency swap with China will not be used for the coupon.\n\n## Different interpretations\n\nOfficial view: the government says the financing plan shows it can meet its obligations with its own resources and multilateral support, without new market debt.\n\nSceptical view: critics note that relying on central bank dollars, privatisation receipts and swap lines leaves little cushion for 2027, when consultancy Invecq estimates foreign-currency maturities at about $24.5 billion.",
+      "links": [
+        {
+          "title": "Infobae: Argentine stocks and bonds trade slightly higher in a positive session for Wall Street",
+          "url": "https://www.infobae.com/economia/2026/12/24/las-acciones-argentinas-operan-con-leves-alzas-en-una-sesion-positiva-para-wall-street/"
+        },
+        {
+          "title": "Infobae: The economy will close 2026 stagnant, specialists expect limited growth in 2027",
+          "url": "https://www.infobae.com/economia/2026/12/25/la-economia-cerrara-2026-estancada-y-segun-especialistas-afronta-un-2027-de-crecimiento-acotado/"
+        }
+      ],
+      "table": {
+        "caption": "January payment plan (per Furiase)",
+        "headers": [
+          "Source of funds",
+          "Amount"
+        ],
+        "rows": [
+          [
+            "Treasury opening cash",
+            "$1.4bn"
+          ],
+          [
+            "Multilateral lenders",
+            "$1.0bn"
+          ],
+          [
+            "AySA privatisation",
+            "$0.34bn"
+          ],
+          [
+            "Bought from central bank (interest)",
+            "$1.8bn"
+          ],
+          [
+            "Total due in January",
+            "≈$4.4bn"
+          ],
+          [
+            "Country risk, 24 Dec",
+            "≈792 bp"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "Argentina",
+      "title": "Argentina's economy set to end 2026 almost flat, with private forecasters far below the budget for 2027",
+      "why": "A stalled economy despite lower inflation and record reserves raises questions about Milei's model; growth assumptions in the budget affect tax revenue, debt sustainability and investment decisions.",
+      "body": "Argentina's economy is on track to finish 2026 with growth of just 0.3% to 0.5%, according to private consultancies surveyed by Infobae in a piece published in the first minutes of Christmas Day. The monthly activity indicator EMAE was flat in October compared with September and 1.8% lower than a year earlier, leaving cumulative growth through October at only 0.7%.\n\nThe picture is uneven. Oil extraction was up almost 14% year on year in October, but investment has fallen for three quarters in a row and sales at small retailers remain below last year. Econviews, led by Miguel Kiguel, said the recovery took a pause in October and estimated that activity is still 2.4% below December 2025; it also noted that unemployment rose from 6.6% to 8.3% in the third quarter. Half of industrial firms cite weak domestic demand as their main problem.\n\nFor 2027, Invecq expects growth of about 1%, far below the 4% assumed in the government's budget.\n\n## Different interpretations\n\nMarket economists: consultancies such as Invecq and Econviews see a stabilised but sluggish economy, where lower inflation and stronger reserves have not yet revived credit and investment.\n\nLeft-leaning view: Página 12, quoting economist Diego Coatz, argues that the real economy is cracking despite favourable external conditions, pointing to layoffs and company closures as evidence that the model is failing workers and industry.",
+      "links": [
+        {
+          "title": "Infobae: The economy will close 2026 stagnant and faces a 2027 of limited growth",
+          "url": "https://www.infobae.com/economia/2026/12/25/la-economia-cerrara-2026-estancada-y-segun-especialistas-afronta-un-2027-de-crecimiento-acotado/"
+        },
+        {
+          "title": "Página 12: What economy is expected for 2027",
+          "url": "https://www.pagina12.com.ar/2026/12/23/que-economia-se-espera-para-2027/"
+        }
+      ],
+      "table": {
+        "caption": "Argentina's activity, 2026",
+        "headers": [
+          "Indicator",
+          "Figure"
+        ],
+        "rows": [
+          [
+            "GDP growth 2026 (consultancies)",
+            "0.3%–0.5%"
+          ],
+          [
+            "EMAE Oct vs Sep",
+            "0.0%"
+          ],
+          [
+            "EMAE Oct, y/y",
+            "−1.8%"
+          ],
+          [
+            "Unemployment Q3",
+            "8.3% (from 6.6%)"
+          ],
+          [
+            "2027 growth: Invecq",
+            "≈1%"
+          ],
+          [
+            "2027 growth: budget",
+            "4%"
+          ]
+        ]
+      }
+    }
+  ]
+}
