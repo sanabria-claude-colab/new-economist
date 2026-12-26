@@ -1,0 +1,409 @@
+{
+  "code": "261226",
+  "date": "2026-12-26",
+  "title": "Silent Night, Restless Markets",
+  "window": "Covering Friday 25 Dec, 06:00 to Saturday 26 Dec, 06:00 (Copenhagen time)",
+  "note": "Christmas Day was a market holiday across the US and Europe and official agencies published little, so this edition has 10 stories. Some paywalled or protected pages (NYT, BBC, CNBC, NBC) could not be opened and were not used.",
+  "stories": [
+    {
+      "region": "European Union",
+      "title": "German industry heads for a fifth straight year of shrinking output",
+      "why": "Germany is the euro area's largest economy; a lasting industrial slide shapes ECB policy, European equity valuations and where companies choose to invest.",
+      "body": "The Federation of German Industries (BDI) expects factory output in Germany to fall by about 1.5% in 2026, which would make it the fifth consecutive annual decline. Many plants are running well below capacity, and the federation's managing director, Tanja Gönner, told the dpa news agency that the situation is reaching a breaking point.\n\nAccording to Gönner, firms are increasingly placing new investment and production lines outside Germany, often in other European countries where energy, labour and regulatory costs are lower. Earlier BDI estimates put the loss of industrial jobs at roughly 15,000 a month, and a growing number of small and medium-sized companies are closing down altogether.\n\nThe warning lands in a difficult macro setting: euro-area inflation is still well above the ECB's 2% target after the energy shock linked to the Iran war, and the ECB raised rates again in December. Weak German manufacturing therefore coincides with tighter financing conditions, a combination that squeezes margins in capital-intensive sectors such as chemicals, machinery and autos.\n\nGönner did point to a possible way out: so-called physical AI, which combines artificial intelligence with sensors and robotics, could lift productivity on factory floors if German firms adopt it quickly. For a business student, the story is a live case study in how cost competitiveness drives location decisions inside a single market.",
+      "links": [
+        {
+          "title": "Yahoo Finance (dpa): German industry faces fifth consecutive year of declining production",
+          "url": "https://finance.yahoo.com/economy/articles/german-industry-faces-fifth-consecutive-040352463.html"
+        }
+      ],
+      "table": {
+        "caption": "German industry at a glance (BDI)",
+        "headers": [
+          "Indicator",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Expected 2026 industrial output",
+            "-1.5%"
+          ],
+          [
+            "Consecutive years of decline",
+            "5"
+          ],
+          [
+            "Estimated industrial job losses",
+            "~15,000 per month"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "European Union",
+      "title": "Dearer mulled wine and thinner crowds: costs bite at Germany's Christmas markets",
+      "why": "Christmas markets are a multi-billion-euro seasonal business; their margins show how inflation and fixed costs hit small vendors and consumer demand.",
+      "body": "Germany's more than 3,000 Christmas markets are a significant seasonal industry, with direct spending of over 4 billion euros a year and nearly 5 billion more in related outlays, according to figures cited in a Xinhua report from Berlin. This season, however, rising costs are eating into both vendors' margins and shoppers' enthusiasm.\n\nPrices on the stalls illustrate the squeeze. A 200 ml cup of mulled wine in Berlin now costs around 5 euros, a euro more than two years ago, while a Nutella crêpe has climbed from 4–5 euros to 6–7 euros in a year. Vendors face stall fees that can reach five figures, plus wages, ingredients and energy; one example in the report suggests a sausage seller must sell tens of thousands of portions just to cover rent and staff. Security spending has also jumped after past attacks on public events, running into millions of euros in cities such as Frankfurt and Dresden, and some smaller markets have been scaled back or cancelled.\n\nRetailers are feeling it too: in a German Retail Association survey of about 300 companies, 72% said they were unhappy with sales and 76% reported fewer customers than a year earlier. German inflation peaked at 3.3% in September before easing to 2.6% in November, while GDP grew just 0.1% in the third quarter. The episode shows how sticky service-sector prices and high fixed costs can coexist with weak consumer volumes.",
+      "links": [
+        {
+          "title": "Xinhua: Rising costs dampen Germany's Christmas market cheer",
+          "url": "https://english.news.cn/20261225/883827ef5af54af28a55dc7dca854925/c.html"
+        }
+      ],
+      "table": {
+        "caption": "Christmas market economics, Germany 2026",
+        "headers": [
+          "Item",
+          "Figure"
+        ],
+        "rows": [
+          [
+            "Mulled wine (200 ml, Berlin)",
+            "€5 (+€1 vs two years ago)"
+          ],
+          [
+            "Nutella crêpe",
+            "€6–7 (from €4–5)"
+          ],
+          [
+            "Retailers unhappy with sales",
+            "72%"
+          ],
+          [
+            "Retailers reporting fewer customers",
+            "76%"
+          ],
+          [
+            "Inflation, Sept → Nov 2026",
+            "3.3% → 2.6%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "United States",
+      "title": "Treasuries stay boxed in above 5% as markets price two more Fed hikes",
+      "why": "US 10-year yields anchor global borrowing costs and asset valuations; with two hikes priced, financing conditions are unlikely to ease soon.",
+      "body": "US government bond yields drifted higher in the holiday-shortened week to 24 December, as hotter-than-expected inflation data kept investors betting on further Federal Reserve tightening. The 10-year Treasury yield ended the week around 5.02%, up 6 basis points, while the 2-year rose to about 4.86% and the 30-year to roughly 5.44%.\n\nThe trigger was the personal consumption expenditures (PCE) report: core PCE rose 3.4% from a year earlier against expectations of 3.3%, its fastest pace since late 2023, and headline PCE came in at 3.8%. Futures markets continue to fully price two quarter-point Fed rate increases by mid-2027, after the central bank lifted its policy range to 4.00–4.25% on 9 December. Long-duration bond funds fell on the week, while short-term Treasury funds were flat, and the dollar index edged down to about 106.6.\n\n## Different interpretations\n\nMarket view (Wellington Management): portfolio manager Brij Khurana described the inflation print as broadly in line, only marginally above forecasts, but argued the Fed will still see core inflation as too high to stop tightening.\n\nRelief view: softer gasoline prices helped restrain headline inflation, and stocks still posted solid weekly gains, suggesting investors see the economy coping with high rates. Yet the lingering energy shock and sticky service prices argue against any quick fall in borrowing costs.",
+      "links": [
+        {
+          "title": "Yahoo Finance (Stocktwits): The Weekly Bond Spread: Sticky inflation keeps Treasuries boxed in",
+          "url": "https://finance.yahoo.com/economy/policy/articles/weekly-bond-spread-sticky-inflation-002228363.html"
+        }
+      ],
+      "table": {
+        "caption": "US Treasury yields, week to 24 Dec 2026",
+        "headers": [
+          "Maturity",
+          "Yield",
+          "Weekly change"
+        ],
+        "rows": [
+          [
+            "2-year",
+            "4.86%",
+            "+4 bp"
+          ],
+          [
+            "10-year",
+            "5.02%",
+            "+6 bp"
+          ],
+          [
+            "30-year",
+            "5.44%",
+            "+7 bp"
+          ],
+          [
+            "Core PCE (y/y)",
+            "3.4%",
+            "vs 3.3% expected"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Beijing vows countermeasures as Trump agrees to sign sweeping US chip export bill",
+      "why": "A new round of tech restrictions and Chinese retaliation, possibly via rare earths, threatens chipmakers' revenues and global supply chains just as the trade truce was extended.",
+      "body": "China said on Christmas Day that it will 'resolutely' retaliate against new US export controls on advanced semiconductors, after President Donald Trump confirmed he will sign the legislation. Congress passed the bill unanimously; it tightens curbs on AI-capable chips and on chipmaking equipment, requires firms to track chips to stop smuggling, and pressures allied suppliers in the Netherlands and Japan to limit tool sales to China. Companies seen as most exposed include Nvidia, AMD, Broadcom and ASML.\n\nChina's commerce ministry warned the law would cause chaos in global supply chains, and the foreign ministry said it seriously damages bilateral ties. Reuters reported earlier that Beijing was weighing broad rare-earth export restrictions, even an outright ban, if the law takes effect. The clash comes days after Washington and Beijing extended their trade truce to July 2027; a US official stressed that the truce does not cover export controls.\n\n## Different interpretations\n\nWhite House view: Trump said the bill could cause many problems and that he dislikes its breadth, but will not veto it, noting that much of its implementation will depend on the president.\n\nCongressional hawks' view: lawmakers from both parties pushed the bill after a scandal over Nvidia chips diverted to China, arguing the administration was failing to keep top AI hardware out of Beijing's reach.\n\nCritical view (Bloomberg opinion): columnist Robert Burgess argues Congress stepped in because the White House was unable or unwilling to enforce existing rules, exposing contradictions in its tariff-centred trade policy.",
+      "links": [
+        {
+          "title": "Arab News (AFP): China vows to retaliate against US chip export controls",
+          "url": "https://www.arabnews.com/world/china-vows-to-retaliate-against-us-chip-export-controls-3017780"
+        },
+        {
+          "title": "Yahoo News (Reuters): Trump to sign bill restricting China's access to AI chips",
+          "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
+        },
+        {
+          "title": "Bloomberg Law (opinion): Chip curbs expose the folly of Trump's tariffs",
+          "url": "https://news.bloombergtax.com/international-trade/chip-curbs-expose-the-folly-of-trumps-tariffs-robert-burgess"
+        }
+      ]
+    },
+    {
+      "region": "World",
+      "title": "Oil holds near $91 in thin Christmas trade, with Gulf risks still priced in",
+      "why": "Oil prices feed directly into inflation, central-bank decisions and corporate costs; Brent is still up roughly half this year because of the Iran war.",
+      "body": "Crude prices were steady over Christmas, with most futures markets closed and trading volumes very light. Brent was quoted around $90.60 a barrel on Friday morning in Asia, after settling at $90.80 on 24 December, a small gain of 15 cents. US crude (WTI) closed near $80.60–80.90. Brent ended the week up about 0.9%, while WTI slipped about 0.4%.\n\nPart of the war-risk premium had already drained out after President Trump said there were no immediate plans for new military action against Iran. Even so, the market remains tight: Brent's nearest futures contracts trade at a premium of about $2.10 to later ones (backwardation), a sign that buyers value prompt barrels. Year-to-date, Brent is up roughly 49% and WTI about 41%, according to Reuters figures cited by the Eastern Herald.\n\n## Different interpretations\n\nWashington's view: Trump argued that more crude is now passing through the Strait of Hormuz than before the war.\n\nAnalysts' caution: RBC said tanker attacks are slowing traffic and US-Iran diplomacy is effectively deadlocked, while Mizuho's Bob Yawger summed up the outlook as 'no war, no peace'. Houthi claims of attacks on Saudi energy infrastructure kept a floor under prices. Note that sources quote slightly different settlement figures because of thin holiday trading and contract rolls.",
+      "links": [
+        {
+          "title": "24 News HD (Anadolu): Crude oil prices steady at $90.59 amid Christmas holiday",
+          "url": "https://www.24newshd.tv/25-Dec-2026/crude-oil-prices-steady-dollar-90-59-amid-christmas-holiday"
+        },
+        {
+          "title": "The Eastern Herald: Brent holds near $91 as oil markets pause for Christmas",
+          "url": "https://easternherald.com/market/oil-prices-today-brent-91-christmas-iran-hormuz/"
+        }
+      ],
+      "table": {
+        "caption": "Oil prices around Christmas 2026",
+        "headers": [
+          "Benchmark",
+          "Price ($/bbl)",
+          "Note"
+        ],
+        "rows": [
+          [
+            "Brent (24 Dec settle)",
+            "90.80",
+            "+0.17% on day"
+          ],
+          [
+            "Brent (25 Dec, Asia)",
+            "90.59",
+            "thin trade"
+          ],
+          [
+            "WTI (24 Dec close)",
+            "~80.6–80.9",
+            "sources differ"
+          ],
+          [
+            "Brent year-to-date",
+            "~+49%",
+            "Reuters"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Bitcoin climbs back above $50,000 on Christmas Day as bearish bets are wiped out",
+      "why": "Bitcoin's rebound shows how leveraged positioning and ETF flows drive short-term moves, even while the price remains far below its 2025 peak.",
+      "body": "Bitcoin rose above $50,000 on Christmas Day for the first time in weeks, trading at about $50,340 around midday UTC, up roughly 4.5% in 24 hours and nearly 14% over seven days. The rally extends a rebound from around $41,000 in early December and lifted bitcoin's market value back above $1 trillion.\n\nMuch of the move was mechanical. Data from CoinGlass showed about $462 million of leveraged crypto positions liquidated in a day, three-quarters of them short bets against rising prices; bitcoin alone accounted for about $251 million, including a single $32 million short closed on the Hyperliquid exchange. Buying also came from US spot bitcoin ETFs, which took in a net $282 million on 24 December, their largest daily inflow since early in the month, led by Fidelity's and BlackRock's funds. A large quarterly options expiry on the Deribit exchange (about 195,000 BTC) on 25 December added to volatility.\n\n## Different interpretations\n\nBullish reading: forced short covering plus renewed ETF demand and the extended US-China trade truce could mark a turning point after a heavy autumn sell-off.\n\nCautious reading: the price is still below its 50-day and 200-day averages and around 60% under the October 2025 record of about $126,000; sentiment gauges remain in 'extreme fear', and without steady spot buying the squeeze may fade, especially with the Fed still raising rates.",
+      "links": [
+        {
+          "title": "The Crypto Times: BTC retakes $50K on Christmas Day, wiping out $343M in bearish bets",
+          "url": "https://cryptotimes.io/2026/12/25/bitcoin-price-today-btc-retakes-50k-on-christmas-day-wiping-out-343m-in-bearish-bets"
+        }
+      ],
+      "table": {
+        "caption": "Bitcoin on 25 Dec 2026",
+        "headers": [
+          "Indicator",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Price (~11:30 UTC)",
+            "~$50,340"
+          ],
+          [
+            "24h change",
+            "+4.5%"
+          ],
+          [
+            "7-day change",
+            "+13.7%"
+          ],
+          [
+            "Crypto liquidations (24h)",
+            "$462m (74% shorts)"
+          ],
+          [
+            "US spot BTC ETF net inflow (24 Dec)",
+            "+$282m"
+          ],
+          [
+            "Distance from Oct 2025 peak",
+            "~-60%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "World",
+      "title": "Tokyo and Shanghai slip in quiet Christmas session as chip tensions overshadow truce",
+      "why": "Asian equities are an early read on how investors weigh US-China trade risk; the Nikkei and Shanghai indices both fell despite Wall Street's gains.",
+      "body": "With most of the world's exchanges closed for Christmas, the few Asian markets that traded on Friday drifted lower. Japan's Nikkei 225 fell 0.6% to about 60,245, and China's Shanghai Composite lost 0.8% to around 3,558, according to the Associated Press.\n\nThe declines came despite a positive lead from Wall Street, where the S&P 500 gained 0.7% and the Dow 0.9% in Thursday's shortened session, completing a second straight weekly advance. Investors in Asia were torn between two signals from Washington: the extension of the US-China trade truce through July 2027, which reduces the risk of new tariffs, and Trump's decision to sign a bill tightening limits on Chinese access to advanced AI chips, which Beijing has threatened to answer with countermeasures, possibly involving rare earths.\n\nIn currency markets the yen stayed weak at around 161.8 per dollar, a level that keeps pressure on the Bank of Japan to continue raising rates, while the euro traded near $1.07. The US 10-year yield stood around 5.03%. Thin volumes mean the moves say little about the trend, but they show how quickly tech-trade headlines can offset otherwise supportive news.",
+      "links": [
+        {
+          "title": "ClickOnDetroit (AP): Shares fall in Japan and China after US stocks finish a second straight winning week",
+          "url": "https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+        }
+      ],
+      "table": {
+        "caption": "Markets, Friday 25 Dec 2026",
+        "headers": [
+          "Market",
+          "Level",
+          "Change"
+        ],
+        "rows": [
+          [
+            "Nikkei 225",
+            "60,245.04",
+            "-0.6%"
+          ],
+          [
+            "Shanghai Composite",
+            "3,557.74",
+            "-0.8%"
+          ],
+          [
+            "USD/JPY",
+            "161.82",
+            "yen slightly firmer"
+          ],
+          [
+            "EUR/USD",
+            "~1.0704",
+            "-"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "Denmark",
+      "title": "Christmas leftovers give Denmark's biogas plants a seasonal boost",
+      "why": "Biogas already covers about 42% of Danish gas use; turning food waste into energy is a growing business and a key part of Denmark's energy security strategy.",
+      "body": "Denmark's Christmas feasts end up as fuel. According to the industry association Biogas Danmark, quoted by the Copenhagen Post via Ritzau, food waste from the holiday season can produce up to 60% more biogas than ordinary waste, because festive leftovers such as fatty meats, sauces and desserts are rich in energy. Per tonne, the gas yield can be up to 25% higher than in summer, and plants typically receive up to 30% more waste in January as households clear out their fridges.\n\nThe volumes involved are growing. Separately collected food waste rose from about 620,000 tonnes in 2024 to some 763,000 tonnes in 2025, an increase of roughly 23%, helped by mandatory sorting rules. Nine in ten Danes eat a home-cooked Christmas dinner, according to a Norstat survey, which feeds the seasonal surge.\n\nThe story matters beyond the holidays: biogas now supplies roughly 42% of Danish gas consumption, one of the highest shares in Europe. With global gas markets disrupted by the Iran war and the Strait of Hormuz crisis, domestically produced green gas reduces Denmark's import dependence and price exposure. For students of business, it is a good example of a circular-economy model in which a waste stream becomes a revenue source and a hedge against energy-price shocks.",
+      "links": [
+        {
+          "title": "The Copenhagen Post: Christmas leftovers boost Denmark's green gas production",
+          "url": "https://cphpost.dk/2026-12-25/news/round-up/christmas-leftovers-boost-denmarks-green-gas-production/"
+        }
+      ],
+      "table": {
+        "caption": "Danish biogas and food waste",
+        "headers": [
+          "Indicator",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Extra biogas from Christmas waste",
+            "up to +60%"
+          ],
+          [
+            "Food waste collected, 2024 → 2025",
+            "620,000 t → 763,000 t"
+          ],
+          [
+            "Biogas share of gas consumption (2026)",
+            "~42%"
+          ],
+          [
+            "Extra waste delivered in January",
+            "up to +30%"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "Argentina",
+      "title": "Central bank reserves reach $53 billion, the highest since 2019, even without fresh dollar purchases",
+      "why": "Reserve accumulation is the core test of Argentina's stabilisation programme and of its ability to pay $4.4 billion to bondholders in January.",
+      "body": "Argentina's gross international reserves rose by about $306 million on 24 December to roughly $52.98 billion, the highest level since September 2019, even though the central bank (BCRA) did not buy any dollars in the foreign exchange market that day. The pause ended a seven-session buying streak; the increase came from asset valuation changes and an inflow of about $250 million from the Inter-American Development Bank. The figure is provisional until the BCRA's accounting consolidation two business days later.\n\nThe BCRA has bought $651 million so far in December and about $17.1 billion in 2026, at the top of the $10–17 billion range it set when it began its current phase of the monetary programme and updated the exchange-rate bands in January. The wholesale dollar closed around 1,630 pesos, well below the band ceiling near 2,023, while the retail rate averaged about 1,655. Short-term peso deposit rates for large depositors (TAMAR) stood near 24.6% annual.\n\nThe reserve cushion will be tested quickly: the Treasury must pay about $4.4 billion in sovereign debt service in early January 2027. Analysts quoted by the local press note that the ability to keep buying dollars in a seasonally weaker period will be one of the key challenges for 2027.",
+      "links": [
+        {
+          "title": "DataClave: El BCRA cortó su racha de compras de dólares, pero las reservas treparon a US$ 52.978 millones",
+          "url": "https://www.dataclave.com.ar/economia/el-bcra-corto-su-racha-de-compras-de-dolares--pero-las-reservas-treparon-a-us--52-978-millones_a6b2d9fe38d0bc79a686537eb"
+        },
+        {
+          "title": "El Liberal: Las reservas del Banco Central superaron los US$52.900 millones y marcaron un récord",
+          "url": "https://www.elliberal.com.ar/nota/102183/2026/12/las-reservas-del-banco-central-superaron-los-us52900-millones-y-marcaron-un-record"
+        }
+      ],
+      "table": {
+        "caption": "BCRA reserves and FX, 24 Dec 2026",
+        "headers": [
+          "Indicator",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Gross reserves",
+            "US$52,978m (+US$306m)"
+          ],
+          [
+            "BCRA purchases, December",
+            "US$651m"
+          ],
+          [
+            "BCRA purchases, 2026",
+            "US$17,131m"
+          ],
+          [
+            "Wholesale dollar",
+            "ARS 1,630"
+          ],
+          [
+            "Band ceiling",
+            "ARS ~2,023"
+          ],
+          [
+            "January 2027 debt payments",
+            "~US$4.4bn"
+          ]
+        ]
+      }
+    },
+    {
+      "region": "Argentina",
+      "title": "Christmas fails to revive Argentine shoppers, while online sales and instalments grow",
+      "why": "Household consumption is the weak spot of Argentina's recovery; how Christmas spending performed signals the state of real incomes heading into 2027.",
+      "body": "Argentina's Christmas season did little to lift sluggish consumer spending, according to the left-leaning daily Página 12. Toy sales, a traditional holiday barometer, fell 1.2% compared with last year, with an average purchase of about 57,600 pesos, and discounts and promotions failed to bring buyers back to physical stores. Only about a quarter of retailers considered Christmas decisive for their December sales. The newspaper frames the result as further evidence that the government's disinflation has come with stagnant demand, in an economy that slipped into a technical recession in the third quarter with unemployment rising to 8.3%.\n\n## Different interpretations\n\nCritical view (Página 12): the flat holiday season shows that falling inflation, now about 1.5% a month, has not restored purchasing power, and that households remain squeezed by debts and high utility and transport costs.\n\nE-commerce view: data from the platform Tiendanube for early December showed online purchases up 23% year on year, with long instalment plans of nine and twelve months rebounding strongly and payment by bank transfer gaining share. Its analysts argue that part of consumption has shifted channels rather than disappeared, with buyers favouring options that avoid costly credit.\n\nThe two readings are compatible: spending is being reallocated toward online channels and financed purchases, while overall volumes at traditional retailers remain weak.",
+      "links": [
+        {
+          "title": "Página 12: En Navidad también el consumo siguió planchado",
+          "url": "https://www.pagina12.com.ar/2026/12/25/en-navidad-tambien-el-consumo-siguio-planchado/"
+        },
+        {
+          "title": "Somos Jujuy: Consumo navideño 2026: suben 23% las ventas online",
+          "url": "https://www.somosjujuy.com.ar/economia/consumo-navideno-2026-suben-23-ventas-online-fuerte-impulso-cuotas-transferencias-n128610/amp"
+        }
+      ],
+      "table": {
+        "caption": "Argentina's Christmas consumption signals",
+        "headers": [
+          "Indicator",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Toy sales (y/y)",
+            "-1.2%"
+          ],
+          [
+            "Average toy purchase",
+            "ARS ~57,600"
+          ],
+          [
+            "Online purchases, early Dec (y/y, Tiendanube)",
+            "+23%"
+          ],
+          [
+            "12-instalment purchases (y/y)",
+            "+91%"
+          ],
+          [
+            "Unemployment, Q3 2026",
+            "8.3%"
+          ]
+        ]
+      }
+    }
+  ]
+}
